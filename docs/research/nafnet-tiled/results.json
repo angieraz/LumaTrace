@@ -1,0 +1,898 @@
+{
+  "stage": "5.2E",
+  "created": "2026-12-08T11:48:48.545Z",
+  "note": "Experimental tiled inference; production adapter/Worker unchanged.",
+  "modelSha256": "4edd6e10a26559920be49f9ff6830ef4a519bc452bf89dec0cda58aa3b497936",
+  "configs": [
+    {
+      "tileSize": 128,
+      "overlap": 0
+    },
+    {
+      "tileSize": 128,
+      "overlap": 16
+    },
+    {
+      "tileSize": 128,
+      "overlap": 32
+    },
+    {
+      "tileSize": 256,
+      "overlap": 0
+    },
+    {
+      "tileSize": 256,
+      "overlap": 16
+    },
+    {
+      "tileSize": 256,
+      "overlap": 32
+    }
+  ],
+  "results": [
+    {
+      "id": "photo_img1_motion",
+      "kind": "benchmark",
+      "size": [
+        256,
+        256
+      ],
+      "fullFrame": {
+        "ok": true,
+        "inferenceMs": 4725.3,
+        "gate": "accepted",
+        "clipPct": 0.0529,
+        "vsClean": {
+          "psnr": 29.3305,
+          "ssim": 0.918986
+        }
+      },
+      "tiled": [
+        {
+          "tileSize": 128,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3341.5,
+          "wallMs": 3377.1,
+          "vsFull": {
+            "maxAbs": 0.155506,
+            "meanAbs": 0.002955,
+            "rmse": 0.006072,
+            "seamMaxAbs": 0.155506,
+            "seamMeanAbs": 0.010347,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 29.1484,
+            "ssim": 0.91504,
+            "psnrDeltaVsFull": -0.182,
+            "ssimDeltaVsFull": -0.003946
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.0504
+        },
+        {
+          "tileSize": 128,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3547.2,
+          "wallMs": 3576.4,
+          "vsFull": {
+            "maxAbs": 0.051909,
+            "meanAbs": 0.002058,
+            "rmse": 0.003795,
+            "seamMaxAbs": 0.035347,
+            "seamMeanAbs": 0.002944,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 29.2889,
+            "ssim": 0.917413,
+            "psnrDeltaVsFull": -0.0416,
+            "ssimDeltaVsFull": -0.001573
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.0534
+        },
+        {
+          "tileSize": 128,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3804.4,
+          "wallMs": 3828.2,
+          "vsFull": {
+            "maxAbs": 0.047305,
+            "meanAbs": 0.001766,
+            "rmse": 0.003273,
+            "seamMaxAbs": 0.026797,
+            "seamMeanAbs": 0.002481,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 29.3074,
+            "ssim": 0.917933,
+            "psnrDeltaVsFull": -0.0231,
+            "ssimDeltaVsFull": -0.001053
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.0493
+        },
+        {
+          "tileSize": 256,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4747.1,
+          "wallMs": 4760.5,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 29.3305,
+            "ssim": 0.918986,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.0529
+        },
+        {
+          "tileSize": 256,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4962.2,
+          "wallMs": 4970.8,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 29.3305,
+            "ssim": 0.918986,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.0529
+        },
+        {
+          "tileSize": 256,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4663.1,
+          "wallMs": 4671.3,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 29.3305,
+            "ssim": 0.918986,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.0529
+        }
+      ]
+    },
+    {
+      "id": "realish_img104_shake",
+      "kind": "benchmark",
+      "size": [
+        256,
+        256
+      ],
+      "fullFrame": {
+        "ok": true,
+        "inferenceMs": 4701.3,
+        "gate": "accepted",
+        "clipPct": 0.5397,
+        "vsClean": {
+          "psnr": 33.728,
+          "ssim": 0.910309
+        }
+      },
+      "tiled": [
+        {
+          "tileSize": 128,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3249.3,
+          "wallMs": 3261.3,
+          "vsFull": {
+            "maxAbs": 0.134716,
+            "meanAbs": 0.00285,
+            "rmse": 0.005528,
+            "seamMaxAbs": 0.068624,
+            "seamMeanAbs": 0.004324,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 33.3554,
+            "ssim": 0.905245,
+            "psnrDeltaVsFull": -0.3726,
+            "ssimDeltaVsFull": -0.005064
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.5335
+        },
+        {
+          "tileSize": 128,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3002.8,
+          "wallMs": 3013,
+          "vsFull": {
+            "maxAbs": 0.103708,
+            "meanAbs": 0.001903,
+            "rmse": 0.003943,
+            "seamMaxAbs": 0.031207,
+            "seamMeanAbs": 0.001943,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 33.5462,
+            "ssim": 0.907993,
+            "psnrDeltaVsFull": -0.1818,
+            "ssimDeltaVsFull": -0.002316
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.6139
+        },
+        {
+          "tileSize": 128,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3362.3,
+          "wallMs": 3374,
+          "vsFull": {
+            "maxAbs": 0.087745,
+            "meanAbs": 0.001403,
+            "rmse": 0.00296,
+            "seamMaxAbs": 0.020514,
+            "seamMeanAbs": 0.001162,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 33.6577,
+            "ssim": 0.909559,
+            "psnrDeltaVsFull": -0.0703,
+            "ssimDeltaVsFull": -0.00075
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.6983
+        },
+        {
+          "tileSize": 256,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4843.7,
+          "wallMs": 4851.6,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 33.728,
+            "ssim": 0.910309,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.5397
+        },
+        {
+          "tileSize": 256,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4686.4,
+          "wallMs": 4694.7,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 33.728,
+            "ssim": 0.910309,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.5397
+        },
+        {
+          "tileSize": 256,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4681.1,
+          "wallMs": 4692.9,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 33.728,
+            "ssim": 0.910309,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.5397
+        }
+      ]
+    },
+    {
+      "id": "synth_building_motion_L15_A30",
+      "kind": "benchmark",
+      "size": [
+        256,
+        256
+      ],
+      "fullFrame": {
+        "ok": true,
+        "inferenceMs": 4598.3,
+        "gate": "accepted",
+        "clipPct": 0,
+        "vsClean": {
+          "psnr": 20.6149,
+          "ssim": 0.76487
+        }
+      },
+      "tiled": [
+        {
+          "tileSize": 128,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3297.2,
+          "wallMs": 3308.1,
+          "vsFull": {
+            "maxAbs": 0.217924,
+            "meanAbs": 0.013984,
+            "rmse": 0.020285,
+            "seamMaxAbs": 0.180662,
+            "seamMeanAbs": 0.03292,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 20.4725,
+            "ssim": 0.754416,
+            "psnrDeltaVsFull": -0.1424,
+            "ssimDeltaVsFull": -0.010455
+          },
+          "fullGate": "accepted",
+          "clipPct": 0
+        },
+        {
+          "tileSize": 128,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 2906,
+          "wallMs": 2916.1,
+          "vsFull": {
+            "maxAbs": 0.116144,
+            "meanAbs": 0.011791,
+            "rmse": 0.016003,
+            "seamMaxAbs": 0.090516,
+            "seamMeanAbs": 0.014465,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 20.5618,
+            "ssim": 0.760253,
+            "psnrDeltaVsFull": -0.0531,
+            "ssimDeltaVsFull": -0.004617
+          },
+          "fullGate": "accepted",
+          "clipPct": 0
+        },
+        {
+          "tileSize": 128,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3365.3,
+          "wallMs": 3376.5,
+          "vsFull": {
+            "maxAbs": 0.105291,
+            "meanAbs": 0.009697,
+            "rmse": 0.013341,
+            "seamMaxAbs": 0.060735,
+            "seamMeanAbs": 0.009355,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 20.5651,
+            "ssim": 0.760449,
+            "psnrDeltaVsFull": -0.0498,
+            "ssimDeltaVsFull": -0.004421
+          },
+          "fullGate": "accepted",
+          "clipPct": 0
+        },
+        {
+          "tileSize": 256,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4843.3,
+          "wallMs": 4854.2,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 20.6149,
+            "ssim": 0.76487,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0
+        },
+        {
+          "tileSize": 256,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4567.2,
+          "wallMs": 4574.9,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 20.6149,
+            "ssim": 0.76487,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0
+        },
+        {
+          "tileSize": 256,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4875.1,
+          "wallMs": 4886.6,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 20.6149,
+            "ssim": 0.76487,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0
+        }
+      ]
+    },
+    {
+      "id": "synth_cross_256x256",
+      "kind": "synthetic_crossing",
+      "size": [
+        256,
+        256
+      ],
+      "fullFrame": {
+        "ok": true,
+        "inferenceMs": 4649.3,
+        "gate": "accepted",
+        "clipPct": 0.5046,
+        "vsClean": {
+          "psnr": 24.3201,
+          "ssim": 0.732509
+        }
+      },
+      "tiled": [
+        {
+          "tileSize": 128,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3261.7,
+          "wallMs": 3270.8,
+          "vsFull": {
+            "maxAbs": 0.120431,
+            "meanAbs": 0.00964,
+            "rmse": 0.014814,
+            "seamMaxAbs": 0.091725,
+            "seamMeanAbs": 0.025666,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 24.8927,
+            "ssim": 0.746392,
+            "psnrDeltaVsFull": 0.5726,
+            "ssimDeltaVsFull": 0.013883
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.4542
+        },
+        {
+          "tileSize": 128,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 2789.9,
+          "wallMs": 2802.2,
+          "vsFull": {
+            "maxAbs": 0.079021,
+            "meanAbs": 0.006985,
+            "rmse": 0.010204,
+            "seamMaxAbs": 0.051984,
+            "seamMeanAbs": 0.009645,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 24.5578,
+            "ssim": 0.740502,
+            "psnrDeltaVsFull": 0.2377,
+            "ssimDeltaVsFull": 0.007992
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.5249
+        },
+        {
+          "tileSize": 128,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 4,
+          "inferenceMs": 3433.5,
+          "wallMs": 3446.2,
+          "vsFull": {
+            "maxAbs": 0.070937,
+            "meanAbs": 0.005151,
+            "rmse": 0.007705,
+            "seamMaxAbs": 0.036806,
+            "seamMeanAbs": 0.006914,
+            "seamPixels": 1020
+          },
+          "vsClean": {
+            "psnr": 24.3906,
+            "ssim": 0.736163,
+            "psnrDeltaVsFull": 0.0704,
+            "ssimDeltaVsFull": 0.003654
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.559
+        },
+        {
+          "tileSize": 256,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4664.4,
+          "wallMs": 4672.2,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 24.3201,
+            "ssim": 0.732509,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.5046
+        },
+        {
+          "tileSize": 256,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 5236.1,
+          "wallMs": 5243.4,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 24.3201,
+            "ssim": 0.732509,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.5046
+        },
+        {
+          "tileSize": 256,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 1,
+          "inferenceMs": 4640.7,
+          "wallMs": 4650.7,
+          "vsFull": {
+            "maxAbs": 0,
+            "meanAbs": 0,
+            "rmse": 0,
+            "seamMaxAbs": null,
+            "seamMeanAbs": null,
+            "seamPixels": 0
+          },
+          "vsClean": {
+            "psnr": 24.3201,
+            "ssim": 0.732509,
+            "psnrDeltaVsFull": 0,
+            "ssimDeltaVsFull": 0
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.5046
+        }
+      ]
+    },
+    {
+      "id": "synth_cross_320x256",
+      "kind": "synthetic_crossing_wide",
+      "size": [
+        256,
+        320
+      ],
+      "fullFrame": {
+        "ok": true,
+        "inferenceMs": 4000.3,
+        "gate": "accepted",
+        "clipPct": 0.3324,
+        "vsClean": {
+          "psnr": 24.6667,
+          "ssim": 0.738068
+        }
+      },
+      "tiled": [
+        {
+          "tileSize": 128,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 6,
+          "inferenceMs": 3760.7,
+          "wallMs": 3771.1,
+          "vsFull": {
+            "maxAbs": 0.110334,
+            "meanAbs": 0.009046,
+            "rmse": 0.013277,
+            "seamMaxAbs": 0.107378,
+            "seamMeanAbs": 0.022916,
+            "seamPixels": 1656
+          },
+          "vsClean": {
+            "psnr": 24.9774,
+            "ssim": 0.740833,
+            "psnrDeltaVsFull": 0.3107,
+            "ssimDeltaVsFull": 0.002765
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.3735
+        },
+        {
+          "tileSize": 128,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 6,
+          "inferenceMs": 3835.1,
+          "wallMs": 3850.5,
+          "vsFull": {
+            "maxAbs": 0.110599,
+            "meanAbs": 0.007174,
+            "rmse": 0.010146,
+            "seamMaxAbs": 0.057979,
+            "seamMeanAbs": 0.01231,
+            "seamPixels": 1656
+          },
+          "vsClean": {
+            "psnr": 24.653,
+            "ssim": 0.735758,
+            "psnrDeltaVsFull": -0.0137,
+            "ssimDeltaVsFull": -0.00231
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.3894
+        },
+        {
+          "tileSize": 128,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 6,
+          "inferenceMs": 4674.2,
+          "wallMs": 4687.9,
+          "vsFull": {
+            "maxAbs": 0.132229,
+            "meanAbs": 0.006383,
+            "rmse": 0.009375,
+            "seamMaxAbs": 0.0483,
+            "seamMeanAbs": 0.008139,
+            "seamPixels": 1656
+          },
+          "vsClean": {
+            "psnr": 24.6276,
+            "ssim": 0.736391,
+            "psnrDeltaVsFull": -0.0391,
+            "ssimDeltaVsFull": -0.001677
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.387
+        },
+        {
+          "tileSize": 256,
+          "overlap": 0,
+          "ok": true,
+          "tiles": 2,
+          "inferenceMs": 5639.4,
+          "wallMs": 5649.2,
+          "vsFull": {
+            "maxAbs": 0.07801,
+            "meanAbs": 0.003655,
+            "rmse": 0.006638,
+            "seamMaxAbs": 0.044688,
+            "seamMeanAbs": 0.011994,
+            "seamPixels": 512
+          },
+          "vsClean": {
+            "psnr": 24.6596,
+            "ssim": 0.737028,
+            "psnrDeltaVsFull": -0.007,
+            "ssimDeltaVsFull": -0.00104
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.3304
+        },
+        {
+          "tileSize": 256,
+          "overlap": 16,
+          "ok": true,
+          "tiles": 2,
+          "inferenceMs": 3190.8,
+          "wallMs": 3201.3,
+          "vsFull": {
+            "maxAbs": 0.045698,
+            "meanAbs": 0.002816,
+            "rmse": 0.004635,
+            "seamMaxAbs": 0.041656,
+            "seamMeanAbs": 0.009836,
+            "seamPixels": 512
+          },
+          "vsClean": {
+            "psnr": 24.6196,
+            "ssim": 0.736116,
+            "psnrDeltaVsFull": -0.0471,
+            "ssimDeltaVsFull": -0.001951
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.3251
+        },
+        {
+          "tileSize": 256,
+          "overlap": 32,
+          "ok": true,
+          "tiles": 2,
+          "inferenceMs": 4426.9,
+          "wallMs": 4439.5,
+          "vsFull": {
+            "maxAbs": 0.04459,
+            "meanAbs": 0.002868,
+            "rmse": 0.004655,
+            "seamMaxAbs": 0.035839,
+            "seamMeanAbs": 0.007192,
+            "seamPixels": 512
+          },
+          "vsClean": {
+            "psnr": 24.6858,
+            "ssim": 0.738644,
+            "psnrDeltaVsFull": 0.0192,
+            "ssimDeltaVsFull": 0.000576
+          },
+          "fullGate": "accepted",
+          "clipPct": 0.3247
+        }
+      ]
+    }
+  ],
+  "unsafeTileRejection": {
+    "id": "real_img0_as_is",
+    "ok": false,
+    "code": "NAFNET_QUALITY_REJECTED",
+    "failedTile": 0,
+    "message": "Tile 0 failed quality gates: rejected"
+  },
+  "memory": [
+    {
+      "label": "start",
+      "rssMB": 344.5,
+      "heapMB": 7.5
+    },
+    {
+      "label": "after_photo_img1_motion",
+      "rssMB": 343.6,
+      "heapMB": 6.2
+    },
+    {
+      "label": "after_realish_img104_shake",
+      "rssMB": 342.8,
+      "heapMB": 6.2
+    },
+    {
+      "label": "after_synth_building_motion_L15_A30",
+      "rssMB": 347.9,
+      "heapMB": 6.4
+    },
+    {
+      "label": "after_synth_cross_256x256",
+      "rssMB": 353.3,
+      "heapMB": 6.6
+    },
+    {
+      "label": "after_synth_cross_320x256",
+      "rssMB": 340.4,
+      "heapMB": 6.6
+    },
+    {
+      "label": "end",
+      "rssMB": 341.3,
+      "heapMB": 6.7
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "failures": [],
+  "expected": {
+    "filename": "gopro.pkl",
+    "task": "motion_deblurring",
+    "dataset": "GoPro",
+    "source_folder_url": "https://drive.google.com/drive/folders/1bZb9L660t4jL2wAqr23iTg6eyAnCuUBt?usp=sharing",
+    "source_file_url": "https://drive.google.com/file/d/1UtkaS3uifxgwudXzvbtTSEsUZtJOmt2I/view",
+    "drive_file_id": "1UtkaS3uifxgwudXzvbtTSEsUZtJOmt2I",
+    "drive_path": "models/gopro.pkl",
+    "repo": "https://github.com/c-yn/FSNet",
+    "repo_commit": "07962e1c7929106b3e6b25be87c67e0a6e0c86cf",
+    "bytes": 53531557,
+    "sha256": "565efc0c9691efd28ac07a10f6540321e7b1db1301e940ee1306f59c156fa876",
+    "n_tensors": 1012,
+    "numel": 13278965,
+    "intro_shape": [
+      32,
+      3,
+      3,
+      3
+    ],
+    "outro_shape": [
+      3,
+      32,
+      3,
+      3
+    ]
+  },
+  "measured": {
+    "bytes": 53531557,
+    "sha256": "565efc0c9691efd28ac07a10f6540321e7b1db1301e940ee1306f59c156fa876",
+    "n_tensors": 1012,
+    "numel": 13278965,
+    "nn_parameters": 13275689,
+    "top_keys": [
+      "model"
+    ]
+  },
+  "defocus_checkpoint": {
+    "acquired": false,
+    "reason": "No DPDD/defocus .pkl in official Drive models/. results/DPDD.zip is visual results, not weights. GitHub has no Defocus directory; issue #10 unanswered."
+  }
+}

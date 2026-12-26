@@ -1,0 +1,1489 @@
+{
+  "seed": 20261208,
+  "default_size": 256,
+  "padding": "external zero right/bottom to multiple of 16 (NAFNet official)",
+  "model": "vendor/models/nafnet-gopro-w32/nafnet-gopro-w32.onnx",
+  "entries": [
+    {
+      "id": "synth_landscape_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "clean_png": "clean/synth_landscape_motion_L9_A0.png",
+      "blurred_png": "blurred/synth_landscape_motion_L9_A0.png",
+      "clean_f32": "clean/synth_landscape_motion_L9_A0.f32",
+      "blurred_f32": "blurred/synth_landscape_motion_L9_A0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "clean_png": "clean/synth_landscape_motion_L15_A30.png",
+      "blurred_png": "blurred/synth_landscape_motion_L15_A30.png",
+      "clean_f32": "clean/synth_landscape_motion_L15_A30.f32",
+      "blurred_f32": "blurred/synth_landscape_motion_L15_A30.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "clean_png": "clean/synth_landscape_motion_L21_A90.png",
+      "blurred_png": "blurred/synth_landscape_motion_L21_A90.png",
+      "clean_f32": "clean/synth_landscape_motion_L21_A90.f32",
+      "blurred_f32": "blurred/synth_landscape_motion_L21_A90.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "clean_png": "clean/synth_landscape_motion_L17_A135.png",
+      "blurred_png": "blurred/synth_landscape_motion_L17_A135.png",
+      "clean_f32": "clean/synth_landscape_motion_L17_A135.f32",
+      "blurred_f32": "blurred/synth_landscape_motion_L17_A135.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1.0
+      },
+      "clean_png": "clean/synth_landscape_gauss_s1.0.png",
+      "blurred_png": "blurred/synth_landscape_gauss_s1.0.png",
+      "clean_f32": "clean/synth_landscape_gauss_s1.0.f32",
+      "blurred_f32": "blurred/synth_landscape_gauss_s1.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.0
+      },
+      "clean_png": "clean/synth_landscape_gauss_s2.0.png",
+      "blurred_png": "blurred/synth_landscape_gauss_s2.0.png",
+      "clean_f32": "clean/synth_landscape_gauss_s2.0.f32",
+      "blurred_f32": "blurred/synth_landscape_gauss_s2.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "clean_png": "clean/synth_landscape_gauss_s3.5.png",
+      "blurred_png": "blurred/synth_landscape_gauss_s3.5.png",
+      "clean_f32": "clean/synth_landscape_gauss_s3.5.f32",
+      "blurred_f32": "blurred/synth_landscape_gauss_s3.5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_defocus_r3",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "clean_png": "clean/synth_landscape_defocus_r3.png",
+      "blurred_png": "blurred/synth_landscape_defocus_r3.png",
+      "clean_f32": "clean/synth_landscape_defocus_r3.f32",
+      "blurred_f32": "blurred/synth_landscape_defocus_r3.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_defocus_r5",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "clean_png": "clean/synth_landscape_defocus_r5.png",
+      "blurred_png": "blurred/synth_landscape_defocus_r5.png",
+      "clean_f32": "clean/synth_landscape_defocus_r5.f32",
+      "blurred_f32": "blurred/synth_landscape_defocus_r5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_landscape_defocus_r8",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "clean_png": "clean/synth_landscape_defocus_r8.png",
+      "blurred_png": "blurred/synth_landscape_defocus_r8.png",
+      "clean_f32": "clean/synth_landscape_defocus_r8.f32",
+      "blurred_f32": "blurred/synth_landscape_defocus_r8.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "clean_png": "clean/synth_building_motion_L9_A0.png",
+      "blurred_png": "blurred/synth_building_motion_L9_A0.png",
+      "clean_f32": "clean/synth_building_motion_L9_A0.f32",
+      "blurred_f32": "blurred/synth_building_motion_L9_A0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "clean_png": "clean/synth_building_motion_L15_A30.png",
+      "blurred_png": "blurred/synth_building_motion_L15_A30.png",
+      "clean_f32": "clean/synth_building_motion_L15_A30.f32",
+      "blurred_f32": "blurred/synth_building_motion_L15_A30.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "clean_png": "clean/synth_building_motion_L21_A90.png",
+      "blurred_png": "blurred/synth_building_motion_L21_A90.png",
+      "clean_f32": "clean/synth_building_motion_L21_A90.f32",
+      "blurred_f32": "blurred/synth_building_motion_L21_A90.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "clean_png": "clean/synth_building_motion_L17_A135.png",
+      "blurred_png": "blurred/synth_building_motion_L17_A135.png",
+      "clean_f32": "clean/synth_building_motion_L17_A135.f32",
+      "blurred_f32": "blurred/synth_building_motion_L17_A135.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1.0
+      },
+      "clean_png": "clean/synth_building_gauss_s1.0.png",
+      "blurred_png": "blurred/synth_building_gauss_s1.0.png",
+      "clean_f32": "clean/synth_building_gauss_s1.0.f32",
+      "blurred_f32": "blurred/synth_building_gauss_s1.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.0
+      },
+      "clean_png": "clean/synth_building_gauss_s2.0.png",
+      "blurred_png": "blurred/synth_building_gauss_s2.0.png",
+      "clean_f32": "clean/synth_building_gauss_s2.0.f32",
+      "blurred_f32": "blurred/synth_building_gauss_s2.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "clean_png": "clean/synth_building_gauss_s3.5.png",
+      "blurred_png": "blurred/synth_building_gauss_s3.5.png",
+      "clean_f32": "clean/synth_building_gauss_s3.5.f32",
+      "blurred_f32": "blurred/synth_building_gauss_s3.5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_defocus_r3",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "clean_png": "clean/synth_building_defocus_r3.png",
+      "blurred_png": "blurred/synth_building_defocus_r3.png",
+      "clean_f32": "clean/synth_building_defocus_r3.f32",
+      "blurred_f32": "blurred/synth_building_defocus_r3.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_defocus_r5",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "clean_png": "clean/synth_building_defocus_r5.png",
+      "blurred_png": "blurred/synth_building_defocus_r5.png",
+      "clean_f32": "clean/synth_building_defocus_r5.f32",
+      "blurred_f32": "blurred/synth_building_defocus_r5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_building_defocus_r8",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "clean_png": "clean/synth_building_defocus_r8.png",
+      "blurred_png": "blurred/synth_building_defocus_r8.png",
+      "clean_f32": "clean/synth_building_defocus_r8.f32",
+      "blurred_f32": "blurred/synth_building_defocus_r8.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "clean_png": "clean/synth_text_motion_L9_A0.png",
+      "blurred_png": "blurred/synth_text_motion_L9_A0.png",
+      "clean_f32": "clean/synth_text_motion_L9_A0.f32",
+      "blurred_f32": "blurred/synth_text_motion_L9_A0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "clean_png": "clean/synth_text_motion_L15_A30.png",
+      "blurred_png": "blurred/synth_text_motion_L15_A30.png",
+      "clean_f32": "clean/synth_text_motion_L15_A30.f32",
+      "blurred_f32": "blurred/synth_text_motion_L15_A30.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "clean_png": "clean/synth_text_motion_L21_A90.png",
+      "blurred_png": "blurred/synth_text_motion_L21_A90.png",
+      "clean_f32": "clean/synth_text_motion_L21_A90.f32",
+      "blurred_f32": "blurred/synth_text_motion_L21_A90.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "clean_png": "clean/synth_text_motion_L17_A135.png",
+      "blurred_png": "blurred/synth_text_motion_L17_A135.png",
+      "clean_f32": "clean/synth_text_motion_L17_A135.f32",
+      "blurred_f32": "blurred/synth_text_motion_L17_A135.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1.0
+      },
+      "clean_png": "clean/synth_text_gauss_s1.0.png",
+      "blurred_png": "blurred/synth_text_gauss_s1.0.png",
+      "clean_f32": "clean/synth_text_gauss_s1.0.f32",
+      "blurred_f32": "blurred/synth_text_gauss_s1.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.0
+      },
+      "clean_png": "clean/synth_text_gauss_s2.0.png",
+      "blurred_png": "blurred/synth_text_gauss_s2.0.png",
+      "clean_f32": "clean/synth_text_gauss_s2.0.f32",
+      "blurred_f32": "blurred/synth_text_gauss_s2.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "clean_png": "clean/synth_text_gauss_s3.5.png",
+      "blurred_png": "blurred/synth_text_gauss_s3.5.png",
+      "clean_f32": "clean/synth_text_gauss_s3.5.f32",
+      "blurred_f32": "blurred/synth_text_gauss_s3.5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_defocus_r3",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "clean_png": "clean/synth_text_defocus_r3.png",
+      "blurred_png": "blurred/synth_text_defocus_r3.png",
+      "clean_f32": "clean/synth_text_defocus_r3.f32",
+      "blurred_f32": "blurred/synth_text_defocus_r3.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_defocus_r5",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "clean_png": "clean/synth_text_defocus_r5.png",
+      "blurred_png": "blurred/synth_text_defocus_r5.png",
+      "clean_f32": "clean/synth_text_defocus_r5.f32",
+      "blurred_f32": "blurred/synth_text_defocus_r5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_text_defocus_r8",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "clean_png": "clean/synth_text_defocus_r8.png",
+      "blurred_png": "blurred/synth_text_defocus_r8.png",
+      "clean_f32": "clean/synth_text_defocus_r8.f32",
+      "blurred_f32": "blurred/synth_text_defocus_r8.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "clean_png": "clean/synth_texture_motion_L9_A0.png",
+      "blurred_png": "blurred/synth_texture_motion_L9_A0.png",
+      "clean_f32": "clean/synth_texture_motion_L9_A0.f32",
+      "blurred_f32": "blurred/synth_texture_motion_L9_A0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "clean_png": "clean/synth_texture_motion_L15_A30.png",
+      "blurred_png": "blurred/synth_texture_motion_L15_A30.png",
+      "clean_f32": "clean/synth_texture_motion_L15_A30.f32",
+      "blurred_f32": "blurred/synth_texture_motion_L15_A30.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "clean_png": "clean/synth_texture_motion_L21_A90.png",
+      "blurred_png": "blurred/synth_texture_motion_L21_A90.png",
+      "clean_f32": "clean/synth_texture_motion_L21_A90.f32",
+      "blurred_f32": "blurred/synth_texture_motion_L21_A90.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "clean_png": "clean/synth_texture_motion_L17_A135.png",
+      "blurred_png": "blurred/synth_texture_motion_L17_A135.png",
+      "clean_f32": "clean/synth_texture_motion_L17_A135.f32",
+      "blurred_f32": "blurred/synth_texture_motion_L17_A135.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1.0
+      },
+      "clean_png": "clean/synth_texture_gauss_s1.0.png",
+      "blurred_png": "blurred/synth_texture_gauss_s1.0.png",
+      "clean_f32": "clean/synth_texture_gauss_s1.0.f32",
+      "blurred_f32": "blurred/synth_texture_gauss_s1.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.0
+      },
+      "clean_png": "clean/synth_texture_gauss_s2.0.png",
+      "blurred_png": "blurred/synth_texture_gauss_s2.0.png",
+      "clean_f32": "clean/synth_texture_gauss_s2.0.f32",
+      "blurred_f32": "blurred/synth_texture_gauss_s2.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "clean_png": "clean/synth_texture_gauss_s3.5.png",
+      "blurred_png": "blurred/synth_texture_gauss_s3.5.png",
+      "clean_f32": "clean/synth_texture_gauss_s3.5.f32",
+      "blurred_f32": "blurred/synth_texture_gauss_s3.5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_defocus_r3",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "clean_png": "clean/synth_texture_defocus_r3.png",
+      "blurred_png": "blurred/synth_texture_defocus_r3.png",
+      "clean_f32": "clean/synth_texture_defocus_r3.f32",
+      "blurred_f32": "blurred/synth_texture_defocus_r3.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_defocus_r5",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "clean_png": "clean/synth_texture_defocus_r5.png",
+      "blurred_png": "blurred/synth_texture_defocus_r5.png",
+      "clean_f32": "clean/synth_texture_defocus_r5.f32",
+      "blurred_f32": "blurred/synth_texture_defocus_r5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_texture_defocus_r8",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "clean_png": "clean/synth_texture_defocus_r8.png",
+      "blurred_png": "blurred/synth_texture_defocus_r8.png",
+      "clean_f32": "clean/synth_texture_defocus_r8.f32",
+      "blurred_f32": "blurred/synth_texture_defocus_r8.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "clean_png": "clean/synth_vegetation_motion_L9_A0.png",
+      "blurred_png": "blurred/synth_vegetation_motion_L9_A0.png",
+      "clean_f32": "clean/synth_vegetation_motion_L9_A0.f32",
+      "blurred_f32": "blurred/synth_vegetation_motion_L9_A0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "clean_png": "clean/synth_vegetation_motion_L15_A30.png",
+      "blurred_png": "blurred/synth_vegetation_motion_L15_A30.png",
+      "clean_f32": "clean/synth_vegetation_motion_L15_A30.f32",
+      "blurred_f32": "blurred/synth_vegetation_motion_L15_A30.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "clean_png": "clean/synth_vegetation_motion_L21_A90.png",
+      "blurred_png": "blurred/synth_vegetation_motion_L21_A90.png",
+      "clean_f32": "clean/synth_vegetation_motion_L21_A90.f32",
+      "blurred_f32": "blurred/synth_vegetation_motion_L21_A90.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "clean_png": "clean/synth_vegetation_motion_L17_A135.png",
+      "blurred_png": "blurred/synth_vegetation_motion_L17_A135.png",
+      "clean_f32": "clean/synth_vegetation_motion_L17_A135.f32",
+      "blurred_f32": "blurred/synth_vegetation_motion_L17_A135.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1.0
+      },
+      "clean_png": "clean/synth_vegetation_gauss_s1.0.png",
+      "blurred_png": "blurred/synth_vegetation_gauss_s1.0.png",
+      "clean_f32": "clean/synth_vegetation_gauss_s1.0.f32",
+      "blurred_f32": "blurred/synth_vegetation_gauss_s1.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.0
+      },
+      "clean_png": "clean/synth_vegetation_gauss_s2.0.png",
+      "blurred_png": "blurred/synth_vegetation_gauss_s2.0.png",
+      "clean_f32": "clean/synth_vegetation_gauss_s2.0.f32",
+      "blurred_f32": "blurred/synth_vegetation_gauss_s2.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "clean_png": "clean/synth_vegetation_gauss_s3.5.png",
+      "blurred_png": "blurred/synth_vegetation_gauss_s3.5.png",
+      "clean_f32": "clean/synth_vegetation_gauss_s3.5.f32",
+      "blurred_f32": "blurred/synth_vegetation_gauss_s3.5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_defocus_r3",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "clean_png": "clean/synth_vegetation_defocus_r3.png",
+      "blurred_png": "blurred/synth_vegetation_defocus_r3.png",
+      "clean_f32": "clean/synth_vegetation_defocus_r3.f32",
+      "blurred_f32": "blurred/synth_vegetation_defocus_r3.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_defocus_r5",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "clean_png": "clean/synth_vegetation_defocus_r5.png",
+      "blurred_png": "blurred/synth_vegetation_defocus_r5.png",
+      "clean_f32": "clean/synth_vegetation_defocus_r5.f32",
+      "blurred_f32": "blurred/synth_vegetation_defocus_r5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_vegetation_defocus_r8",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "clean_png": "clean/synth_vegetation_defocus_r8.png",
+      "blurred_png": "blurred/synth_vegetation_defocus_r8.png",
+      "clean_f32": "clean/synth_vegetation_defocus_r8.f32",
+      "blurred_f32": "blurred/synth_vegetation_defocus_r8.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "clean_png": "clean/synth_natural_motion_L9_A0.png",
+      "blurred_png": "blurred/synth_natural_motion_L9_A0.png",
+      "clean_f32": "clean/synth_natural_motion_L9_A0.f32",
+      "blurred_f32": "blurred/synth_natural_motion_L9_A0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "clean_png": "clean/synth_natural_motion_L15_A30.png",
+      "blurred_png": "blurred/synth_natural_motion_L15_A30.png",
+      "clean_f32": "clean/synth_natural_motion_L15_A30.f32",
+      "blurred_f32": "blurred/synth_natural_motion_L15_A30.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "clean_png": "clean/synth_natural_motion_L21_A90.png",
+      "blurred_png": "blurred/synth_natural_motion_L21_A90.png",
+      "clean_f32": "clean/synth_natural_motion_L21_A90.f32",
+      "blurred_f32": "blurred/synth_natural_motion_L21_A90.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "clean_png": "clean/synth_natural_motion_L17_A135.png",
+      "blurred_png": "blurred/synth_natural_motion_L17_A135.png",
+      "clean_f32": "clean/synth_natural_motion_L17_A135.f32",
+      "blurred_f32": "blurred/synth_natural_motion_L17_A135.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1.0
+      },
+      "clean_png": "clean/synth_natural_gauss_s1.0.png",
+      "blurred_png": "blurred/synth_natural_gauss_s1.0.png",
+      "clean_f32": "clean/synth_natural_gauss_s1.0.f32",
+      "blurred_f32": "blurred/synth_natural_gauss_s1.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.0
+      },
+      "clean_png": "clean/synth_natural_gauss_s2.0.png",
+      "blurred_png": "blurred/synth_natural_gauss_s2.0.png",
+      "clean_f32": "clean/synth_natural_gauss_s2.0.f32",
+      "blurred_f32": "blurred/synth_natural_gauss_s2.0.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "clean_png": "clean/synth_natural_gauss_s3.5.png",
+      "blurred_png": "blurred/synth_natural_gauss_s3.5.png",
+      "clean_f32": "clean/synth_natural_gauss_s3.5.f32",
+      "blurred_f32": "blurred/synth_natural_gauss_s3.5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_defocus_r3",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "clean_png": "clean/synth_natural_defocus_r3.png",
+      "blurred_png": "blurred/synth_natural_defocus_r3.png",
+      "clean_f32": "clean/synth_natural_defocus_r3.f32",
+      "blurred_f32": "blurred/synth_natural_defocus_r3.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_defocus_r5",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "clean_png": "clean/synth_natural_defocus_r5.png",
+      "blurred_png": "blurred/synth_natural_defocus_r5.png",
+      "clean_f32": "clean/synth_natural_defocus_r5.f32",
+      "blurred_f32": "blurred/synth_natural_defocus_r5.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "synth_natural_defocus_r8",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "clean_png": "clean/synth_natural_defocus_r8.png",
+      "blurred_png": "blurred/synth_natural_defocus_r8.png",
+      "clean_f32": "clean/synth_natural_defocus_r8.f32",
+      "blurred_f32": "blurred/synth_natural_defocus_r8.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "photo_img1_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme1\\img1.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 13,
+        "angle_deg": 15
+      },
+      "clean_png": "clean/photo_img1_motion.png",
+      "blurred_png": "blurred/photo_img1_motion.png",
+      "clean_f32": "clean/photo_img1_motion.f32",
+      "blurred_f32": "blurred/photo_img1_motion.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "photo_img2_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme1\\img2.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 19,
+        "angle_deg": 70
+      },
+      "clean_png": "clean/photo_img2_motion.png",
+      "blurred_png": "blurred/photo_img2_motion.png",
+      "clean_f32": "clean/photo_img2_motion.f32",
+      "blurred_f32": "blurred/photo_img2_motion.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "photo_img3_gaussian",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme1\\img3.jpg",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.5
+      },
+      "clean_png": "clean/photo_img3_gaussian.png",
+      "blurred_png": "blurred/photo_img3_gaussian.png",
+      "clean_f32": "clean/photo_img3_gaussian.f32",
+      "blurred_f32": "blurred/photo_img3_gaussian.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "photo_img4_defocus",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme1\\img4.jpg",
+      "degradation": {
+        "type": "defocus",
+        "radius": 6
+      },
+      "clean_png": "clean/photo_img4_defocus.png",
+      "blurred_png": "blurred/photo_img4_defocus.png",
+      "clean_f32": "clean/photo_img4_defocus.f32",
+      "blurred_f32": "blurred/photo_img4_defocus.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "photo_img100_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "source_file": "C:\\Windows\\Web\\Screen\\img100.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 13,
+        "angle_deg": 15
+      },
+      "clean_png": "clean/photo_img100_motion.png",
+      "blurred_png": "blurred/photo_img100_motion.png",
+      "clean_f32": "clean/photo_img100_motion.f32",
+      "blurred_f32": "blurred/photo_img100_motion.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "photo_img102_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "source_file": "C:\\Windows\\Web\\Screen\\img102.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 19,
+        "angle_deg": 70
+      },
+      "clean_png": "clean/photo_img102_motion.png",
+      "blurred_png": "blurred/photo_img102_motion.png",
+      "clean_f32": "clean/photo_img102_motion.f32",
+      "blurred_f32": "blurred/photo_img102_motion.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "real_img13_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme1\\img13.jpg",
+      "notes": "Cropped real photograph; no clean reference. Visual inspection only.",
+      "has_reference": false,
+      "input_png": "real_inputs/real_img13_as_is.png",
+      "input_f32": "real_inputs/real_img13_as_is.f32",
+      "height": 256,
+      "width": 256
+    },
+    {
+      "id": "realish_img13_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme1\\img13.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "clean_png": "clean/realish_img13_shake.png",
+      "blurred_png": "blurred/realish_img13_shake.png",
+      "clean_f32": "clean/realish_img13_shake.f32",
+      "blurred_f32": "blurred/realish_img13_shake.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img13_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme1\\img13.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "clean_png": "clean/realish_img13_moving.png",
+      "blurred_png": "blurred/realish_img13_moving.png",
+      "clean_f32": "clean/realish_img13_moving.f32",
+      "blurred_f32": "blurred/realish_img13_moving.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img13_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme1\\img13.jpg",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "clean_png": "clean/realish_img13_soft.png",
+      "blurred_png": "blurred/realish_img13_soft.png",
+      "clean_f32": "clean/realish_img13_soft.f32",
+      "blurred_f32": "blurred/realish_img13_soft.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "real_img0_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Windows\\img0.jpg",
+      "notes": "Cropped real photograph; no clean reference. Visual inspection only.",
+      "has_reference": false,
+      "input_png": "real_inputs/real_img0_as_is.png",
+      "input_f32": "real_inputs/real_img0_as_is.f32",
+      "height": 256,
+      "width": 256
+    },
+    {
+      "id": "realish_img0_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Windows\\img0.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "clean_png": "clean/realish_img0_shake.png",
+      "blurred_png": "blurred/realish_img0_shake.png",
+      "clean_f32": "clean/realish_img0_shake.f32",
+      "blurred_f32": "blurred/realish_img0_shake.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img0_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Windows\\img0.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "clean_png": "clean/realish_img0_moving.png",
+      "blurred_png": "blurred/realish_img0_moving.png",
+      "clean_f32": "clean/realish_img0_moving.f32",
+      "blurred_f32": "blurred/realish_img0_moving.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img0_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Windows\\img0.jpg",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "clean_png": "clean/realish_img0_soft.png",
+      "blurred_png": "blurred/realish_img0_soft.png",
+      "clean_f32": "clean/realish_img0_soft.f32",
+      "blurred_f32": "blurred/realish_img0_soft.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "real_img101_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "source_file": "C:\\Windows\\Web\\Screen\\img101.png",
+      "notes": "Cropped real photograph; no clean reference. Visual inspection only.",
+      "has_reference": false,
+      "input_png": "real_inputs/real_img101_as_is.png",
+      "input_f32": "real_inputs/real_img101_as_is.f32",
+      "height": 256,
+      "width": 256
+    },
+    {
+      "id": "realish_img101_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "source_file": "C:\\Windows\\Web\\Screen\\img101.png",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "clean_png": "clean/realish_img101_shake.png",
+      "blurred_png": "blurred/realish_img101_shake.png",
+      "clean_f32": "clean/realish_img101_shake.f32",
+      "blurred_f32": "blurred/realish_img101_shake.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img101_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "source_file": "C:\\Windows\\Web\\Screen\\img101.png",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "clean_png": "clean/realish_img101_moving.png",
+      "blurred_png": "blurred/realish_img101_moving.png",
+      "clean_f32": "clean/realish_img101_moving.f32",
+      "blurred_f32": "blurred/realish_img101_moving.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img101_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "source_file": "C:\\Windows\\Web\\Screen\\img101.png",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "clean_png": "clean/realish_img101_soft.png",
+      "blurred_png": "blurred/realish_img101_soft.png",
+      "clean_f32": "clean/realish_img101_soft.f32",
+      "blurred_f32": "blurred/realish_img101_soft.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "real_img104_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "source_file": "C:\\Windows\\Web\\Screen\\img104.jpg",
+      "notes": "Cropped real photograph; no clean reference. Visual inspection only.",
+      "has_reference": false,
+      "input_png": "real_inputs/real_img104_as_is.png",
+      "input_f32": "real_inputs/real_img104_as_is.f32",
+      "height": 256,
+      "width": 256
+    },
+    {
+      "id": "realish_img104_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "source_file": "C:\\Windows\\Web\\Screen\\img104.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "clean_png": "clean/realish_img104_shake.png",
+      "blurred_png": "blurred/realish_img104_shake.png",
+      "clean_f32": "clean/realish_img104_shake.f32",
+      "blurred_f32": "blurred/realish_img104_shake.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img104_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "source_file": "C:\\Windows\\Web\\Screen\\img104.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "clean_png": "clean/realish_img104_moving.png",
+      "blurred_png": "blurred/realish_img104_moving.png",
+      "clean_f32": "clean/realish_img104_moving.f32",
+      "blurred_f32": "blurred/realish_img104_moving.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img104_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "source_file": "C:\\Windows\\Web\\Screen\\img104.jpg",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "clean_png": "clean/realish_img104_soft.png",
+      "blurred_png": "blurred/realish_img104_soft.png",
+      "clean_f32": "clean/realish_img104_soft.f32",
+      "blurred_f32": "blurred/realish_img104_soft.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "real_img10_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme2\\img10.jpg",
+      "notes": "Cropped real photograph; no clean reference. Visual inspection only.",
+      "has_reference": false,
+      "input_png": "real_inputs/real_img10_as_is.png",
+      "input_f32": "real_inputs/real_img10_as_is.f32",
+      "height": 256,
+      "width": 256
+    },
+    {
+      "id": "realish_img10_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme2\\img10.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "clean_png": "clean/realish_img10_shake.png",
+      "blurred_png": "blurred/realish_img10_shake.png",
+      "clean_f32": "clean/realish_img10_shake.f32",
+      "blurred_f32": "blurred/realish_img10_shake.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img10_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme2\\img10.jpg",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "clean_png": "clean/realish_img10_moving.png",
+      "blurred_png": "blurred/realish_img10_moving.png",
+      "clean_f32": "clean/realish_img10_moving.f32",
+      "blurred_f32": "blurred/realish_img10_moving.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "realish_img10_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "source_file": "C:\\Windows\\Web\\Wallpaper\\Theme2\\img10.jpg",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "clean_png": "clean/realish_img10_soft.png",
+      "blurred_png": "blurred/realish_img10_soft.png",
+      "clean_f32": "clean/realish_img10_soft.f32",
+      "blurred_f32": "blurred/realish_img10_soft.f32",
+      "height": 256,
+      "width": 256,
+      "has_reference": true
+    },
+    {
+      "id": "perf_128",
+      "kind": "perf",
+      "category": "timing",
+      "has_reference": true,
+      "degradation": {
+        "type": "motion",
+        "length": 6,
+        "angle_deg": 20
+      },
+      "clean_f32": "clean/perf_128.f32",
+      "blurred_f32": "blurred/perf_128.f32",
+      "clean_png": "clean/perf_128.png",
+      "blurred_png": "blurred/perf_128.png",
+      "height": 128,
+      "width": 128
+    },
+    {
+      "id": "perf_256",
+      "kind": "perf",
+      "category": "timing",
+      "has_reference": true,
+      "degradation": {
+        "type": "motion",
+        "length": 12,
+        "angle_deg": 20
+      },
+      "clean_f32": "clean/perf_256.f32",
+      "blurred_f32": "blurred/perf_256.f32",
+      "clean_png": "clean/perf_256.png",
+      "blurred_png": "blurred/perf_256.png",
+      "height": 256,
+      "width": 256
+    },
+    {
+      "id": "perf_512",
+      "kind": "perf",
+      "category": "timing",
+      "has_reference": true,
+      "degradation": {
+        "type": "motion",
+        "length": 25,
+        "angle_deg": 20
+      },
+      "clean_f32": "clean/perf_512.f32",
+      "blurred_f32": "blurred/perf_512.f32",
+      "clean_png": "clean/perf_512.png",
+      "blurred_png": "blurred/perf_512.png",
+      "height": 512,
+      "width": 512
+    }
+  ]
+}

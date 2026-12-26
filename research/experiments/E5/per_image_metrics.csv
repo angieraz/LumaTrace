@@ -1,0 +1,11 @@
+source_image,reference_image,ai_psnr_db,ai_ssim,bicubic_psnr_db,bicubic_ssim,delta_psnr_ai_minus_bicubic,delta_ssim_ai_minus_bicubic,higher_psnr,higher_ssim,ai_wall_ms,ai_engine_duration_ms,ai_init_stage_ms,ai_inference_stage_ms,ai_cold_start
+Aerial_view_of_a_forest_road_(Unsplash)__lr4.png,Aerial_view_of_a_forest_road_(Unsplash).png,23.939293,0.622274,24.901645,0.644446,-0.962352,-0.022172,bicubic,bicubic,10774,10210,1034,,True
+"Aerial_view_of_agricultural_fields_in_Punjab,_India__lr4.png","Aerial_view_of_agricultural_fields_in_Punjab,_India.png",25.881005,0.592410,27.292031,0.655563,-1.411026,-0.063154,bicubic,bicubic,10159,10092.800000071526,1017,9083,True
+"Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__lr4.png","Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",30.431227,0.807575,31.540421,0.823981,-1.109194,-0.016406,bicubic,bicubic,9124,9080.100000023842,0,9081,False
+CSIRO_ScienceImage_11631_Farmland__lr4.png,CSIRO_ScienceImage_11631_Farmland.png,24.337977,0.522353,24.830033,0.530836,-0.492056,-0.008483,bicubic,bicubic,10043,9541.5,0,9994,False
+Drone_Forest_(Unsplash)__lr4.png,Drone_Forest_(Unsplash).png,23.427443,0.709064,24.969676,0.734728,-1.542233,-0.025664,bicubic,bicubic,9334,9262.200000047684,0,9289,False
+Drone_view_of_a_city_(Unsplash)__lr4.png,Drone_view_of_a_city_(Unsplash).png,19.261337,0.394297,19.527482,0.321950,-0.266145,0.072347,bicubic,ai,9979,9574.5,0,9925,False
+Drone_view_of_highway_(Unsplash)__lr4.png,Drone_view_of_highway_(Unsplash).png,24.343754,0.672962,24.338267,0.637412,0.005487,0.035550,ai,ai,9465,9100.399999976158,0,9418,False
+Highways_roadways_aerial_photography__lr4.png,Highways_roadways_aerial_photography.png,28.067995,0.714591,32.288059,0.777964,-4.220064,-0.063374,bicubic,bicubic,9517,9160.899999976158,0,9471,False
+Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__lr4.png,Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png,38.071596,0.930924,41.090810,0.945805,-3.019214,-0.014880,bicubic,bicubic,9410,9009.5,0,9336,False
+"Seattle_Downtown_Aerial,_May_2024__lr4.png","Seattle_Downtown_Aerial,_May_2024.png",19.130833,0.529925,20.564917,0.536361,-1.434085,-0.006436,bicubic,bicubic,10163,9812.199999928474,0,10115,False

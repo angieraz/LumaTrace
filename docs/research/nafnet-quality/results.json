@@ -1,0 +1,4425 @@
+{
+  "stage": "5.2C",
+  "created": "2026-12-08T11:07:42.324Z",
+  "ortVersion": "1.31.1",
+  "modelSha256": "4edd6e10a26559920be49f9ff6830ef4a519bc452bf89dec0cda58aa3b497936",
+  "sessionCreateMs": 3158.5,
+  "paddingStrategy": "constant-zero right/bottom to ×16",
+  "clampPolicy": "min(max(v,0),1) then round*255 for uint8 PNG",
+  "summary": {
+    "all": {
+      "n": 81,
+      "mean_psnr_delta": -1.8711,
+      "mean_ssim_delta": -0.035995,
+      "mean_psnr_out": 22.9721,
+      "mean_ssim_out": 0.666688,
+      "improved_psnr": 55,
+      "improved_ssim": 62,
+      "worsened_psnr": 22,
+      "worsened_ssim": 13
+    },
+    "by_degradation": {
+      "motion": {
+        "n": 38,
+        "mean_psnr_delta": -0.6688,
+        "mean_ssim_delta": 0.009355,
+        "mean_psnr_out": 24.5083,
+        "mean_ssim_out": 0.727192,
+        "improved_psnr": 27,
+        "improved_ssim": 28,
+        "worsened_psnr": 9,
+        "worsened_ssim": 5
+      },
+      "gaussian": {
+        "n": 19,
+        "mean_psnr_delta": -5.4422,
+        "mean_ssim_delta": -0.168317,
+        "mean_psnr_out": 18.6936,
+        "mean_ssim_out": 0.529069,
+        "improved_psnr": 8,
+        "improved_ssim": 11,
+        "worsened_psnr": 10,
+        "worsened_ssim": 7
+      },
+      "defocus": {
+        "n": 24,
+        "mean_psnr_delta": -0.9478,
+        "mean_ssim_delta": -0.003044,
+        "mean_psnr_out": 23.9271,
+        "mean_ssim_out": 0.679837,
+        "improved_psnr": 20,
+        "improved_ssim": 23,
+        "worsened_psnr": 3,
+        "worsened_ssim": 1
+      }
+    },
+    "by_category": {
+      "landscape": {
+        "n": 10,
+        "mean_psnr_delta": 0.6165,
+        "mean_ssim_delta": 0.00849,
+        "mean_psnr_out": 34.2624,
+        "mean_ssim_out": 0.974864,
+        "improved_psnr": 6,
+        "improved_ssim": 8,
+        "worsened_psnr": 4,
+        "worsened_ssim": 0
+      },
+      "building": {
+        "n": 10,
+        "mean_psnr_delta": -2.5597,
+        "mean_ssim_delta": 0.002695,
+        "mean_psnr_out": 14.6796,
+        "mean_ssim_out": 0.417189,
+        "improved_psnr": 7,
+        "improved_ssim": 7,
+        "worsened_psnr": 3,
+        "worsened_ssim": 3
+      },
+      "text": {
+        "n": 10,
+        "mean_psnr_delta": -0.114,
+        "mean_ssim_delta": 0.001815,
+        "mean_psnr_out": 14.693,
+        "mean_ssim_out": 0.696716,
+        "improved_psnr": 3,
+        "improved_ssim": 5,
+        "worsened_psnr": 4,
+        "worsened_ssim": 2
+      },
+      "texture": {
+        "n": 10,
+        "mean_psnr_delta": -3.7887,
+        "mean_ssim_delta": -0.080565,
+        "mean_psnr_out": 20.9444,
+        "mean_ssim_out": 0.449966,
+        "improved_psnr": 4,
+        "improved_ssim": 7,
+        "worsened_psnr": 5,
+        "worsened_ssim": 3
+      },
+      "vegetation": {
+        "n": 10,
+        "mean_psnr_delta": -1.471,
+        "mean_ssim_delta": -0.010698,
+        "mean_psnr_out": 22.683,
+        "mean_ssim_out": 0.657456,
+        "improved_psnr": 9,
+        "improved_ssim": 9,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      },
+      "natural": {
+        "n": 10,
+        "mean_psnr_delta": -1.005,
+        "mean_ssim_delta": -0.01776,
+        "mean_psnr_out": 24.3324,
+        "mean_ssim_out": 0.651935,
+        "improved_psnr": 9,
+        "improved_ssim": 9,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      },
+      "natural_photograph": {
+        "n": 6,
+        "mean_psnr_delta": 2.0285,
+        "mean_ssim_delta": 0.068688,
+        "mean_psnr_out": 29.183,
+        "mean_ssim_out": 0.812804,
+        "improved_psnr": 5,
+        "improved_ssim": 6,
+        "worsened_psnr": 1,
+        "worsened_ssim": 0
+      },
+      "camera_shake_proxy": {
+        "n": 5,
+        "mean_psnr_delta": -3.8623,
+        "mean_ssim_delta": -0.130496,
+        "mean_psnr_out": 25.6591,
+        "mean_ssim_out": 0.727436,
+        "improved_psnr": 4,
+        "improved_ssim": 4,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      },
+      "moving_object_proxy": {
+        "n": 5,
+        "mean_psnr_delta": -5.6458,
+        "mean_ssim_delta": -0.170787,
+        "mean_psnr_out": 24.14,
+        "mean_ssim_out": 0.707492,
+        "improved_psnr": 4,
+        "improved_ssim": 3,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      },
+      "out_of_focus_proxy": {
+        "n": 5,
+        "mean_psnr_delta": -6.5948,
+        "mean_ssim_delta": -0.172207,
+        "mean_psnr_out": 24.1402,
+        "mean_ssim_out": 0.693794,
+        "improved_psnr": 4,
+        "improved_ssim": 4,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      }
+    }
+  },
+  "performance": [
+    {
+      "size": 128,
+      "inferenceMs": [
+        1176.8,
+        1201.2
+      ],
+      "inferenceMeanMs": 1189,
+      "preprocessSampleMs": 0.1,
+      "note": "mean of 2 runs after warmup where applicable"
+    },
+    {
+      "size": 256,
+      "inferenceMs": [
+        6011.7,
+        6264.3
+      ],
+      "inferenceMeanMs": 6138,
+      "preprocessSampleMs": 0.28,
+      "note": "mean of 2 runs after warmup where applicable"
+    },
+    {
+      "size": 512,
+      "inferenceMs": [
+        30268.3
+      ],
+      "inferenceMeanMs": 30268.3,
+      "preprocessSampleMs": 2.61,
+      "note": "single run (memory/time budget)"
+    }
+  ],
+  "clampingSamples": [
+    {
+      "id": "synth_landscape_motion_L9_A0",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.06778719276189804,
+      "max": 0.9658699035644531,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07296279072761536,
+          "max": 0.907516360282898
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.2039644718170166,
+          "max": 0.9658699035644531
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.06778719276189804,
+          "max": 0.8794444799423218
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_motion_L15_A30",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.07467296719551086,
+      "max": 0.9594659209251404,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07981998473405838,
+          "max": 0.9003127813339233
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.22668272256851196,
+          "max": 0.9594659209251404
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07467296719551086,
+          "max": 0.8766718506813049
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_motion_L21_A90",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.07586908340454102,
+      "max": 0.9587649703025818,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07598616182804108,
+          "max": 0.9010593891143799
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.22127503156661987,
+          "max": 0.9587649703025818
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07586908340454102,
+          "max": 0.8813643455505371
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_motion_L17_A135",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.08040068298578262,
+      "max": 0.9570745825767517,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.08732336759567261,
+          "max": 0.8979852795600891
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.23195679485797882,
+          "max": 0.9570745825767517
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.08040068298578262,
+          "max": 0.8781219720840454
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_gauss_s1.0",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.07374756038188934,
+      "max": 0.9644551277160645,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.08363413065671921,
+          "max": 0.9059005975723267
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.2240329086780548,
+          "max": 0.9644551277160645
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07374756038188934,
+          "max": 0.8747602105140686
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_gauss_s2.0",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.069862000644207,
+      "max": 0.962895393371582,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.0869811624288559,
+          "max": 0.9056031703948975
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.22265693545341492,
+          "max": 0.962895393371582
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.069862000644207,
+          "max": 0.8754875063896179
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_gauss_s3.5",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.06840299814939499,
+      "max": 0.957120954990387,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.08299364894628525,
+          "max": 0.8982284069061279
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.22511258721351624,
+          "max": 0.957120954990387
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.06840299814939499,
+          "max": 0.8763125538825989
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_defocus_r3",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.0723377987742424,
+      "max": 0.9648761749267578,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.08627144992351532,
+          "max": 0.9072418212890625
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.2215011715888977,
+          "max": 0.9648761749267578
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.0723377987742424,
+          "max": 0.8759189248085022
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_defocus_r5",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.07253356277942657,
+      "max": 0.9617429971694946,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.08693669736385345,
+          "max": 0.9045717716217041
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.22024285793304443,
+          "max": 0.9617429971694946
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07253356277942657,
+          "max": 0.8769630193710327
+        }
+      ]
+    },
+    {
+      "id": "synth_landscape_defocus_r8",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.07470554113388062,
+      "max": 0.9538785815238953,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.08950809389352798,
+          "max": 0.8944320678710938
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.22385548055171967,
+          "max": 0.9538785815238953
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07470554113388062,
+          "max": 0.8772109746932983
+        }
+      ]
+    },
+    {
+      "id": "synth_building_motion_L9_A0",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.041090548038482666,
+      "max": 0.9431669116020203,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.041090548038482666,
+          "max": 0.9431669116020203
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.09035822749137878,
+          "max": 0.884101152420044
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.1819206178188324,
+          "max": 0.7263984680175781
+        }
+      ]
+    },
+    {
+      "id": "synth_building_motion_L15_A30",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.07032522559165955,
+      "max": 0.881596028804779,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.07032522559165955,
+          "max": 0.881596028804779
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.12096728384494781,
+          "max": 0.8409693241119385
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.17685766518115997,
+          "max": 0.7730987668037415
+        }
+      ]
+    },
+    {
+      "id": "synth_text_motion_L9_A0",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 4756,
+      "clipPct": 2.419026692708333,
+      "min": 0.013739824295043945,
+      "max": 1.1255414485931396,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 1555,
+          "min": 0.02039606124162674,
+          "max": 1.1109254360198975
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 1471,
+          "min": 0.019472306594252586,
+          "max": 1.0981627702713013
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 1730,
+          "min": 0.013739824295043945,
+          "max": 1.1255414485931396
+        }
+      ]
+    },
+    {
+      "id": "synth_text_motion_L15_A30",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 7,
+      "clipPct": 0.0035603841145833335,
+      "min": 0.1632525473833084,
+      "max": 1.0155221223831177,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 3,
+          "min": 0.16547510027885437,
+          "max": 1.0155221223831177
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 3,
+          "min": 0.1632525473833084,
+          "max": 1.012554407119751
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 1,
+          "min": 0.17074476182460785,
+          "max": 1.0045017004013062
+        }
+      ]
+    },
+    {
+      "id": "synth_text_motion_L21_A90",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 50,
+      "above1": 0,
+      "clipPct": 0.025431315104166668,
+      "min": -0.022547338157892227,
+      "max": 0.978933572769165,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 18,
+          "above1": 0,
+          "min": -0.022547338157892227,
+          "max": 0.974056601524353
+        },
+        {
+          "name": "G",
+          "below0": 16,
+          "above1": 0,
+          "min": -0.021887674927711487,
+          "max": 0.9747416377067566
+        },
+        {
+          "name": "B",
+          "below0": 16,
+          "above1": 0,
+          "min": -0.020892467349767685,
+          "max": 0.978933572769165
+        }
+      ]
+    },
+    {
+      "id": "synth_text_motion_L17_A135",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.5031750798225403,
+      "max": 0.9459160566329956,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.5032318234443665,
+          "max": 0.9448171257972717
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.5042041540145874,
+          "max": 0.9459160566329956
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.5031750798225403,
+          "max": 0.9456263780593872
+        }
+      ]
+    },
+    {
+      "id": "synth_text_gauss_s1.0",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.12772341072559357,
+      "max": 0.952573299407959,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.13356447219848633,
+          "max": 0.952573299407959
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.13044540584087372,
+          "max": 0.9481953382492065
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.12772341072559357,
+          "max": 0.9480641484260559
+        }
+      ]
+    },
+    {
+      "id": "synth_text_gauss_s2.0",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.2826586365699768,
+      "max": 0.9383845925331116,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.28966522216796875,
+          "max": 0.9379109740257263
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.2872960567474365,
+          "max": 0.9383845925331116
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.2826586365699768,
+          "max": 0.9359951019287109
+        }
+      ]
+    },
+    {
+      "id": "synth_text_gauss_s3.5",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.5125869512557983,
+      "max": 0.9264554977416992,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.5125869512557983,
+          "max": 0.9264554977416992
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.5137755274772644,
+          "max": 0.9253628253936768
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.5143539309501648,
+          "max": 0.924622654914856
+        }
+      ]
+    },
+    {
+      "id": "synth_text_defocus_r3",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 0,
+      "clipPct": 0,
+      "min": 0.2302030473947525,
+      "max": 0.955224335193634,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.23335768282413483,
+          "max": 0.955224335193634
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.2302030473947525,
+          "max": 0.9499889016151428
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.2310885637998581,
+          "max": 0.9494547247886658
+        }
+      ]
+    },
+    {
+      "id": "synth_text_defocus_r5",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 1105,
+      "clipPct": 0.5620320638020833,
+      "min": 0.2924213111400604,
+      "max": 1.0537669658660889,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 358,
+          "min": 0.2930009663105011,
+          "max": 1.0533459186553955
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 379,
+          "min": 0.292762815952301,
+          "max": 1.0537669658660889
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 368,
+          "min": 0.2924213111400604,
+          "max": 1.051015853881836
+        }
+      ]
+    },
+    {
+      "id": "synth_text_defocus_r8",
+      "kind": "synthetic",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 0,
+      "above1": 4,
+      "clipPct": 0.002034505208333333,
+      "min": 0.2852787673473358,
+      "max": 1.004875898361206,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 1,
+          "min": 0.2865208387374878,
+          "max": 1.0031991004943848
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 2,
+          "min": 0.2855639159679413,
+          "max": 1.004875898361206
+        },
+        {
+          "name": "B",
+          "below0": 0,
+          "above1": 1,
+          "min": 0.2852787673473358,
+          "max": 1.0029376745224
+        }
+      ]
+    },
+    {
+      "id": "real_img13_as_is",
+      "kind": "real_noref",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 85435,
+      "above1": 103090,
+      "clipPct": 95.88877360026041,
+      "min": -51.76827621459961,
+      "max": 60.849205017089844,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 31091,
+          "above1": 31795,
+          "min": -50.7541618347168,
+          "max": 58.732906341552734
+        },
+        {
+          "name": "G",
+          "below0": 26787,
+          "above1": 36069,
+          "min": -40.12041473388672,
+          "max": 60.849205017089844
+        },
+        {
+          "name": "B",
+          "below0": 27557,
+          "above1": 35226,
+          "min": -51.76827621459961,
+          "max": 59.72732162475586
+        }
+      ]
+    },
+    {
+      "id": "real_img0_as_is",
+      "kind": "real_noref",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 71103,
+      "above1": 121247,
+      "clipPct": 97.83426920572916,
+      "min": -126.54846954345703,
+      "max": 116.19080352783203,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 22850,
+          "above1": 41020,
+          "min": -65.27754211425781,
+          "max": 116.19080352783203
+        },
+        {
+          "name": "G",
+          "below0": 17139,
+          "above1": 47164,
+          "min": -85.50507354736328,
+          "max": 114.30999755859375
+        },
+        {
+          "name": "B",
+          "below0": 31114,
+          "above1": 33063,
+          "min": -126.54846954345703,
+          "max": 82.31095123291016
+        }
+      ]
+    },
+    {
+      "id": "real_img101_as_is",
+      "kind": "real_noref",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 2876,
+      "above1": 3,
+      "clipPct": 1.4643351236979165,
+      "min": -0.014894478023052216,
+      "max": 1.0016541481018066,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 2210,
+          "above1": 3,
+          "min": -0.014894478023052216,
+          "max": 1.0016541481018066
+        },
+        {
+          "name": "G",
+          "below0": 663,
+          "above1": 0,
+          "min": -0.008018877357244492,
+          "max": 0.9983990788459778
+        },
+        {
+          "name": "B",
+          "below0": 3,
+          "above1": 0,
+          "min": -0.001776883378624916,
+          "max": 0.9985361099243164
+        }
+      ]
+    },
+    {
+      "id": "real_img104_as_is",
+      "kind": "real_noref",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 1131,
+      "above1": 3,
+      "clipPct": 0.5767822265625,
+      "min": -0.01828008145093918,
+      "max": 1.0241963863372803,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 771,
+          "above1": 1,
+          "min": -0.00817444734275341,
+          "max": 1.0041104555130005
+        },
+        {
+          "name": "G",
+          "below0": 162,
+          "above1": 1,
+          "min": -0.014921091496944427,
+          "max": 1.0055989027023315
+        },
+        {
+          "name": "B",
+          "below0": 198,
+          "above1": 1,
+          "min": -0.01828008145093918,
+          "max": 1.0241963863372803
+        }
+      ]
+    },
+    {
+      "id": "real_img10_as_is",
+      "kind": "real_noref",
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "below0": 4894,
+      "above1": 1956,
+      "clipPct": 3.4840901692708335,
+      "min": -0.08998189121484756,
+      "max": 1.091538429260254,
+      "channels": [
+        {
+          "name": "R",
+          "below0": 0,
+          "above1": 1956,
+          "min": 0.018432054668664932,
+          "max": 1.091538429260254
+        },
+        {
+          "name": "G",
+          "below0": 0,
+          "above1": 0,
+          "min": 0.0010205693542957306,
+          "max": 0.7474467754364014
+        },
+        {
+          "name": "B",
+          "below0": 4894,
+          "above1": 0,
+          "min": -0.08998189121484756,
+          "max": 0.7916088700294495
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "synth_landscape_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 4.07,
+        "inferenceMs": 4215.27,
+        "postprocessMs": 28.2
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.067787,
+        "max": 0.96587
+      },
+      "restored_png": "restored/synth_landscape_motion_L9_A0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 39.3621,
+        "psnr_restored_vs_clean": 36.5891,
+        "psnr_delta": -2.773,
+        "ssim_blur_vs_clean": 0.989138,
+        "ssim_restored_vs_clean": 0.988317,
+        "ssim_delta": -0.000821
+      }
+    },
+    {
+      "id": "synth_landscape_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 1.37,
+        "inferenceMs": 4588.64,
+        "postprocessMs": 7.78
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.074673,
+        "max": 0.959466
+      },
+      "restored_png": "restored/synth_landscape_motion_L15_A30.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 33.6512,
+        "psnr_restored_vs_clean": 36.3982,
+        "psnr_delta": 2.747,
+        "ssim_blur_vs_clean": 0.968725,
+        "ssim_restored_vs_clean": 0.983337,
+        "ssim_delta": 0.014612
+      }
+    },
+    {
+      "id": "synth_landscape_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.73,
+        "inferenceMs": 4601.43,
+        "postprocessMs": 5.59
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.075869,
+        "max": 0.958765
+      },
+      "restored_png": "restored/synth_landscape_motion_L21_A90.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 28.9375,
+        "psnr_restored_vs_clean": 28.3048,
+        "psnr_delta": -0.6327,
+        "ssim_blur_vs_clean": 0.940948,
+        "ssim_restored_vs_clean": 0.944379,
+        "ssim_delta": 0.003431
+      }
+    },
+    {
+      "id": "synth_landscape_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.74,
+        "inferenceMs": 4629.97,
+        "postprocessMs": 7.32
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.080401,
+        "max": 0.957075
+      },
+      "restored_png": "restored/synth_landscape_motion_L17_A135.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 31.2297,
+        "psnr_restored_vs_clean": 35.9172,
+        "psnr_delta": 4.6875,
+        "ssim_blur_vs_clean": 0.953396,
+        "ssim_restored_vs_clean": 0.982525,
+        "ssim_delta": 0.029129
+      }
+    },
+    {
+      "id": "synth_landscape_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.9,
+        "inferenceMs": 4727.86,
+        "postprocessMs": 4.47
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.073748,
+        "max": 0.964455
+      },
+      "restored_png": "restored/synth_landscape_gauss_s1.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 37.8939,
+        "psnr_restored_vs_clean": 35.8562,
+        "psnr_delta": -2.0378,
+        "ssim_blur_vs_clean": 0.98651,
+        "ssim_restored_vs_clean": 0.984328,
+        "ssim_delta": -0.002182
+      }
+    },
+    {
+      "id": "synth_landscape_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.71,
+        "inferenceMs": 4918.39,
+        "postprocessMs": 4.28
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.069862,
+        "max": 0.962895
+      },
+      "restored_png": "restored/synth_landscape_gauss_s2.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 34.5677,
+        "psnr_restored_vs_clean": 34.3754,
+        "psnr_delta": -0.1923,
+        "ssim_blur_vs_clean": 0.97392,
+        "ssim_restored_vs_clean": 0.976195,
+        "ssim_delta": 0.002275
+      }
+    },
+    {
+      "id": "synth_landscape_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.76,
+        "inferenceMs": 4591.3,
+        "postprocessMs": 5.44
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.068403,
+        "max": 0.957121
+      },
+      "restored_png": "restored/synth_landscape_gauss_s3.5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 32.1041,
+        "psnr_restored_vs_clean": 32.5282,
+        "psnr_delta": 0.4241,
+        "ssim_blur_vs_clean": 0.960861,
+        "ssim_restored_vs_clean": 0.965541,
+        "ssim_delta": 0.00468
+      }
+    },
+    {
+      "id": "synth_landscape_defocus_r3",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.72,
+        "inferenceMs": 4438.88,
+        "postprocessMs": 4.45
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.072338,
+        "max": 0.964876
+      },
+      "restored_png": "restored/synth_landscape_defocus_r3.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 35.061,
+        "psnr_restored_vs_clean": 35.7212,
+        "psnr_delta": 0.6602,
+        "ssim_blur_vs_clean": 0.976077,
+        "ssim_restored_vs_clean": 0.982312,
+        "ssim_delta": 0.006235
+      }
+    },
+    {
+      "id": "synth_landscape_defocus_r5",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.92,
+        "inferenceMs": 4696.84,
+        "postprocessMs": 7.88
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.072534,
+        "max": 0.961743
+      },
+      "restored_png": "restored/synth_landscape_defocus_r5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 32.776,
+        "psnr_restored_vs_clean": 34.7559,
+        "psnr_delta": 1.9799,
+        "ssim_blur_vs_clean": 0.962928,
+        "ssim_restored_vs_clean": 0.978066,
+        "ssim_delta": 0.015138
+      }
+    },
+    {
+      "id": "synth_landscape_defocus_r8",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.85,
+        "inferenceMs": 4943.51,
+        "postprocessMs": 5.37
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.074706,
+        "max": 0.953879
+      },
+      "restored_png": "restored/synth_landscape_defocus_r8.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 30.8754,
+        "psnr_restored_vs_clean": 32.1779,
+        "psnr_delta": 1.3025,
+        "ssim_blur_vs_clean": 0.951242,
+        "ssim_restored_vs_clean": 0.963641,
+        "ssim_delta": 0.012399
+      }
+    },
+    {
+      "id": "synth_building_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.67,
+        "inferenceMs": 4645.1,
+        "postprocessMs": 5.53
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.041091,
+        "max": 0.943167
+      },
+      "restored_png": "restored/synth_building_motion_L9_A0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 18.9944,
+        "psnr_restored_vs_clean": 20.0825,
+        "psnr_delta": 1.0881,
+        "ssim_blur_vs_clean": 0.674981,
+        "ssim_restored_vs_clean": 0.729159,
+        "ssim_delta": 0.054178
+      }
+    },
+    {
+      "id": "synth_building_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.66,
+        "inferenceMs": 4706.58,
+        "postprocessMs": 5.45
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.070325,
+        "max": 0.881596
+      },
+      "restored_png": "restored/synth_building_motion_L15_A30.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 15.9961,
+        "psnr_restored_vs_clean": 20.6149,
+        "psnr_delta": 4.6189,
+        "ssim_blur_vs_clean": 0.271203,
+        "ssim_restored_vs_clean": 0.76487,
+        "ssim_delta": 0.493667
+      }
+    },
+    {
+      "id": "synth_building_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.74,
+        "inferenceMs": 4546.46,
+        "postprocessMs": 7.8
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.134342,
+        "max": 0.936711
+      },
+      "restored_png": "restored/synth_building_motion_L21_A90.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 16.7363,
+        "psnr_restored_vs_clean": 18.8347,
+        "psnr_delta": 2.0984,
+        "ssim_blur_vs_clean": 0.462653,
+        "ssim_restored_vs_clean": 0.665937,
+        "ssim_delta": 0.203284
+      }
+    },
+    {
+      "id": "synth_building_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.85,
+        "inferenceMs": 4879.68,
+        "postprocessMs": 5.6
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.102828,
+        "max": 0.883699
+      },
+      "restored_png": "restored/synth_building_motion_L17_A135.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 15.583,
+        "psnr_restored_vs_clean": 16.7346,
+        "psnr_delta": 1.1516,
+        "ssim_blur_vs_clean": 0.219401,
+        "ssim_restored_vs_clean": 0.411336,
+        "ssim_delta": 0.191935
+      }
+    },
+    {
+      "id": "synth_building_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.7,
+        "inferenceMs": 4705.86,
+        "postprocessMs": 19.63
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 102241,
+        "above1": 89928,
+        "clipPct": 97.7422,
+        "min": -122.449333,
+        "max": 99.662033
+      },
+      "restored_png": "restored/synth_building_gauss_s1.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 21.4692,
+        "psnr_restored_vs_clean": 5.4531,
+        "psnr_delta": -16.0161,
+        "ssim_blur_vs_clean": 0.792518,
+        "ssim_restored_vs_clean": 0.016109,
+        "ssim_delta": -0.776409
+      }
+    },
+    {
+      "id": "synth_building_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.64,
+        "inferenceMs": 4658.08,
+        "postprocessMs": 7.19
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 67564,
+        "above1": 72271,
+        "clipPct": 71.1238,
+        "min": -5.386775,
+        "max": 7.047167
+      },
+      "restored_png": "restored/synth_building_gauss_s2.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 17.7347,
+        "psnr_restored_vs_clean": 6.444,
+        "psnr_delta": -11.2907,
+        "ssim_blur_vs_clean": 0.475489,
+        "ssim_restored_vs_clean": 0.056517,
+        "ssim_delta": -0.418972
+      }
+    },
+    {
+      "id": "synth_building_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.63,
+        "inferenceMs": 4623.31,
+        "postprocessMs": 7.03
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 53232,
+        "above1": 138677,
+        "clipPct": 97.61,
+        "min": -49.22316,
+        "max": 87.317764
+      },
+      "restored_png": "restored/synth_building_gauss_s3.5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 16.1703,
+        "psnr_restored_vs_clean": 5.7263,
+        "psnr_delta": -10.4441,
+        "ssim_blur_vs_clean": 0.28052,
+        "ssim_restored_vs_clean": 0.064141,
+        "ssim_delta": -0.216379
+      }
+    },
+    {
+      "id": "synth_building_defocus_r3",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.6,
+        "inferenceMs": 4591.61,
+        "postprocessMs": 4.54
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.11533,
+        "max": 0.891296
+      },
+      "restored_png": "restored/synth_building_defocus_r3.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 17.9674,
+        "psnr_restored_vs_clean": 18.1516,
+        "psnr_delta": 0.1842,
+        "ssim_blur_vs_clean": 0.497183,
+        "ssim_restored_vs_clean": 0.55547,
+        "ssim_delta": 0.058287
+      }
+    },
+    {
+      "id": "synth_building_defocus_r5",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.52,
+        "inferenceMs": 4767.98,
+        "postprocessMs": 6.15
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.118901,
+        "max": 0.886535
+      },
+      "restored_png": "restored/synth_building_defocus_r5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 16.2504,
+        "psnr_restored_vs_clean": 18.0671,
+        "psnr_delta": 1.8166,
+        "ssim_blur_vs_clean": 0.289475,
+        "ssim_restored_vs_clean": 0.530988,
+        "ssim_delta": 0.241513
+      }
+    },
+    {
+      "id": "synth_building_defocus_r8",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.37,
+        "inferenceMs": 4780.14,
+        "postprocessMs": 6.99
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.199303,
+        "max": 0.841394
+      },
+      "restored_png": "restored/synth_building_defocus_r8.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 15.4905,
+        "psnr_restored_vs_clean": 16.6867,
+        "psnr_delta": 1.1962,
+        "ssim_blur_vs_clean": 0.181522,
+        "ssim_restored_vs_clean": 0.377363,
+        "ssim_delta": 0.195842
+      }
+    },
+    {
+      "id": "synth_text_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.37,
+        "inferenceMs": 4663.49,
+        "postprocessMs": 5.69
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 4756,
+        "clipPct": 2.419,
+        "min": 0.01374,
+        "max": 1.125541
+      },
+      "restored_png": "restored/synth_text_motion_L9_A0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 19.8138,
+        "psnr_restored_vs_clean": 19.6286,
+        "psnr_delta": -0.1852,
+        "ssim_blur_vs_clean": 0.904828,
+        "ssim_restored_vs_clean": 0.899993,
+        "ssim_delta": -0.004835
+      }
+    },
+    {
+      "id": "synth_text_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.53,
+        "inferenceMs": 4894.19,
+        "postprocessMs": 3.99
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 7,
+        "clipPct": 0.0036,
+        "min": 0.163253,
+        "max": 1.015522
+      },
+      "restored_png": "restored/synth_text_motion_L15_A30.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 14.0855,
+        "psnr_restored_vs_clean": 13.3033,
+        "psnr_delta": -0.7822,
+        "ssim_blur_vs_clean": 0.65987,
+        "ssim_restored_vs_clean": 0.642328,
+        "ssim_delta": -0.017543
+      }
+    },
+    {
+      "id": "synth_text_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.4,
+        "inferenceMs": 4620.85,
+        "postprocessMs": 3.89
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 50,
+        "above1": 0,
+        "clipPct": 0.0254,
+        "min": -0.022547,
+        "max": 0.978934
+      },
+      "restored_png": "restored/synth_text_motion_L21_A90.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 14.264,
+        "psnr_restored_vs_clean": 14.2571,
+        "psnr_delta": -0.0069,
+        "ssim_blur_vs_clean": 0.655742,
+        "ssim_restored_vs_clean": 0.651725,
+        "ssim_delta": -0.004017
+      }
+    },
+    {
+      "id": "synth_text_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.62,
+        "inferenceMs": 4718.5,
+        "postprocessMs": 3.41
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.503175,
+        "max": 0.945916
+      },
+      "restored_png": "restored/synth_text_motion_L17_A135.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 13.4796,
+        "psnr_restored_vs_clean": 13.4538,
+        "psnr_delta": -0.0258,
+        "ssim_blur_vs_clean": 0.606426,
+        "ssim_restored_vs_clean": 0.603191,
+        "ssim_delta": -0.003236
+      }
+    },
+    {
+      "id": "synth_text_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.33,
+        "inferenceMs": 4755.88,
+        "postprocessMs": 3.94
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.127723,
+        "max": 0.952573
+      },
+      "restored_png": "restored/synth_text_gauss_s1.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 16.3507,
+        "psnr_restored_vs_clean": 16.3064,
+        "psnr_delta": -0.0443,
+        "ssim_blur_vs_clean": 0.820669,
+        "ssim_restored_vs_clean": 0.822185,
+        "ssim_delta": 0.001516
+      }
+    },
+    {
+      "id": "synth_text_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 1.16,
+        "inferenceMs": 4379.87,
+        "postprocessMs": 3.38
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.282659,
+        "max": 0.938385
+      },
+      "restored_png": "restored/synth_text_gauss_s2.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 14.4602,
+        "psnr_restored_vs_clean": 14.4636,
+        "psnr_delta": 0.0035,
+        "ssim_blur_vs_clean": 0.700682,
+        "ssim_restored_vs_clean": 0.703289,
+        "ssim_delta": 0.002607
+      }
+    },
+    {
+      "id": "synth_text_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.83,
+        "inferenceMs": 4799.87,
+        "postprocessMs": 4.3
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.512587,
+        "max": 0.926455
+      },
+      "restored_png": "restored/synth_text_gauss_s3.5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 13.7654,
+        "psnr_restored_vs_clean": 13.65,
+        "psnr_delta": -0.1155,
+        "ssim_blur_vs_clean": 0.641631,
+        "ssim_restored_vs_clean": 0.63638,
+        "ssim_delta": -0.005251
+      }
+    },
+    {
+      "id": "synth_text_defocus_r3",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.64,
+        "inferenceMs": 4601.22,
+        "postprocessMs": 4.12
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.230203,
+        "max": 0.955224
+      },
+      "restored_png": "restored/synth_text_defocus_r3.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 14.3972,
+        "psnr_restored_vs_clean": 14.7144,
+        "psnr_delta": 0.3171,
+        "ssim_blur_vs_clean": 0.701451,
+        "ssim_restored_vs_clean": 0.727359,
+        "ssim_delta": 0.025908
+      }
+    },
+    {
+      "id": "synth_text_defocus_r5",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.74,
+        "inferenceMs": 4753.2,
+        "postprocessMs": 3.28
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 1105,
+        "clipPct": 0.562,
+        "min": 0.292421,
+        "max": 1.053767
+      },
+      "restored_png": "restored/synth_text_defocus_r5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 13.9566,
+        "psnr_restored_vs_clean": 14.1646,
+        "psnr_delta": 0.2079,
+        "ssim_blur_vs_clean": 0.647777,
+        "ssim_restored_vs_clean": 0.667683,
+        "ssim_delta": 0.019906
+      }
+    },
+    {
+      "id": "synth_text_defocus_r8",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.37,
+        "inferenceMs": 4710.29,
+        "postprocessMs": 4.4
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 4,
+        "clipPct": 0.002,
+        "min": 0.285279,
+        "max": 1.004876
+      },
+      "restored_png": "restored/synth_text_defocus_r8.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 13.497,
+        "psnr_restored_vs_clean": 12.9886,
+        "psnr_delta": -0.5084,
+        "ssim_blur_vs_clean": 0.609928,
+        "ssim_restored_vs_clean": 0.613026,
+        "ssim_delta": 0.003098
+      }
+    },
+    {
+      "id": "synth_texture_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.51,
+        "inferenceMs": 4627.42,
+        "postprocessMs": 6.1
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 1,
+        "above1": 0,
+        "clipPct": 0.0005,
+        "min": -0.012104,
+        "max": 0.576224
+      },
+      "restored_png": "restored/synth_texture_motion_L9_A0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.499,
+        "psnr_restored_vs_clean": 25.366,
+        "psnr_delta": -0.133,
+        "ssim_blur_vs_clean": 0.615652,
+        "ssim_restored_vs_clean": 0.631078,
+        "ssim_delta": 0.015426
+      }
+    },
+    {
+      "id": "synth_texture_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.56,
+        "inferenceMs": 4736.69,
+        "postprocessMs": 5.74
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.004042,
+        "max": 0.500386
+      },
+      "restored_png": "restored/synth_texture_motion_L15_A30.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.8216,
+        "psnr_restored_vs_clean": 26.1561,
+        "psnr_delta": 1.3344,
+        "ssim_blur_vs_clean": 0.572505,
+        "ssim_restored_vs_clean": 0.700252,
+        "ssim_delta": 0.127748
+      }
+    },
+    {
+      "id": "synth_texture_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.31,
+        "inferenceMs": 4593.22,
+        "postprocessMs": 4.62
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.062236,
+        "max": 0.409641
+      },
+      "restored_png": "restored/synth_texture_motion_L21_A90.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.2721,
+        "psnr_restored_vs_clean": 23.079,
+        "psnr_delta": -0.1931,
+        "ssim_blur_vs_clean": 0.327873,
+        "ssim_restored_vs_clean": 0.292401,
+        "ssim_delta": -0.035472
+      }
+    },
+    {
+      "id": "synth_texture_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.32,
+        "inferenceMs": 4666.85,
+        "postprocessMs": 4.71
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.031848,
+        "max": 0.511468
+      },
+      "restored_png": "restored/synth_texture_motion_L17_A135.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.6403,
+        "psnr_restored_vs_clean": 24.554,
+        "psnr_delta": 0.9137,
+        "ssim_blur_vs_clean": 0.434863,
+        "ssim_restored_vs_clean": 0.565014,
+        "ssim_delta": 0.130151
+      }
+    },
+    {
+      "id": "synth_texture_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.32,
+        "inferenceMs": 4464.11,
+        "postprocessMs": 7
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.035953,
+        "max": 0.507829
+      },
+      "restored_png": "restored/synth_texture_gauss_s1.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 26.8958,
+        "psnr_restored_vs_clean": 26.9271,
+        "psnr_delta": 0.0313,
+        "ssim_blur_vs_clean": 0.760616,
+        "ssim_restored_vs_clean": 0.764884,
+        "ssim_delta": 0.004268
+      }
+    },
+    {
+      "id": "synth_texture_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.79,
+        "inferenceMs": 4203.89,
+        "postprocessMs": 5.18
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 75403,
+        "above1": 105314,
+        "clipPct": 91.9174,
+        "min": -24.238186,
+        "max": 28.380159
+      },
+      "restored_png": "restored/synth_texture_gauss_s2.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.4349,
+        "psnr_restored_vs_clean": 4.3267,
+        "psnr_delta": -21.1082,
+        "ssim_blur_vs_clean": 0.620352,
+        "ssim_restored_vs_clean": 0.005028,
+        "ssim_delta": -0.615324
+      }
+    },
+    {
+      "id": "synth_texture_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.38,
+        "inferenceMs": 4579.35,
+        "postprocessMs": 8.1
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 95293,
+        "above1": 72951,
+        "clipPct": 85.5733,
+        "min": -10.47984,
+        "max": 12.17615
+      },
+      "restored_png": "restored/synth_texture_gauss_s3.5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.1673,
+        "psnr_restored_vs_clean": 5.5967,
+        "psnr_delta": -18.5706,
+        "ssim_blur_vs_clean": 0.460846,
+        "ssim_restored_vs_clean": 0.005608,
+        "ssim_delta": -0.455238
+      }
+    },
+    {
+      "id": "synth_texture_defocus_r3",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.54,
+        "inferenceMs": 4703.81,
+        "postprocessMs": 6
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.029993,
+        "max": 0.494862
+      },
+      "restored_png": "restored/synth_texture_defocus_r3.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.596,
+        "psnr_restored_vs_clean": 25.3398,
+        "psnr_delta": -0.2562,
+        "ssim_blur_vs_clean": 0.648336,
+        "ssim_restored_vs_clean": 0.655408,
+        "ssim_delta": 0.007072
+      }
+    },
+    {
+      "id": "synth_texture_defocus_r5",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.37,
+        "inferenceMs": 4821.51,
+        "postprocessMs": 4.52
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.066898,
+        "max": 0.377317
+      },
+      "restored_png": "restored/synth_texture_defocus_r5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.6012,
+        "psnr_restored_vs_clean": 24.5958,
+        "psnr_delta": -0.0054,
+        "ssim_blur_vs_clean": 0.507333,
+        "ssim_restored_vs_clean": 0.513142,
+        "ssim_delta": 0.005809
+      }
+    },
+    {
+      "id": "synth_texture_defocus_r8",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 1.09,
+        "inferenceMs": 4806.74,
+        "postprocessMs": 5.92
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.091617,
+        "max": 0.334256
+      },
+      "restored_png": "restored/synth_texture_defocus_r8.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.4028,
+        "psnr_restored_vs_clean": 23.5025,
+        "psnr_delta": 0.0996,
+        "ssim_blur_vs_clean": 0.356944,
+        "ssim_restored_vs_clean": 0.366849,
+        "ssim_delta": 0.009905
+      }
+    },
+    {
+      "id": "synth_vegetation_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 1.05,
+        "inferenceMs": 4831.56,
+        "postprocessMs": 4.72
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 28906,
+        "above1": 0,
+        "clipPct": 14.7024,
+        "min": -0.096438,
+        "max": 0.796907
+      },
+      "restored_png": "restored/synth_vegetation_motion_L9_A0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.188,
+        "psnr_restored_vs_clean": 25.1728,
+        "psnr_delta": 0.9848,
+        "ssim_blur_vs_clean": 0.67299,
+        "ssim_restored_vs_clean": 0.799033,
+        "ssim_delta": 0.126042
+      }
+    },
+    {
+      "id": "synth_vegetation_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.67,
+        "inferenceMs": 4675.52,
+        "postprocessMs": 4.86
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 21979,
+        "above1": 0,
+        "clipPct": 11.1791,
+        "min": -0.086489,
+        "max": 0.767867
+      },
+      "restored_png": "restored/synth_vegetation_motion_L15_A30.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.292,
+        "psnr_restored_vs_clean": 24.7258,
+        "psnr_delta": 1.4338,
+        "ssim_blur_vs_clean": 0.614871,
+        "ssim_restored_vs_clean": 0.757533,
+        "ssim_delta": 0.142662
+      }
+    },
+    {
+      "id": "synth_vegetation_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.43,
+        "inferenceMs": 4857.07,
+        "postprocessMs": 4.35
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 75458,
+        "above1": 108444,
+        "clipPct": 93.5374,
+        "min": -22.670074,
+        "max": 30.84161
+      },
+      "restored_png": "restored/synth_vegetation_motion_L21_A90.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.8431,
+        "psnr_restored_vs_clean": 4.1731,
+        "psnr_delta": -20.67,
+        "ssim_blur_vs_clean": 0.740349,
+        "ssim_restored_vs_clean": 0.029755,
+        "ssim_delta": -0.710594
+      }
+    },
+    {
+      "id": "synth_vegetation_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.37,
+        "inferenceMs": 4967.62,
+        "postprocessMs": 4.93
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 22610,
+        "above1": 0,
+        "clipPct": 11.5,
+        "min": -0.087407,
+        "max": 0.759854
+      },
+      "restored_png": "restored/synth_vegetation_motion_L17_A135.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 22.9059,
+        "psnr_restored_vs_clean": 24.5258,
+        "psnr_delta": 1.6199,
+        "ssim_blur_vs_clean": 0.589064,
+        "ssim_restored_vs_clean": 0.750331,
+        "ssim_delta": 0.161267
+      }
+    },
+    {
+      "id": "synth_vegetation_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.48,
+        "inferenceMs": 4785.62,
+        "postprocessMs": 4.44
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 25270,
+        "above1": 0,
+        "clipPct": 12.853,
+        "min": -0.01082,
+        "max": 0.738054
+      },
+      "restored_png": "restored/synth_vegetation_gauss_s1.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 27.0138,
+        "psnr_restored_vs_clean": 27.0529,
+        "psnr_delta": 0.0391,
+        "ssim_blur_vs_clean": 0.839711,
+        "ssim_restored_vs_clean": 0.843336,
+        "ssim_delta": 0.003625
+      }
+    },
+    {
+      "id": "synth_vegetation_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.36,
+        "inferenceMs": 4873.99,
+        "postprocessMs": 4.43
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 18921,
+        "above1": 0,
+        "clipPct": 9.6237,
+        "min": -0.017967,
+        "max": 0.746503
+      },
+      "restored_png": "restored/synth_vegetation_gauss_s2.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.7038,
+        "psnr_restored_vs_clean": 24.9137,
+        "psnr_delta": 0.2099,
+        "ssim_blur_vs_clean": 0.705786,
+        "ssim_restored_vs_clean": 0.724346,
+        "ssim_delta": 0.018559
+      }
+    },
+    {
+      "id": "synth_vegetation_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.41,
+        "inferenceMs": 4694.89,
+        "postprocessMs": 4.09
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 9827,
+        "above1": 0,
+        "clipPct": 4.9983,
+        "min": -0.015326,
+        "max": 0.728455
+      },
+      "restored_png": "restored/synth_vegetation_gauss_s3.5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.3034,
+        "psnr_restored_vs_clean": 23.6684,
+        "psnr_delta": 0.365,
+        "ssim_blur_vs_clean": 0.613091,
+        "ssim_restored_vs_clean": 0.643221,
+        "ssim_delta": 0.030131
+      }
+    },
+    {
+      "id": "synth_vegetation_defocus_r3",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.3,
+        "inferenceMs": 4529.66,
+        "postprocessMs": 4.85
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 21024,
+        "above1": 0,
+        "clipPct": 10.6934,
+        "min": -0.032664,
+        "max": 0.764604
+      },
+      "restored_png": "restored/synth_vegetation_defocus_r3.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.0371,
+        "psnr_restored_vs_clean": 25.2541,
+        "psnr_delta": 0.217,
+        "ssim_blur_vs_clean": 0.725397,
+        "ssim_restored_vs_clean": 0.745247,
+        "ssim_delta": 0.01985
+      }
+    },
+    {
+      "id": "synth_vegetation_defocus_r5",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.39,
+        "inferenceMs": 4790.67,
+        "postprocessMs": 4.36
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 21202,
+        "above1": 0,
+        "clipPct": 10.7839,
+        "min": -0.044599,
+        "max": 0.763077
+      },
+      "restored_png": "restored/synth_vegetation_defocus_r5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.6845,
+        "psnr_restored_vs_clean": 24.1495,
+        "psnr_delta": 0.465,
+        "ssim_blur_vs_clean": 0.621776,
+        "ssim_restored_vs_clean": 0.667344,
+        "ssim_delta": 0.045568
+      }
+    },
+    {
+      "id": "synth_vegetation_defocus_r8",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.31,
+        "inferenceMs": 4297.55,
+        "postprocessMs": 5.77
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 18519,
+        "above1": 0,
+        "clipPct": 9.4193,
+        "min": -0.040606,
+        "max": 0.770269
+      },
+      "restored_png": "restored/synth_vegetation_defocus_r8.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 22.5682,
+        "psnr_restored_vs_clean": 23.1937,
+        "psnr_delta": 0.6255,
+        "ssim_blur_vs_clean": 0.558509,
+        "ssim_restored_vs_clean": 0.614415,
+        "ssim_delta": 0.055906
+      }
+    },
+    {
+      "id": "synth_natural_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.46,
+        "inferenceMs": 4501.61,
+        "postprocessMs": 4.27
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 4,
+        "above1": 0,
+        "clipPct": 0.002,
+        "min": -0.014801,
+        "max": 0.754238
+      },
+      "restored_png": "restored/synth_natural_motion_L9_A0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.24,
+        "psnr_restored_vs_clean": 28.0662,
+        "psnr_delta": 3.8262,
+        "ssim_blur_vs_clean": 0.647247,
+        "ssim_restored_vs_clean": 0.805663,
+        "ssim_delta": 0.158416
+      }
+    },
+    {
+      "id": "synth_natural_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.35,
+        "inferenceMs": 4503.89,
+        "postprocessMs": 4.31
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 126,
+        "above1": 0,
+        "clipPct": 0.0641,
+        "min": -0.044916,
+        "max": 0.750433
+      },
+      "restored_png": "restored/synth_natural_motion_L15_A30.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.758,
+        "psnr_restored_vs_clean": 28.0954,
+        "psnr_delta": 4.3374,
+        "ssim_blur_vs_clean": 0.622995,
+        "ssim_restored_vs_clean": 0.81026,
+        "ssim_delta": 0.187265
+      }
+    },
+    {
+      "id": "synth_natural_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.31,
+        "inferenceMs": 4294.55,
+        "postprocessMs": 5.84
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.055514,
+        "max": 0.73113
+      },
+      "restored_png": "restored/synth_natural_motion_L21_A90.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 29.7196,
+        "psnr_restored_vs_clean": 32.5936,
+        "psnr_delta": 2.874,
+        "ssim_blur_vs_clean": 0.76847,
+        "ssim_restored_vs_clean": 0.846377,
+        "ssim_delta": 0.077907
+      }
+    },
+    {
+      "id": "synth_natural_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.62,
+        "inferenceMs": 4635.63,
+        "postprocessMs": 4.57
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.01983,
+        "max": 0.758822
+      },
+      "restored_png": "restored/synth_natural_motion_L17_A135.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.5458,
+        "psnr_restored_vs_clean": 26.121,
+        "psnr_delta": 2.5753,
+        "ssim_blur_vs_clean": 0.57737,
+        "ssim_restored_vs_clean": 0.708317,
+        "ssim_delta": 0.130947
+      }
+    },
+    {
+      "id": "synth_natural_gauss_s1.0",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 1
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.72,
+        "inferenceMs": 5011.69,
+        "postprocessMs": 5.23
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 45305,
+        "above1": 143353,
+        "clipPct": 95.9564,
+        "min": -30.887594,
+        "max": 65.26545
+      },
+      "restored_png": "restored/synth_natural_gauss_s1.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 28.9191,
+        "psnr_restored_vs_clean": 4.3043,
+        "psnr_delta": -24.6148,
+        "ssim_blur_vs_clean": 0.84318,
+        "ssim_restored_vs_clean": 0.019164,
+        "ssim_delta": -0.824015
+      }
+    },
+    {
+      "id": "synth_natural_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.47,
+        "inferenceMs": 4595.53,
+        "postprocessMs": 6.41
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.071945,
+        "max": 0.741801
+      },
+      "restored_png": "restored/synth_natural_gauss_s2.0.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.5522,
+        "psnr_restored_vs_clean": 25.8123,
+        "psnr_delta": 0.2601,
+        "ssim_blur_vs_clean": 0.70836,
+        "ssim_restored_vs_clean": 0.729407,
+        "ssim_delta": 0.021047
+      }
+    },
+    {
+      "id": "synth_natural_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.31,
+        "inferenceMs": 4924.76,
+        "postprocessMs": 4.32
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.092834,
+        "max": 0.7163
+      },
+      "restored_png": "restored/synth_natural_gauss_s3.5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.163,
+        "psnr_restored_vs_clean": 24.3963,
+        "psnr_delta": 0.2333,
+        "ssim_blur_vs_clean": 0.620898,
+        "ssim_restored_vs_clean": 0.638498,
+        "ssim_delta": 0.0176
+      }
+    },
+    {
+      "id": "synth_natural_defocus_r3",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "defocus",
+        "radius": 3
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.48,
+        "inferenceMs": 4797.02,
+        "postprocessMs": 5.09
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.055174,
+        "max": 0.748394
+      },
+      "restored_png": "restored/synth_natural_defocus_r3.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.7026,
+        "psnr_restored_vs_clean": 25.7507,
+        "psnr_delta": 0.048,
+        "ssim_blur_vs_clean": 0.718449,
+        "ssim_restored_vs_clean": 0.725841,
+        "ssim_delta": 0.007393
+      }
+    },
+    {
+      "id": "synth_natural_defocus_r5",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.36,
+        "inferenceMs": 4517.23,
+        "postprocessMs": 7.13
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.085033,
+        "max": 0.732153
+      },
+      "restored_png": "restored/synth_natural_defocus_r5.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.2318,
+        "psnr_restored_vs_clean": 24.3777,
+        "psnr_delta": 0.146,
+        "ssim_blur_vs_clean": 0.618324,
+        "ssim_restored_vs_clean": 0.6348,
+        "ssim_delta": 0.016476
+      }
+    },
+    {
+      "id": "synth_natural_defocus_r8",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "defocus",
+        "radius": 8
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.36,
+        "inferenceMs": 4901.8,
+        "postprocessMs": 4.39
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 0,
+        "above1": 0,
+        "clipPct": 0,
+        "min": 0.085167,
+        "max": 0.709156
+      },
+      "restored_png": "restored/synth_natural_defocus_r8.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.5421,
+        "psnr_restored_vs_clean": 23.8065,
+        "psnr_delta": 0.2643,
+        "ssim_blur_vs_clean": 0.57166,
+        "ssim_restored_vs_clean": 0.601025,
+        "ssim_delta": 0.029365
+      }
+    },
+    {
+      "id": "photo_img1_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "motion",
+        "length": 13,
+        "angle_deg": 15
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.52,
+        "inferenceMs": 4613.26,
+        "postprocessMs": 7.07
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 103,
+        "above1": 1,
+        "clipPct": 0.0529,
+        "min": -0.095033,
+        "max": 1.001289
+      },
+      "restored_png": "restored/photo_img1_motion.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.4663,
+        "psnr_restored_vs_clean": 29.3305,
+        "psnr_delta": 3.8642,
+        "ssim_blur_vs_clean": 0.811608,
+        "ssim_restored_vs_clean": 0.918986,
+        "ssim_delta": 0.107378
+      }
+    },
+    {
+      "id": "photo_img2_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "motion",
+        "length": 19,
+        "angle_deg": 70
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.44,
+        "inferenceMs": 4852.47,
+        "postprocessMs": 7.34
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 1217,
+        "above1": 9,
+        "clipPct": 0.6236,
+        "min": -0.015434,
+        "max": 1.019705
+      },
+      "restored_png": "restored/photo_img2_motion.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 30.5825,
+        "psnr_restored_vs_clean": 31.9548,
+        "psnr_delta": 1.3723,
+        "ssim_blur_vs_clean": 0.902365,
+        "ssim_restored_vs_clean": 0.920091,
+        "ssim_delta": 0.017726
+      }
+    },
+    {
+      "id": "photo_img3_gaussian",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.5
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.4,
+        "inferenceMs": 4715.9,
+        "postprocessMs": 5.18
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 27,
+        "above1": 15,
+        "clipPct": 0.0214,
+        "min": -0.092952,
+        "max": 1.22927
+      },
+      "restored_png": "restored/photo_img3_gaussian.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 23.9103,
+        "psnr_restored_vs_clean": 23.3759,
+        "psnr_delta": -0.5345,
+        "ssim_blur_vs_clean": 0.44468,
+        "ssim_restored_vs_clean": 0.454128,
+        "ssim_delta": 0.009448
+      }
+    },
+    {
+      "id": "photo_img4_defocus",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "defocus",
+        "radius": 6
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.39,
+        "inferenceMs": 4717.37,
+        "postprocessMs": 3.82
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 177,
+        "above1": 0,
+        "clipPct": 0.09,
+        "min": -0.041449,
+        "max": 0.876117
+      },
+      "restored_png": "restored/photo_img4_defocus.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 34.6846,
+        "psnr_restored_vs_clean": 36.1516,
+        "psnr_delta": 1.4671,
+        "ssim_blur_vs_clean": 0.914849,
+        "ssim_restored_vs_clean": 0.927151,
+        "ssim_delta": 0.012302
+      }
+    },
+    {
+      "id": "photo_img100_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "motion",
+        "length": 13,
+        "angle_deg": 15
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.4,
+        "inferenceMs": 4826.38,
+        "postprocessMs": 6.06
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 4327,
+        "above1": 0,
+        "clipPct": 2.2008,
+        "min": -0.078382,
+        "max": 0.986485
+      },
+      "restored_png": "restored/photo_img100_motion.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.5172,
+        "psnr_restored_vs_clean": 28.7218,
+        "psnr_delta": 3.2045,
+        "ssim_blur_vs_clean": 0.806254,
+        "ssim_restored_vs_clean": 0.899915,
+        "ssim_delta": 0.093661
+      }
+    },
+    {
+      "id": "photo_img102_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "motion",
+        "length": 19,
+        "angle_deg": 70
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.4,
+        "inferenceMs": 5053.5,
+        "postprocessMs": 4.35
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 23805,
+        "above1": 243,
+        "clipPct": 12.2314,
+        "min": -0.153734,
+        "max": 1.088486
+      },
+      "restored_png": "restored/photo_img102_motion.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 22.7665,
+        "psnr_restored_vs_clean": 25.5636,
+        "psnr_delta": 2.7971,
+        "ssim_blur_vs_clean": 0.584941,
+        "ssim_restored_vs_clean": 0.756551,
+        "ssim_delta": 0.17161
+      }
+    },
+    {
+      "id": "real_img13_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.31,
+        "inferenceMs": 4963.53,
+        "postprocessMs": 6.57
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 85435,
+        "above1": 103090,
+        "clipPct": 95.8888,
+        "min": -51.768276,
+        "max": 60.849205
+      },
+      "restored_png": "real_restored/real_img13_as_is.png",
+      "metrics": null,
+      "notes": "No reference — visual inspection only"
+    },
+    {
+      "id": "realish_img13_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.58,
+        "inferenceMs": 4672.81,
+        "postprocessMs": 4.36
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 395,
+        "above1": 0,
+        "clipPct": 0.2009,
+        "min": -0.10888,
+        "max": 0.921903
+      },
+      "restored_png": "restored/realish_img13_shake.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 32.8901,
+        "psnr_restored_vs_clean": 36.6368,
+        "psnr_delta": 3.7467,
+        "ssim_blur_vs_clean": 0.89041,
+        "ssim_restored_vs_clean": 0.928959,
+        "ssim_delta": 0.038549
+      }
+    },
+    {
+      "id": "realish_img13_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.36,
+        "inferenceMs": 4926.47,
+        "postprocessMs": 3.64
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 377,
+        "above1": 0,
+        "clipPct": 0.1918,
+        "min": -0.074408,
+        "max": 0.903374
+      },
+      "restored_png": "restored/realish_img13_moving.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 32.1284,
+        "psnr_restored_vs_clean": 35.5233,
+        "psnr_delta": 3.395,
+        "ssim_blur_vs_clean": 0.888768,
+        "ssim_restored_vs_clean": 0.918522,
+        "ssim_delta": 0.029754
+      }
+    },
+    {
+      "id": "realish_img13_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.52,
+        "inferenceMs": 4970.35,
+        "postprocessMs": 4.01
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 139,
+        "above1": 0,
+        "clipPct": 0.0707,
+        "min": -0.065604,
+        "max": 0.90493
+      },
+      "restored_png": "restored/realish_img13_soft.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 32.688,
+        "psnr_restored_vs_clean": 33.8355,
+        "psnr_delta": 1.1475,
+        "ssim_blur_vs_clean": 0.885223,
+        "ssim_restored_vs_clean": 0.89815,
+        "ssim_delta": 0.012927
+      }
+    },
+    {
+      "id": "real_img0_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.98,
+        "inferenceMs": 4739.65,
+        "postprocessMs": 4.91
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 71103,
+        "above1": 121247,
+        "clipPct": 97.8343,
+        "min": -126.54847,
+        "max": 116.190804
+      },
+      "restored_png": "real_restored/real_img0_as_is.png",
+      "metrics": null,
+      "notes": "No reference — visual inspection only"
+    },
+    {
+      "id": "realish_img0_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.63,
+        "inferenceMs": 4573.04,
+        "postprocessMs": 4.1
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 70228,
+        "above1": 122192,
+        "clipPct": 97.8699,
+        "min": -101.71431,
+        "max": 102.953621
+      },
+      "restored_png": "restored/realish_img0_shake.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 42.4524,
+        "psnr_restored_vs_clean": 3.7877,
+        "psnr_delta": -38.6647,
+        "ssim_blur_vs_clean": 0.981579,
+        "ssim_restored_vs_clean": 0.006903,
+        "ssim_delta": -0.974675
+      }
+    },
+    {
+      "id": "realish_img0_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.42,
+        "inferenceMs": 4571.23,
+        "postprocessMs": 3.98
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 69690,
+        "above1": 123030,
+        "clipPct": 98.0225,
+        "min": -104.134003,
+        "max": 107.945068
+      },
+      "restored_png": "restored/realish_img0_moving.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 43.6087,
+        "psnr_restored_vs_clean": 3.7951,
+        "psnr_delta": -39.8137,
+        "ssim_blur_vs_clean": 0.987272,
+        "ssim_restored_vs_clean": 0.007108,
+        "ssim_delta": -0.980164
+      }
+    },
+    {
+      "id": "realish_img0_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.32,
+        "inferenceMs": 4845.58,
+        "postprocessMs": 4.29
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 69505,
+        "above1": 122676,
+        "clipPct": 97.7483,
+        "min": -100.440346,
+        "max": 102.056725
+      },
+      "restored_png": "restored/realish_img0_soft.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 42.7393,
+        "psnr_restored_vs_clean": 3.7897,
+        "psnr_delta": -38.9496,
+        "ssim_blur_vs_clean": 0.981126,
+        "ssim_restored_vs_clean": 0.007033,
+        "ssim_delta": -0.974093
+      }
+    },
+    {
+      "id": "real_img101_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.42,
+        "inferenceMs": 4684.42,
+        "postprocessMs": 6.82
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 2876,
+        "above1": 3,
+        "clipPct": 1.4643,
+        "min": -0.014894,
+        "max": 1.001654
+      },
+      "restored_png": "real_restored/real_img101_as_is.png",
+      "metrics": null,
+      "notes": "No reference — visual inspection only"
+    },
+    {
+      "id": "realish_img101_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.36,
+        "inferenceMs": 5212.88,
+        "postprocessMs": 4.54
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 1184,
+        "above1": 56,
+        "clipPct": 0.6307,
+        "min": -0.053123,
+        "max": 1.033895
+      },
+      "restored_png": "restored/realish_img101_shake.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 19.4555,
+        "psnr_restored_vs_clean": 22.1393,
+        "psnr_delta": 2.6838,
+        "ssim_blur_vs_clean": 0.692464,
+        "ssim_restored_vs_clean": 0.828588,
+        "ssim_delta": 0.136124
+      }
+    },
+    {
+      "id": "realish_img101_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.41,
+        "inferenceMs": 4903.31,
+        "postprocessMs": 4.82
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 1594,
+        "above1": 27,
+        "clipPct": 0.8245,
+        "min": -0.030839,
+        "max": 1.048174
+      },
+      "restored_png": "restored/realish_img101_moving.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 19.4528,
+        "psnr_restored_vs_clean": 20.1264,
+        "psnr_delta": 0.6736,
+        "ssim_blur_vs_clean": 0.739252,
+        "ssim_restored_vs_clean": 0.782328,
+        "ssim_delta": 0.043076
+      }
+    },
+    {
+      "id": "realish_img101_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.41,
+        "inferenceMs": 4594.66,
+        "postprocessMs": 4.15
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 391,
+        "above1": 0,
+        "clipPct": 0.1989,
+        "min": -0.006031,
+        "max": 0.986836
+      },
+      "restored_png": "restored/realish_img101_soft.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 20.7829,
+        "psnr_restored_vs_clean": 21.8413,
+        "psnr_delta": 1.0584,
+        "ssim_blur_vs_clean": 0.717122,
+        "ssim_restored_vs_clean": 0.777983,
+        "ssim_delta": 0.06086
+      }
+    },
+    {
+      "id": "real_img104_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.36,
+        "inferenceMs": 4820.09,
+        "postprocessMs": 4.89
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 1131,
+        "above1": 3,
+        "clipPct": 0.5768,
+        "min": -0.01828,
+        "max": 1.024196
+      },
+      "restored_png": "real_restored/real_img104_as_is.png",
+      "metrics": null,
+      "notes": "No reference — visual inspection only"
+    },
+    {
+      "id": "realish_img104_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.59,
+        "inferenceMs": 4794.02,
+        "postprocessMs": 4.25
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 1061,
+        "above1": 0,
+        "clipPct": 0.5397,
+        "min": -0.011501,
+        "max": 0.982446
+      },
+      "restored_png": "restored/realish_img104_shake.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 24.3634,
+        "psnr_restored_vs_clean": 33.728,
+        "psnr_delta": 9.3646,
+        "ssim_blur_vs_clean": 0.803033,
+        "ssim_restored_vs_clean": 0.910309,
+        "ssim_delta": 0.107276
+      }
+    },
+    {
+      "id": "realish_img104_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.41,
+        "inferenceMs": 6277.8,
+        "postprocessMs": 7.28
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 867,
+        "above1": 0,
+        "clipPct": 0.441,
+        "min": -0.015379,
+        "max": 0.98483
+      },
+      "restored_png": "restored/realish_img104_moving.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 26.133,
+        "psnr_restored_vs_clean": 33.5563,
+        "psnr_delta": 7.4233,
+        "ssim_blur_vs_clean": 0.858301,
+        "ssim_restored_vs_clean": 0.916014,
+        "ssim_delta": 0.057713
+      }
+    },
+    {
+      "id": "realish_img104_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.53,
+        "inferenceMs": 6057.77,
+        "postprocessMs": 5.06
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 2392,
+        "above1": 0,
+        "clipPct": 1.2166,
+        "min": -0.004825,
+        "max": 0.968815
+      },
+      "restored_png": "restored/realish_img104_soft.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 25.8952,
+        "psnr_restored_vs_clean": 29.6608,
+        "psnr_delta": 3.7656,
+        "ssim_blur_vs_clean": 0.802853,
+        "ssim_restored_vs_clean": 0.840517,
+        "ssim_delta": 0.037664
+      }
+    },
+    {
+      "id": "real_img10_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.49,
+        "inferenceMs": 6020.36,
+        "postprocessMs": 4.29
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 4894,
+        "above1": 1956,
+        "clipPct": 3.4841,
+        "min": -0.089982,
+        "max": 1.091538
+      },
+      "restored_png": "real_restored/real_img10_as_is.png",
+      "metrics": null,
+      "notes": "No reference — visual inspection only"
+    },
+    {
+      "id": "realish_img10_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.4,
+        "inferenceMs": 6169.86,
+        "postprocessMs": 8.55
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 4503,
+        "above1": 724,
+        "clipPct": 2.6586,
+        "min": -0.070726,
+        "max": 1.064951
+      },
+      "restored_png": "restored/realish_img10_shake.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 28.446,
+        "psnr_restored_vs_clean": 32.0039,
+        "psnr_delta": 3.5579,
+        "ssim_blur_vs_clean": 0.922177,
+        "ssim_restored_vs_clean": 0.962421,
+        "ssim_delta": 0.040244
+      }
+    },
+    {
+      "id": "realish_img10_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.37,
+        "inferenceMs": 6037.78,
+        "postprocessMs": 4.29
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 2399,
+        "above1": 835,
+        "clipPct": 1.6449,
+        "min": -0.024058,
+        "max": 1.048171
+      },
+      "restored_png": "restored/realish_img10_moving.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 27.6062,
+        "psnr_restored_vs_clean": 27.699,
+        "psnr_delta": 0.0928,
+        "ssim_blur_vs_clean": 0.917804,
+        "ssim_restored_vs_clean": 0.913488,
+        "ssim_delta": -0.004316
+      }
+    },
+    {
+      "id": "realish_img10_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "size": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "timings": {
+        "preprocessMs": 0.4,
+        "inferenceMs": 6154.49,
+        "postprocessMs": 4.38
+      },
+      "clamping": {
+        "nan": 0,
+        "inf": 0,
+        "below0": 3883,
+        "above1": 1962,
+        "clipPct": 2.9729,
+        "min": -0.011762,
+        "max": 1.075435
+      },
+      "restored_png": "restored/realish_img10_soft.png",
+      "metrics": {
+        "psnr_blur_vs_clean": 31.5696,
+        "psnr_restored_vs_clean": 31.5737,
+        "psnr_delta": 0.0042,
+        "ssim_blur_vs_clean": 0.943679,
+        "ssim_restored_vs_clean": 0.945286,
+        "ssim_delta": 0.001606
+      }
+    }
+  ]
+}

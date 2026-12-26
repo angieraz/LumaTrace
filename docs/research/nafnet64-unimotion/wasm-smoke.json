@@ -1,0 +1,72 @@
+{
+  "sha256": "763a6f9d988fa7e6e1ca873db452aae830771fee88bd8f650c39120e75611c75",
+  "byteLength": 272001137,
+  "loadMs": 4269,
+  "rssMbBeforeLoad": 292.5,
+  "rssMbAfterLoad": 975.8,
+  "inputs": [
+    "input"
+  ],
+  "outputs": [
+    "output"
+  ],
+  "sizes": {
+    "128x128": {
+      "inferMs": 3036,
+      "rssMbBefore": 968.4,
+      "rssMbAfter": 968.5,
+      "ymin": -0.08018489181995392,
+      "ymax": 0.9604828357696533,
+      "finite": true,
+      "padded": [
+        1,
+        3,
+        128,
+        128
+      ]
+    },
+    "256x256": {
+      "inferMs": 13413,
+      "rssMbBefore": 969.2,
+      "rssMbAfter": 969.9,
+      "ymin": -0.039522767066955566,
+      "ymax": 0.8719823360443115,
+      "finite": true,
+      "padded": [
+        1,
+        3,
+        256,
+        256
+      ]
+    },
+    "384x384": {
+      "inferMs": 26405,
+      "rssMbBefore": 973.6,
+      "rssMbAfter": 975.3,
+      "ymin": -0.0091705322265625,
+      "ymax": 0.8825817108154297,
+      "finite": true,
+      "padded": [
+        1,
+        3,
+        384,
+        384
+      ]
+    },
+    "512x512": {
+      "inferMs": 68248,
+      "rssMbBefore": 1107.5,
+      "rssMbAfter": 1110.5,
+      "ymin": -1.675120234489441,
+      "ymax": 2.880629062652588,
+      "finite": true,
+      "padded": [
+        1,
+        3,
+        512,
+        512
+      ]
+    }
+  },
+  "rssMbEnd": 1108.7
+}

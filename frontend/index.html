@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LumaTrace — покращення зображень</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="brand-mark">✦</div><div><div class="brand-name">LumaTrace</div><div class="brand-sub">Image quality lab</div></div></div>
+ <div><div class="nav-label">WORKSPACE</div>
+ <nav>
+  <button class="nav-btn active" data-page="upload"><span class="ico">↥</span><span class="nav-text">Завантаження</span></button>
+  <button class="nav-btn" data-page="methods"><span class="ico">✧</span><span class="nav-text">Методи</span></button>
+  <button class="nav-btn" data-page="compare"><span class="ico">◫</span><span class="nav-text">Порівняння</span></button>
+  <button class="nav-btn" data-page="export"><span class="ico">⇩</span><span class="nav-text">Експорт</span></button>
+ </nav></div>
+ <div class="sidebar-bottom"><strong>Image enhancement</strong><p>Дослідження та покращення зображень для задач комп’ютерного зору.</p></div>
+</aside>
+<main class="main">
+ <div class="topbar"><div class="breadcrumb">Workspace <span style="color:#c2bdb3">/</span> <span id="crumb">Завантаження</span></div><div class="status" id="app-status"><span class="dot" id="status-dot"></span><span id="status-text">Локальна обробка</span></div></div>
+
+ <section class="page active" id="page-upload">
+  <div class="page-head"><div><div class="eyebrow">01 / SOURCE IMAGE</div><h1>Почнемо з вашого зображення</h1><p class="lead">Завантажте фото, щоб оцінити його характеристики та отримати рекомендацію щодо покращення.</p></div></div>
+  <div class="grid-main">
+   <div class="card">
+    <div class="card-title"><h2>Вхідне зображення</h2><span class="tag" id="file-tag">Файл не вибрано</span></div>
+    <div class="upload-zone" id="dropzone">
+     <div class="upload-content" id="upload-content"><div class="upload-icon">⇧</div><h3>Перетягніть фото сюди</h3><p>або виберіть файл зі свого пристрою<br>JPG, PNG, WEBP · обробка у браузері</p><button class="btn btn-primary" id="choose-btn">Обрати зображення</button></div>
+     <img id="source-preview" class="preview-img hidden" alt="Попередній перегляд оригіналу">
+    </div>
+    <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp" hidden>
+    <div class="actions"><button class="btn btn-outline" id="clear-btn">Очистити</button><button class="btn btn-soft" id="analyze-btn">Проаналізувати фото ↗</button></div>
+   </div>
+   <div class="card">
+    <div class="card-title"><h2>Аналіз зображення</h2><span class="tag">Автоматично</span></div>
+    <div class="recommendation"><div class="rec-label">Рекомендований метод</div><h3 id="rec-title">Очікуємо зображення</h3><p id="rec-text">Після завантаження проаналізуємо яскравість, контраст і насиченість.</p></div>
+    <div class="metrics"><div class="metric"><small>Яскравість</small><strong id="m-bright">—</strong></div><div class="metric"><small>Контраст</small><strong id="m-contrast">—</strong></div><div class="metric"><small>Насиченість</small><strong id="m-sat">—</strong></div></div>
+    <div class="note">Попередня рекомендація базується на простих статистичних ознаках. Для наукового застосування алгоритм аналізу можна розширити.</div>
+    <div class="actions"><button class="btn btn-primary" id="auto-btn">Застосувати авто режим</button></div>
+   </div>
+  </div>
+  <div class="card" style="margin-top:20px"><div class="card-title"><h2>Пайплайн обробки</h2><span class="tag">Проєктна схема</span></div>
+   <div class="pipeline">
+    <div class="pipe-step"><div class="pipe-num">1</div><b>Завантаження</b><small>Вхідне фото</small></div>
+    <div class="pipe-step"><div class="pipe-num">2</div><b>Аналіз</b><small>Статистика зображення</small></div>
+    <div class="pipe-step"><div class="pipe-num">3</div><b>Вибір методу</b><small>Рекомендація / вручну</small></div>
+    <div class="pipe-step"><div class="pipe-num">4</div><b>Покращення</b><small>Обробка пікселів</small></div>
+    <div class="pipe-step"><div class="pipe-num">5</div><b>Оцінка й експорт</b><small>Порівняння та збереження</small></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="page" id="page-methods">
+  <div class="page-head"><div><div class="eyebrow">02 / ENHANCEMENT</div><h1>Оберіть метод покращення</h1><p class="lead">Можна застосувати рекомендований метод або налаштувати параметри вручну.</p></div><button class="btn btn-primary" id="apply-method">Застосувати метод</button></div>
+  <div class="card"><div class="card-title"><h2>Базові методи</h2><span class="tag">Prototype</span></div>
+   <div class="method-list">
+    <button class="method selected" data-method="auto"><span class="method-icon">✦</span><span><strong>Автоматичне покращення</strong><small>Автоматично обирає параметри корекції на основі результатів аналізу зображення.</small></span></button>
+    <button class="method" data-method="brightness"><span class="method-icon">☼</span><span><strong>Корекція яскравості</strong><small>Робить зображення світлішим або темнішим.</small></span></button>
+    <button class="method" data-method="contrast"><span class="method-icon">◐</span><span><strong>Підсилення контрасту</strong><small>Збільшує різницю між темними та світлими ділянками.</small></span></button>
+    <button class="method" data-method="saturation"><span class="method-icon">◉</span><span><strong>Насиченість кольорів</strong><small>Регулює інтенсивність кольорів.</small></span></button>
+    <button class="method" data-method="sharp"><span class="method-icon">⌁</span><span><strong>Різкість</strong><small>Підсилює локальні контури та деталі.</small></span></button>
+    <button class="method" data-method="balanced"><span class="method-icon">▧</span><span><strong>Збалансований режим</strong><small>Поєднує помірну корекцію кількох параметрів.</small></span></button>
+    <button class="method" data-method="clahe"><span class="method-icon">▣</span><span><strong>CLAHE — адаптивне вирівнювання гістограми з обмеженням контрасту</strong><small>Підсилює локальний контраст окремих ділянок зображення, зменшуючи ризик надмірного підсилення контрасту.</small></span></button>
+   </div>
+   <div class="controls" id="basic-controls">
+    <div class="control-row"><label for="brightness">Яскравість</label><input id="brightness" type="range" min="-60" max="60" value="0"><span class="control-value" id="brightness-val">0</span></div>
+    <div class="control-row"><label for="contrast">Контраст</label><input id="contrast" type="range" min="-50" max="80" value="0"><span class="control-value" id="contrast-val">0</span></div>
+    <div class="control-row"><label for="saturation">Насиченість</label><input id="saturation" type="range" min="-80" max="100" value="0"><span class="control-value" id="saturation-val">0</span></div>
+    <div class="control-row"><label for="sharpness">Різкість</label><input id="sharpness" type="range" min="0" max="100" value="0"><span class="control-value" id="sharpness-val">0</span></div>
+    <p class="note">Рекомендовані значення параметрів для типових випадків: початкові положення повзунків — 0. Якщо повзунок залишено на 0, виробнича реалізація підставляє типові значення: яскравість +25 для темного зображення або −18 для світлого; контраст +25; насиченість +25; різкість 45; збалансований режим — яскравість +8, контраст +12, насиченість +8. В експерименті E1 перевірялися також яскравість +30, контраст +40 і насиченість +30. Експериментальні значення не є універсально оптимальними.</p>
+   </div>
+   <div class="controls hidden" id="clahe-controls">
+    <p class="note" style="margin-top:0">CLAHE застосовує адаптивне вирівнювання гістограми з обмеженням контрасту на каналі яскравості. Метод не є універсальним засобом відновлення і не прибирає шум, не відновлює втрачені деталі та не усуває розмиття.</p>
+    <div class="control-row control-row-wide"><label for="clip-limit">Межа обмеження</label><input id="clip-limit" type="range" min="1" max="40" step="0.5" value="2"><span class="control-value" id="clip-limit-val">2</span></div>
+    <p class="control-hint">Обмежує підсилення контрасту: вищі значення дозволяють сильніший локальний контраст.</p>
+    <div class="control-row control-row-wide"><label for="tile-grid-size">Розмір сітки</label><input id="tile-grid-size" type="range" min="2" max="16" step="1" value="8"><span class="control-value" id="tile-grid-size-val">8</span></div>
+    <p class="control-hint">Розмір локальної сітки N×N для адаптивного вирівнювання.</p>
+    <p class="note">Рекомендовані значення параметрів для типових випадків: виробничі значення за замовчуванням — межа обмеження 2 і розмір сітки 8. В експерименті E2 перевірялися межі 2, 4 і 8 та сітки 4, 8 і 16. В експерименті E7 використовувалися виробничі значення 2 і 8. Експериментальні значення не є універсально оптимальними.</p>
+   </div>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+   <div class="card-title"><h2>Зменшення шуму (Denoising)</h2><span class="tag">OpenCV</span></div>
+   <div class="method-list">
+    <button class="method" data-method="median-blur"><span class="method-icon">◫</span><span><strong>Медіанний фільтр (Median Filter)</strong><small>Зменшує імпульсний шум, зокрема окремі світлі та темні точки, замінюючи значення пікселя медіаною його сусідніх пікселів.</small></span></button>
+    <button class="method" data-method="gaussian-blur"><span class="method-icon">◌</span><span><strong>Фільтр Гауса (Gaussian Blur)</strong><small>Згладжує зображення та зменшує зернистий шум, але може дещо розмивати дрібні деталі.</small></span></button>
+    <button class="method" data-method="bilateral-filter"><span class="method-icon">◎</span><span><strong>Білатеральний фільтр (Bilateral Filter)</strong><small>Зменшує шум, намагаючись зберігати межі об'єктів і контури.</small></span></button>
+   </div>
+   <div class="controls hidden" id="median-controls">
+    <p class="note" style="margin-top:0">Найкраще підходить для імпульсного шуму типу «сіль і перець». Розмір ядра має бути непарним: 3, 5 або 7.</p>
+    <div class="control-row control-row-wide"><label for="median-kernel">Розмір ядра</label><input id="median-kernel" type="range" min="3" max="7" step="2" value="3"><span class="control-value" id="median-kernel-val">3</span></div>
+    <p class="note">Рекомендовані значення параметрів для типових випадків: виробниче значення за замовчуванням — розмір ядра 3. В експерименті E3 перевірялися ядра 3 і 5. Експериментальні значення не є універсально оптимальними.</p>
+   </div>
+   <div class="controls hidden" id="gaussian-controls">
+    <p class="note" style="margin-top:0">Згладжувальне зменшення шуму. Метод не зберігає всі дрібні деталі.</p>
+    <div class="control-row control-row-wide"><label for="gaussian-kernel">Розмір ядра</label><input id="gaussian-kernel" type="range" min="3" max="7" step="2" value="3"><span class="control-value" id="gaussian-kernel-val">3</span></div>
+    <div class="control-row control-row-wide"><label for="gaussian-sigma">Сигма</label><input id="gaussian-sigma" type="range" min="0" max="5" step="0.1" value="0.8"><span class="control-value" id="gaussian-sigma-val">0.8</span></div>
+    <p class="control-hint">Сигма задає силу згладжування. Значення 0 дозволяє OpenCV визначити сигму з розміру ядра.</p>
+    <p class="note">Рекомендовані значення параметрів для типових випадків: виробничі значення за замовчуванням — розмір ядра 3 і сигма 0,8. В експерименті E3 перевірялися розмір ядра 5 і сигма 1. Експериментальні значення не є універсально оптимальними.</p>
+   </div>
+   <div class="controls hidden" id="bilateral-controls">
+    <p class="note" style="margin-top:0">Зменшення шуму зі збереженням країв для шуму, близького до гаусового, на зображеннях із чіткими межами.</p>
+    <div class="control-row control-row-wide"><label for="bilateral-diameter">Діаметр</label><input id="bilateral-diameter" type="range" min="1" max="15" step="1" value="5"><span class="control-value" id="bilateral-diameter-val">5</span></div>
+    <div class="control-row control-row-wide"><label for="bilateral-sigma-color">Сигма кольору</label><input id="bilateral-sigma-color" type="range" min="1" max="150" step="1" value="50"><span class="control-value" id="bilateral-sigma-color-val">50</span></div>
+    <div class="control-row control-row-wide"><label for="bilateral-sigma-space">Сигма простору</label><input id="bilateral-sigma-space" type="range" min="1" max="150" step="1" value="50"><span class="control-value" id="bilateral-sigma-space-val">50</span></div>
+    <p class="note">Рекомендовані значення параметрів для типових випадків: виробничі значення за замовчуванням — діаметр 5, сигма кольору 50 і сигма простору 50. В експерименті E3 перевірялися також значення 9 / 75 / 75. В експерименті E7 використовувалися виробничі значення 5 / 50 / 50. Експериментальні значення не є універсально оптимальними.</p>
+   </div>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+   <div class="card-title"><h2>Підвищення різкості (Deblurring / Sharpening)</h2><span class="tag">OpenCV</span></div>
+   <div class="method-list">
+    <button class="method" data-method="unsharp-mask"><span class="method-icon">⌁</span><span><strong>Маска нерізкості (Unsharp Mask)</strong><small>Підсилює локальні деталі за допомогою різниці між оригінальним зображенням і його згладженою версією. Це підвищення видимої різкості, а не повноцінне відновлення втрачених деталей.</small></span></button>
+   </div>
+   <div class="controls hidden" id="unsharp-controls">
+    <p class="note" style="margin-top:0">Маска нерізкості підсилює краї, збільшуючи різницю між зображенням і його розмитою копією. Метод не усуває оптичне чи рухове розмиття так, як це робить деконволюція.</p>
+    <div class="control-row control-row-wide"><label for="unsharp-radius">Радіус</label><input id="unsharp-radius" type="range" min="3" max="9" step="2" value="5"><span class="control-value" id="unsharp-radius-val">5</span></div>
+    <p class="control-hint">Розмір гаусового ядра, з якого формується маска деталей.</p>
+    <div class="control-row control-row-wide"><label for="unsharp-amount">Сила</label><input id="unsharp-amount" type="range" min="0.1" max="3" step="0.1" value="1"><span class="control-value" id="unsharp-amount-val">1</span></div>
+    <p class="control-hint">Сила підвищення різкості. Вищі значення збільшують контраст країв і можуть створювати ореоли.</p>
+    <div class="control-row control-row-wide"><label for="unsharp-threshold">Поріг</label><input id="unsharp-threshold" type="range" min="0" max="32" step="1" value="2"><span class="control-value" id="unsharp-threshold-val">2</span></div>
+    <p class="control-hint">Ігнорує слабкі різниці, щоб обмежити підсилення шуму.</p>
+    <p class="note">Рекомендовані значення параметрів для типових випадків: виробничі значення за замовчуванням — радіус 5, сила 1 і поріг 2. В експерименті E4 радіус залишався 5, а перевірялися сила 1 і 2 та поріг 2 і 0. Експериментальні значення не є універсально оптимальними.</p>
+   </div>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+   <div class="card-title"><h2>Надроздільна здатність (Super Resolution)</h2><span class="tag">Real-ESRGAN</span></div>
+   <div class="method-list">
+    <button class="method" data-method="ai-upscale-x4" type="button"><span class="method-icon">▣</span><span><strong>AI Upscale ×4</strong><small>Збільшує роздільну здатність зображення в чотири рази за допомогою нейронної мережі Real-ESRGAN. Модель реконструює правдоподібні деталі.</small></span></button>
+   </div>
+   <div class="controls hidden" id="ai-upscale-controls">
+    <p class="note" style="margin-top:0">Єдиний режим — ×4. Обробка виконується у фоновому Worker і завжди починається з оригінального зображення. Ліміт: до 1 Мп і не більше 2048 px на сторону.</p>
+    <div class="ai-info" id="ai-upscale-size">Завантажте зображення, щоб побачити очікуваний розмір результату.</div>
+    <div class="ai-warning hidden" id="ai-upscale-warning" role="status"></div>
+    <div class="ai-progress hidden" id="ai-upscale-progress" aria-live="polite">
+     <div class="ai-progress-text" id="ai-upscale-progress-text">AI Upscale…</div>
+     <div class="ai-progress-track" aria-hidden="true"><div class="ai-progress-fill" id="ai-upscale-progress-fill"></div></div>
+    </div>
+    <div class="actions">
+     <button class="btn btn-outline" id="cancel-ai-upscale" type="button" disabled>Скасувати</button>
+    </div>
+   </div>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+   <div class="card-title"><h2>Відновлення зображень (AI Restoration)</h2><span class="tag">NAFNet</span></div>
+   <div class="method-list">
+    <button class="method" data-method="ai-deblur-nafnet-gopro-w32" type="button"><span class="method-icon">◎</span><span><strong>AI Deblurring</strong><small>Відновлює зображення з руховим розмиттям за допомогою нейронної мережі NAFNet.</small><small class="method-model">NAFNet-GoPro-width32</small></span></button>
+   </div>
+   <div class="controls hidden" id="ai-deblur-controls">
+    <p class="note" style="margin-top:0">Модель NAFNet-GoPro-width32. Призначена для <strong>рухового розмиття</strong> (motion blur), не для розфокусу. Обробка лише у фоновому Worker з оригінального зображення. Без тайлінгу й автомасштабування. Максимальний розмір входу: <strong>1024 × 1024 px</strong>. Зображення понад 384 × 384 можуть оброблятися десятки секунд або довше.</p>
+    <div class="ai-info" id="ai-deblur-size">Завантажте зображення, щоб перевірити сумісність розміру.</div>
+    <div class="ai-warning hidden" id="ai-deblur-warning" role="status"></div>
+    <div class="ai-progress hidden" id="ai-deblur-progress" aria-live="polite">
+     <div class="ai-progress-text" id="ai-deblur-progress-text">AI Deblurring…</div>
+     <div class="ai-progress-track" aria-hidden="true"><div class="ai-progress-fill" id="ai-deblur-progress-fill"></div></div>
+    </div>
+    <div class="actions">
+     <button class="btn btn-outline" id="cancel-ai-deblur" type="button" disabled>Скасувати</button>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="page" id="page-compare">
+  <div class="page-head"><div><div class="eyebrow">03 / VISUAL REVIEW</div><h1>Порівняйте результат</h1><p class="lead">Перемикайтеся між переглядом поруч і режимом розділеного зображення.</p></div></div>
+  <div class="card">
+   <div class="card-title"><h2>До / Після</h2><div style="display:flex;gap:7px"><button class="btn btn-soft" id="split-mode">Розділення</button><button class="btn btn-outline" id="side-mode">Поруч</button></div></div>
+   <div id="split-view" class="compare-stage"><img id="split-original" alt="Оригінал"><div class="compare-overlay" id="compare-overlay"><img id="split-enhanced" alt="Покращене зображення"></div><div class="compare-line" id="compare-line"></div><div class="compare-knob" id="compare-knob">↔</div><input class="compare-range" id="compare-range" type="range" min="0" max="100" value="50" aria-label="Позиція розділення"></div>
+   <div class="compare-labels"><span>Оригінал</span><span>Покращене</span></div>
+   <div id="side-view" class="side-view hidden"><div><div class="tag" style="margin-bottom:8px">Оригінал</div><img id="side-original" alt="Оригінал поруч"></div><div><div class="tag" style="margin-bottom:8px">Покращене</div><img id="side-enhanced" alt="Покращене поруч"></div></div>
+   <p class="note">Нижче — локальні діагностичні показники без еталонного зображення. Вони не є універсальною оцінкою якості.</p>
+  </div>
+
+  <div class="card quality-metrics-card" id="quality-metrics-card">
+   <div class="card-title"><h2>Показники якості</h2><span class="tag">Без еталона</span></div>
+   <p class="note" id="quality-metrics-lead" style="margin-top:0">Порівняння оригіналу та покращеного зображення. Зростання числа не означає автоматичного покращення.</p>
+   <div class="qm-status" id="quality-metrics-status" role="status">Застосуйте метод, щоб порівняти показники оригіналу та результату.</div>
+   <div class="ai-warning hidden" id="quality-metrics-banner" role="status"></div>
+   <div class="qm-table-wrap">
+    <table class="qm-table" id="quality-metrics-table">
+     <thead>
+      <tr>
+       <th scope="col">Показник</th>
+       <th scope="col">Оригінал</th>
+       <th scope="col">Покращене</th>
+       <th scope="col">Зміна</th>
+      </tr>
+     </thead>
+     <tbody id="quality-metrics-body">
+      <tr data-metric="sharpness">
+       <th scope="row"><span class="qm-name">Різкість</span><span class="qm-desc">Tenengrad · сильніші градієнти яскравості, не обов’язково краща якість</span></th>
+       <td data-col="original">—</td><td data-col="enhanced">—</td><td data-col="change">—</td>
+      </tr>
+      <tr data-metric="noise">
+       <th scope="row"><span class="qm-name">Рівень шуму</span><span class="qm-desc">Immerkaer · нижче може означати менше шуму; текстура також підвищує оцінку</span></th>
+       <td data-col="original">—</td><td data-col="enhanced">—</td><td data-col="change">—</td>
+      </tr>
+      <tr data-metric="contrast">
+       <th scope="row"><span class="qm-name">Контраст</span><span class="qm-desc">RMS яскравості · зростання не є автоматичним покращенням</span></th>
+       <td data-col="original">—</td><td data-col="enhanced">—</td><td data-col="change">—</td>
+      </tr>
+      <tr data-metric="dynamic-range">
+       <th scope="row"><span class="qm-name">Динамічний діапазон</span><span class="qm-desc">Стійкий інтервал p5–p95 яскравості</span></th>
+       <td data-col="original">—</td><td data-col="enhanced">—</td><td data-col="change">—</td>
+      </tr>
+      <tr data-metric="clipping">
+       <th scope="row"><span class="qm-name">Відсікання</span><span class="qm-desc">Частка майже чорних (Y≤5) і майже білих (Y≥250) пікселів</span></th>
+       <td data-col="original">—</td><td data-col="enhanced">—</td><td data-col="change">—</td>
+      </tr>
+      <tr data-metric="resolution">
+       <th scope="row"><span class="qm-name">Роздільність</span><span class="qm-desc">Ширина × висота та кількість пікселів</span></th>
+       <td data-col="original">—</td><td data-col="enhanced">—</td><td data-col="change">—</td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="qm-analysis" id="enhancement-analysis">
+    <h3>Автоматичний аналіз результату</h3>
+    <p class="note" id="enhancement-analysis-empty">Автоматичний аналіз з’явиться після успішного застосування методу.</p>
+    <ul class="qm-analysis-list" id="enhancement-analysis-list"></ul>
+    <p class="qm-analysis-summary hidden" id="enhancement-analysis-summary"></p>
+   </div>
+   <p class="note" id="quality-metrics-footnote">Немає єдиної оцінки якості. Усі поля — окремі індикатори.</p>
+  </div>
+ </section>
+
+ <section class="page" id="page-export">
+  <div class="page-head"><div><div class="eyebrow">04 / OUTPUT</div><h1>Експорт результату</h1><p class="lead">Збережіть покращене зображення у потрібному форматі.</p></div></div>
+  <div class="export-grid">
+   <div class="card"><div class="card-title"><h2>Параметри файлу</h2><span class="tag">Output</span></div>
+    <div class="field"><label for="export-name">Назва файлу</label><input id="export-name" value="lumatrace-result"></div>
+    <div class="field"><label for="export-format">Формат</label><select id="export-format"><option value="image/png">PNG — без втрат</option><option value="image/jpeg">JPEG — компактний</option><option value="image/webp">WEBP — сучасний формат</option></select></div>
+    <div class="field hidden" id="quality-field"><label for="quality">Якість JPEG / WEBP</label><input id="quality" type="range" min="50" max="100" value="92"><div class="note"><span id="quality-value">92</span>%</div></div>
+    <button class="btn btn-primary" id="download-btn">⇩ Завантажити результат</button>
+   </div>
+   <div class="card"><div class="card-title"><h2>Поточний результат</h2><span class="tag" id="export-status">Не оброблено</span></div><div style="min-height:250px;display:grid;place-items:center;background:#f3f0ea;border-radius:16px;padding:14px"><img id="export-preview" class="preview-img hidden" alt="Результат для експорту"><span id="export-empty" class="note">Після обробки тут з’явиться прев’ю.</span></div><p class="note">Файл формується локально у вашому браузері. Зображення не надсилається на сервер.</p></div>
+  </div>
+ </section>
+ <div class="footer-note">LumaTrace · Інтерфейс-прототип для навчального проєкту «Методи та засоби підвищення якості зображень»</div>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="../core/image-io.js"></script>
+<script src="../core/analysis.js"></script>
+<script src="../core/enhance.js"></script>
+<script src="../core/export.js"></script>
+<script src="../core/image-frame.js"></script>
+<script src="../core/quality/metric-utils.js"></script>
+<script src="../core/quality/quality-metrics.js"></script>
+<script src="../core/quality/enhancement-analysis.js"></script>
+<script src="../core/result.js"></script>
+<script src="../core/registry.js"></script>
+<script src="../core/pipeline.js"></script>
+<script src="../core/opencv/opencv-loader.js"></script>
+<script src="../core/adapters/opencv-adapter.js"></script>
+<script src="../core/methods/builtin.js"></script>
+<script src="../core/methods/clahe.js"></script>
+<script src="../core/methods/opencv-filter-utils.js"></script>
+<script src="../core/methods/median-blur.js"></script>
+<script src="../core/methods/gaussian-blur.js"></script>
+<script src="../core/methods/bilateral-filter.js"></script>
+<script src="../core/methods/denoising.js"></script>
+<script src="../core/methods/unsharp-mask.js"></script>
+<script src="../core/methods/deblurring.js"></script>
+<script src="../core/workers/super-resolution-client.js"></script>
+<script src="../core/methods/super-resolution.js"></script>
+<script src="../core/workers/nafnet-deblur-client.js"></script>
+<script src="../core/methods/nafnet-deblur.js"></script>
+<script src="../core/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

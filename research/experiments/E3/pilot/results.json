@@ -1,0 +1,86 @@
+[
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g15.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "method": "median-blur kernelSize=3",
+    "kernel_size": 3,
+    "original_metrics": {
+      "sharpness": "15 881",
+      "noise": "10,81 σ",
+      "contrast": "0,199 RMS",
+      "dynamicRange": "p5–p95: 31–196 (діапазон 165)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "8 395",
+      "noise": "2,44 σ",
+      "contrast": "0,191 RMS",
+      "dynamicRange": "p5–p95: 35–193 (діапазон 158)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "28.114807",
+    "ssim": "0.779337",
+    "processing_time_ms": 993,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": ""
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g15.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "method": "median-blur kernelSize=3",
+    "kernel_size": 3,
+    "original_metrics": {
+      "sharpness": "9 448",
+      "noise": "9,88 σ",
+      "contrast": "0,119 RMS",
+      "dynamicRange": "p5–p95: 53–150 (діапазон 97)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 692",
+      "noise": "2 σ",
+      "contrast": "0,11 RMS",
+      "dynamicRange": "p5–p95: 59–147 (діапазон 88)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "30.064596",
+    "ssim": "0.777984",
+    "processing_time_ms": 566,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": ""
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g15.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "method": "median-blur kernelSize=3",
+    "kernel_size": 3,
+    "original_metrics": {
+      "sharpness": "5 111",
+      "noise": "10,16 σ",
+      "contrast": "0,145 RMS",
+      "dynamicRange": "p5–p95: 100–214 (діапазон 114)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 736",
+      "noise": "1,77 σ",
+      "contrast": "0,139 RMS",
+      "dynamicRange": "p5–p95: 104–210 (діапазон 106)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "30.771477",
+    "ssim": "0.698680",
+    "processing_time_ms": 433,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": ""
+  }
+]

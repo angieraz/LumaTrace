@@ -1,0 +1,12 @@
+{
+  "description": "Optional per-file provenance. Unknown fields must stay \"unknown\". Never invent URLs or licenses.",
+  "images": [
+    {
+      "filename": "img01.png",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "license": "unknown",
+      "notes": "unknown"
+    }
+  ]
+}

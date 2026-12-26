@@ -1,0 +1,7186 @@
+{
+  "stage": "7.4",
+  "lpips": "not available (package not installed; no new dependency added)",
+  "convir": {
+    "file": "docs/research/final-deblur-comparison/weights/convir_gopro.pkl",
+    "sha256": "06729afda21a5b55dd9ec8c8ccdca534b15c732e80bfce0c2f71055eb99985ca",
+    "bytes": 59688013,
+    "params": 14830985,
+    "runtime": "PyTorch 2.9.0+cpu",
+    "pad": "reflect \u00d732",
+    "output_index": 2,
+    "drive_id": "1dTk7VwPwcYR9LlZ-R72E5sYa7WicZhCh",
+    "onnx_probe": {
+      "opset17": {
+        "opset": 17,
+        "ok": false,
+        "error": "RuntimeError: Argument #4: Padding size should be less than the corresponding input dimension, but got: padding (7, 7) at dimension 3 of input [1, 64, 4, 4]"
+      },
+      "opset18": {
+        "opset": 18,
+        "ok": false,
+        "error": "RuntimeError: Argument #4: Padding size should be less than the corresponding input dimension, but got: padding (7, 7) at dimension 3 of input [1, 64, 4, 4]"
+      },
+      "note_256": "Export of 256 dummy traces F.unfold as aten::im2col in dynamic_filter (same family Stage 7.2 MEASURED col2im/unfold failure). 64 dummy fails earlier on dilated ReflectionPad (7,7) on 4x4 pooled maps. No ONNX file produced."
+    }
+  },
+  "reused": {
+    "fsnet_quality_json": "docs/research/fsnet-quality/results.json",
+    "nafnet": {
+      "file": "vendor/models/nafnet-gopro-w32/nafnet-gopro-w32.onnx",
+      "sha256": "4edd6e10a26559920be49f9ff6830ef4a519bc452bf89dec0cda58aa3b497936",
+      "runtime": "onnxruntime 1.23.2 CPUExecutionProvider",
+      "pad": "zero \u00d716",
+      "note": "Same ONNX as production WASM path; CPU ORT used so both models share this host without a WASM FSNet graph."
+    },
+    "fsnet": {
+      "file": "vendor/models/fsnet/gopro.pkl",
+      "sha256": "565efc0c9691efd28ac07a10f6540321e7b1db1301e940ee1306f59c156fa876",
+      "runtime": "PyTorch 2.9.0+cpu",
+      "pad": "reflect \u00d78",
+      "output_index": 2,
+      "heads": [
+        {
+          "index": 0,
+          "native_hw": [
+            64,
+            64
+          ],
+          "psnr_vs_gt_upsampled": 33.4828,
+          "ssim_vs_gt_upsampled": 0.9575,
+          "official_eval_uses": false
+        },
+        {
+          "index": 1,
+          "native_hw": [
+            128,
+            128
+          ],
+          "psnr_vs_gt_upsampled": 35.152,
+          "ssim_vs_gt_upsampled": 0.9645,
+          "official_eval_uses": false
+        },
+        {
+          "index": 2,
+          "native_hw": [
+            256,
+            256
+          ],
+          "psnr_vs_gt_upsampled": 36.6083,
+          "ssim_vs_gt_upsampled": 0.9674,
+          "official_eval_uses": true
+        }
+      ]
+    }
+  },
+  "n_cases": 56,
+  "summary": {
+    "motion_convir": {
+      "n": 38,
+      "mean_delta_psnr": 0.6206,
+      "mean_delta_ssim": -0.0117,
+      "mean_psnr": 25.7976,
+      "clip_ge_50": 1,
+      "nonfinite": 0
+    },
+    "motion_nafnet": {
+      "n": 38,
+      "mean_delta_psnr": -0.6688,
+      "mean_delta_ssim": -0.005,
+      "mean_psnr": 24.5083,
+      "clip_ge_50": 3,
+      "nonfinite": 0
+    },
+    "motion_fsnet": {
+      "n": 38,
+      "mean_delta_psnr": 1.153,
+      "mean_delta_ssim": 0.0345,
+      "mean_psnr": 26.33,
+      "clip_ge_50": 0,
+      "nonfinite": 0
+    },
+    "near_sharp_convir": {
+      "n": 3,
+      "mean_delta_psnr": -Infinity,
+      "mean_delta_ssim": -0.2782,
+      "mean_psnr": 26.1472,
+      "clip_ge_50": 0,
+      "nonfinite": 0
+    },
+    "near_sharp_nafnet": {
+      "n": 3,
+      "mean_delta_psnr": -Infinity,
+      "mean_delta_ssim": -0.3408,
+      "mean_psnr": 25.4949,
+      "clip_ge_50": 1,
+      "nonfinite": 0
+    },
+    "near_sharp_fsnet": {
+      "n": 3,
+      "mean_delta_psnr": -Infinity,
+      "mean_delta_ssim": -0.6365,
+      "mean_psnr": 17.4953,
+      "clip_ge_50": 2,
+      "nonfinite": 0
+    }
+  },
+  "perf": [
+    {
+      "size": [
+        128,
+        128
+      ],
+      "ok": false,
+      "exception": "RuntimeError: Argument #4: Padding size should be less than the corresponding input dimension, but got: padding (7, 7) at dimension 3 of input [1, 128, 4, 4]"
+    },
+    {
+      "size": [
+        256,
+        256
+      ],
+      "ok": true,
+      "convir_pytorch_cpu_s": [
+        5.779,
+        5.631
+      ],
+      "nafnet_ort_cpu_s": [
+        1.0842,
+        1.0696
+      ],
+      "convir_mean_s": 5.705,
+      "nafnet_mean_s": 1.0769,
+      "rss_before_mb": 1568.2,
+      "rss_peak_mb": 1613.1
+    },
+    {
+      "size": [
+        384,
+        384
+      ],
+      "ok": true,
+      "convir_pytorch_cpu_s": [
+        10.8185,
+        11.2883
+      ],
+      "nafnet_ort_cpu_s": [
+        2.255,
+        2.332
+      ],
+      "convir_mean_s": 11.0534,
+      "nafnet_mean_s": 2.2935,
+      "rss_before_mb": 1912.1,
+      "rss_peak_mb": 1978.0
+    }
+  ],
+  "cases": [
+    {
+      "id": "synth_landscape_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9484,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.06778715550899506,
+          "max": 0.9658699035644531,
+          "mean": 0.4413218473178328
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0003,
+          "dG": 0.0001,
+          "dB": -0.0,
+          "l1": 0.0004
+        },
+        "vs_gt": {
+          "psnr": 36.5891,
+          "ssim": 0.9767
+        },
+        "blur_vs_gt": {
+          "psnr": 39.3621,
+          "ssim": 0.9819
+        },
+        "delta_psnr": -2.773,
+        "delta_ssim": -0.0052,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.2521,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.08035710453987122,
+          "max": 0.9646561145782471,
+          "mean": 0.4406312287895086
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0,
+          "dG": -0.0004,
+          "dB": -0.0014,
+          "l1": 0.0018
+        },
+        "vs_gt": {
+          "psnr": 37.5499,
+          "ssim": 0.9777
+        },
+        "blur_vs_gt": {
+          "psnr": 39.3621,
+          "ssim": 0.9819
+        },
+        "delta_psnr": -1.8122,
+        "delta_ssim": -0.0042,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.8841,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07906818389892578,
+          "max": 0.9643015265464783,
+          "mean": 0.44126861076040313
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": 0.0002,
+          "dB": 0.0,
+          "l1": 0.0004
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 40.4804,
+          "ssim": 0.9816
+        },
+        "blur_vs_gt": {
+          "psnr": 39.3621,
+          "ssim": 0.9819
+        },
+        "delta_psnr": 1.1183,
+        "delta_ssim": -0.0003
+      }
+    },
+    {
+      "id": "synth_landscape_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.3234,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07467295229434967,
+          "max": 0.9594659209251404,
+          "mean": 0.44121155416977825
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0,
+          "dG": -0.0003,
+          "dB": 0.0003,
+          "l1": 0.0005
+        },
+        "vs_gt": {
+          "psnr": 36.3982,
+          "ssim": 0.9683
+        },
+        "blur_vs_gt": {
+          "psnr": 33.6512,
+          "ssim": 0.9597
+        },
+        "delta_psnr": 2.747,
+        "delta_ssim": 0.0086,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 11.9687,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07621412724256516,
+          "max": 0.9612683653831482,
+          "mean": 0.4413048723811623
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0006,
+          "dG": 0.0001,
+          "dB": -0.0006,
+          "l1": 0.0013
+        },
+        "vs_gt": {
+          "psnr": 36.6083,
+          "ssim": 0.9674
+        },
+        "blur_vs_gt": {
+          "psnr": 33.6512,
+          "ssim": 0.9597
+        },
+        "delta_psnr": 2.9571,
+        "delta_ssim": 0.0077,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.8826,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07825297117233276,
+          "max": 0.9614781737327576,
+          "mean": 0.44125802952798193
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": 0.0003,
+          "dB": -0.0002,
+          "l1": 0.0006
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 38.0437,
+          "ssim": 0.9701
+        },
+        "blur_vs_gt": {
+          "psnr": 33.6512,
+          "ssim": 0.9597
+        },
+        "delta_psnr": 4.3925,
+        "delta_ssim": 0.0104
+      }
+    },
+    {
+      "id": "synth_landscape_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.3414,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07586906850337982,
+          "max": 0.9587649703025818,
+          "mean": 0.4418068843672624
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0005,
+          "dG": -0.0001,
+          "dB": 0.0014,
+          "l1": 0.0019
+        },
+        "vs_gt": {
+          "psnr": 28.3048,
+          "ssim": 0.922
+        },
+        "blur_vs_gt": {
+          "psnr": 28.9375,
+          "ssim": 0.9224
+        },
+        "delta_psnr": -0.6327,
+        "delta_ssim": -0.0004,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 10.1934,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07515881955623627,
+          "max": 0.9541833996772766,
+          "mean": 0.44180545899519075
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0009,
+          "dG": 0.0006,
+          "dB": 0.0002,
+          "l1": 0.0017
+        },
+        "vs_gt": {
+          "psnr": 29.5414,
+          "ssim": 0.9298
+        },
+        "blur_vs_gt": {
+          "psnr": 28.9375,
+          "ssim": 0.9224
+        },
+        "delta_psnr": 0.6039,
+        "delta_ssim": 0.0074,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.482,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.06843920052051544,
+          "max": 0.960761547088623,
+          "mean": 0.4408964619451581
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0004,
+          "dG": 0.0006,
+          "dB": -0.0012,
+          "l1": 0.0022
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 29.8972,
+          "ssim": 0.9333
+        },
+        "blur_vs_gt": {
+          "psnr": 28.9375,
+          "ssim": 0.9224
+        },
+        "delta_psnr": 0.9597,
+        "delta_ssim": 0.0109
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 11.0482,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07914500683546066,
+          "max": 0.9802096486091614,
+          "mean": 0.4446399790194088
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0038,
+          "dG": 0.0019,
+          "dB": 0.0046,
+          "l1": 0.0103
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 30.0217,
+          "ssim": 0.928
+        },
+        "blur_vs_gt": {
+          "psnr": 28.9375,
+          "ssim": 0.9224
+        },
+        "delta_psnr": 1.0842,
+        "delta_ssim": 0.0056
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 3.5221,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.088285431265831,
+          "max": 0.9648547172546387,
+          "mean": 0.43299445115955376
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0058,
+          "dG": -0.008,
+          "dB": -0.0109,
+          "l1": 0.0247
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 27.3069,
+          "ssim": 0.938
+        },
+        "blur_vs_gt": {
+          "psnr": 28.9375,
+          "ssim": 0.9224
+        },
+        "delta_psnr": -1.6306,
+        "delta_ssim": 0.0156
+      }
+    },
+    {
+      "id": "synth_landscape_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.1162,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.08040070533752441,
+          "max": 0.9570745825767517,
+          "mean": 0.440344788450678
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0011,
+          "dG": -0.0011,
+          "dB": -0.0004,
+          "l1": 0.0027
+        },
+        "vs_gt": {
+          "psnr": 35.9172,
+          "ssim": 0.9628
+        },
+        "blur_vs_gt": {
+          "psnr": 31.2297,
+          "ssim": 0.9412
+        },
+        "delta_psnr": 4.6875,
+        "delta_ssim": 0.0216,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 8.5472,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07681898772716522,
+          "max": 0.9579637050628662,
+          "mean": 0.44102833224390753
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0003,
+          "dG": -0.0002,
+          "dB": -0.0007,
+          "l1": 0.0013
+        },
+        "vs_gt": {
+          "psnr": 36.1274,
+          "ssim": 0.9601
+        },
+        "blur_vs_gt": {
+          "psnr": 31.2297,
+          "ssim": 0.9412
+        },
+        "delta_psnr": 4.8977,
+        "delta_ssim": 0.0189,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.5689,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07993032038211823,
+          "max": 0.9600529670715332,
+          "mean": 0.4413519182979068
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0,
+          "dG": 0.0005,
+          "dB": -0.0001,
+          "l1": 0.0007
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 37.2626,
+          "ssim": 0.964
+        },
+        "blur_vs_gt": {
+          "psnr": 31.2297,
+          "ssim": 0.9412
+        },
+        "delta_psnr": 6.0329,
+        "delta_ssim": 0.0228
+      }
+    },
+    {
+      "id": "synth_landscape_defocus_r5",
+      "kind": "synthetic",
+      "category": "landscape",
+      "degradation": {
+        "type": "defocus",
+        "radius": 5
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0099,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07253356277942657,
+          "max": 0.9617429971694946,
+          "mean": 0.44072997851750034
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0012,
+          "dB": -0.0001,
+          "l1": 0.0015
+        },
+        "vs_gt": {
+          "psnr": 34.7559,
+          "ssim": 0.9619
+        },
+        "blur_vs_gt": {
+          "psnr": 32.776,
+          "ssim": 0.9528
+        },
+        "delta_psnr": 1.9799,
+        "delta_ssim": 0.0091,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.9744,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07558887451887131,
+          "max": 0.9606974720954895,
+          "mean": 0.44138033825409667
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0006,
+          "dG": 0.0002,
+          "dB": -0.0003,
+          "l1": 0.0011
+        },
+        "vs_gt": {
+          "psnr": 35.56,
+          "ssim": 0.9635
+        },
+        "blur_vs_gt": {
+          "psnr": 32.776,
+          "ssim": 0.9528
+        },
+        "delta_psnr": 2.784,
+        "delta_ssim": 0.0107,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.6371,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.08381650596857071,
+          "max": 0.9629297852516174,
+          "mean": 0.4409452196498478
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0004,
+          "dG": 0.0,
+          "dB": -0.0004,
+          "l1": 0.0009
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 36.4052,
+          "ssim": 0.9661
+        },
+        "blur_vs_gt": {
+          "psnr": 32.776,
+          "ssim": 0.9528
+        },
+        "delta_psnr": 3.6292,
+        "delta_ssim": 0.0133
+      }
+    },
+    {
+      "id": "synth_building_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.177,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.04109039902687073,
+          "max": 0.9431668519973755,
+          "mean": 0.5099699255248803
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0022,
+          "dG": -0.0018,
+          "dB": -0.0019,
+          "l1": 0.0059
+        },
+        "vs_gt": {
+          "psnr": 20.0825,
+          "ssim": 0.7258
+        },
+        "blur_vs_gt": {
+          "psnr": 18.9944,
+          "ssim": 0.6512
+        },
+        "delta_psnr": 1.0881,
+        "delta_ssim": 0.0746,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 7.6079,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07127335667610168,
+          "max": 0.9478256106376648,
+          "mean": 0.5133432784986857
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0022,
+          "dG": 0.0025,
+          "dB": 0.0039,
+          "l1": 0.0086
+        },
+        "vs_gt": {
+          "psnr": 20.8356,
+          "ssim": 0.7689
+        },
+        "blur_vs_gt": {
+          "psnr": 18.9944,
+          "ssim": 0.6512
+        },
+        "delta_psnr": 1.8412,
+        "delta_ssim": 0.1177,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.1701,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.04204694926738739,
+          "max": 0.9225156307220459,
+          "mean": 0.5083925614165233
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0044,
+          "dG": -0.0033,
+          "dB": -0.0073,
+          "l1": 0.015
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 19.1709,
+          "ssim": 0.6657
+        },
+        "blur_vs_gt": {
+          "psnr": 18.9944,
+          "ssim": 0.6512
+        },
+        "delta_psnr": 0.1765,
+        "delta_ssim": 0.0145
+      }
+    },
+    {
+      "id": "synth_building_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.7879,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07032524049282074,
+          "max": 0.8815960884094238,
+          "mean": 0.5114930203164931
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.001,
+          "dG": 0.0006,
+          "dB": 0.0007,
+          "l1": 0.0022
+        },
+        "vs_gt": {
+          "psnr": 20.6149,
+          "ssim": 0.7372
+        },
+        "blur_vs_gt": {
+          "psnr": 15.9961,
+          "ssim": 0.2429
+        },
+        "delta_psnr": 4.6188,
+        "delta_ssim": 0.4943,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 9.8881,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.11891438066959381,
+          "max": 0.9129083156585693,
+          "mean": 0.5099670322818687
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0024,
+          "dG": -0.0018,
+          "dB": 0.0018,
+          "l1": 0.006
+        },
+        "vs_gt": {
+          "psnr": 17.1471,
+          "ssim": 0.4562
+        },
+        "blur_vs_gt": {
+          "psnr": 15.9961,
+          "ssim": 0.2429
+        },
+        "delta_psnr": 1.151,
+        "delta_ssim": 0.2133,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.7764,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.1455674022436142,
+          "max": 0.9478331804275513,
+          "mean": 0.5102060369357181
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0005,
+          "dG": -0.0002,
+          "dB": -0.0019,
+          "l1": 0.0027
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 16.753,
+          "ssim": 0.4027
+        },
+        "blur_vs_gt": {
+          "psnr": 15.9961,
+          "ssim": 0.2429
+        },
+        "delta_psnr": 0.7569,
+        "delta_ssim": 0.1598
+      }
+    },
+    {
+      "id": "synth_building_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.2076,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.1343419849872589,
+          "max": 0.9367107152938843,
+          "mean": 0.512112494084325
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0012,
+          "dG": 0.0001,
+          "dB": 0.0039,
+          "l1": 0.0052
+        },
+        "vs_gt": {
+          "psnr": 18.8347,
+          "ssim": 0.6428
+        },
+        "blur_vs_gt": {
+          "psnr": 16.7363,
+          "ssim": 0.4667
+        },
+        "delta_psnr": 2.0984,
+        "delta_ssim": 0.1761,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 8.3519,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.15535801649093628,
+          "max": 0.9586318731307983,
+          "mean": 0.5080458516677027
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0025,
+          "dG": -0.0021,
+          "dB": -0.0023,
+          "l1": 0.007
+        },
+        "vs_gt": {
+          "psnr": 15.9511,
+          "ssim": 0.3968
+        },
+        "blur_vs_gt": {
+          "psnr": 16.7363,
+          "ssim": 0.4667
+        },
+        "delta_psnr": -0.7852,
+        "delta_ssim": -0.0699,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.5438,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.10095816105604172,
+          "max": 0.9323031306266785,
+          "mean": 0.5227286479505437
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0128,
+          "dG": 0.013,
+          "dB": 0.0113,
+          "l1": 0.0371
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 14.9673,
+          "ssim": 0.3296
+        },
+        "blur_vs_gt": {
+          "psnr": 16.7363,
+          "ssim": 0.4667
+        },
+        "delta_psnr": -1.769,
+        "delta_ssim": -0.1371
+      }
+    },
+    {
+      "id": "synth_building_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9707,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.10282762348651886,
+          "max": 0.8836992979049683,
+          "mean": 0.5099221548939189
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0013,
+          "dG": -0.0017,
+          "dB": 0.0003,
+          "l1": 0.0033
+        },
+        "vs_gt": {
+          "psnr": 16.7346,
+          "ssim": 0.3843
+        },
+        "blur_vs_gt": {
+          "psnr": 15.583,
+          "ssim": 0.1833
+        },
+        "delta_psnr": 1.1516,
+        "delta_ssim": 0.201,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.9449,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.0804959088563919,
+          "max": 0.9677466154098511,
+          "mean": 0.5099329502028999
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0008,
+          "dG": -0.002,
+          "dB": 0.0001,
+          "l1": 0.0029
+        },
+        "vs_gt": {
+          "psnr": 18.5432,
+          "ssim": 0.6172
+        },
+        "blur_vs_gt": {
+          "psnr": 15.583,
+          "ssim": 0.1833
+        },
+        "delta_psnr": 2.9602,
+        "delta_ssim": 0.4339,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.216,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.18865403532981873,
+          "max": 0.8721290230751038,
+          "mean": 0.5129028511114484
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0021,
+          "dG": 0.0022,
+          "dB": 0.0019,
+          "l1": 0.0062
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 15.2528,
+          "ssim": 0.1352
+        },
+        "blur_vs_gt": {
+          "psnr": 15.583,
+          "ssim": 0.1833
+        },
+        "delta_psnr": -0.3302,
+        "delta_ssim": -0.0481
+      }
+    },
+    {
+      "id": "synth_building_gauss_s3.5",
+      "kind": "synthetic",
+      "category": "building",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 3.5
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9631,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 53232,
+          "above1": 138677,
+          "clipPct": 97.60996500651041,
+          "min": -49.221099853515625,
+          "max": 87.3158187866211,
+          "mean": 10.778550642409451
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.1435,
+          "dG": 0.2696,
+          "dB": 0.2066,
+          "l1": 0.6197
+        },
+        "vs_gt": {
+          "psnr": 5.7263,
+          "ssim": 0.0516
+        },
+        "blur_vs_gt": {
+          "psnr": 16.1703,
+          "ssim": 0.2558
+        },
+        "delta_psnr": -10.444,
+        "delta_ssim": -0.2042,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.3233,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.2416955679655075,
+          "max": 0.8258578777313232,
+          "mean": 0.5115031082048821
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": 0.0007,
+          "dB": 0.0019,
+          "l1": 0.0027
+        },
+        "vs_gt": {
+          "psnr": 16.3387,
+          "ssim": 0.2808
+        },
+        "blur_vs_gt": {
+          "psnr": 16.1703,
+          "ssim": 0.2558
+        },
+        "delta_psnr": 0.1684,
+        "delta_ssim": 0.025,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 4.9834,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.2866915762424469,
+          "max": 0.8927522897720337,
+          "mean": 0.575907227469088
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.064,
+          "dG": 0.0645,
+          "dB": 0.067,
+          "l1": 0.1955
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 14.9561,
+          "ssim": 0.2108
+        },
+        "blur_vs_gt": {
+          "psnr": 16.1703,
+          "ssim": 0.2558
+        },
+        "delta_psnr": -1.2142,
+        "delta_ssim": -0.045
+      }
+    },
+    {
+      "id": "synth_text_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.027,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 4756,
+          "clipPct": 2.419026692708333,
+          "min": 0.013739757239818573,
+          "max": 1.1255414485931396,
+          "mean": 0.8508544438355538
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0051,
+          "dG": 0.003,
+          "dB": 0.0058,
+          "l1": 0.0139
+        },
+        "vs_gt": {
+          "psnr": 19.6286,
+          "ssim": 0.8937
+        },
+        "blur_vs_gt": {
+          "psnr": 19.8138,
+          "ssim": 0.9017
+        },
+        "delta_psnr": -0.1852,
+        "delta_ssim": -0.008,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 7.8163,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 19819,
+          "above1": 73311,
+          "clipPct": 47.36836751302083,
+          "min": -15.976102828979492,
+          "max": 15.7067232131958,
+          "mean": 0.9657723139648624
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0699,
+          "dG": -0.0246,
+          "dB": -0.0434,
+          "l1": 0.1379
+        },
+        "vs_gt": {
+          "psnr": 9.7773,
+          "ssim": 0.4293
+        },
+        "blur_vs_gt": {
+          "psnr": 19.8138,
+          "ssim": 0.9017
+        },
+        "delta_psnr": -10.0365,
+        "delta_ssim": -0.4724,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.1171,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 41053,
+          "above1": 147877,
+          "clipPct": 96.09476725260416,
+          "min": -77.73030853271484,
+          "max": 37.85713577270508,
+          "mean": 5.2099191033956345
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.1357,
+          "dG": 0.0062,
+          "dB": -0.0918,
+          "l1": 0.2338
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 6.8535,
+          "ssim": 0.4392
+        },
+        "blur_vs_gt": {
+          "psnr": 19.8138,
+          "ssim": 0.9017
+        },
+        "delta_psnr": -12.9603,
+        "delta_ssim": -0.4625
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 9.7278,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07799345254898071,
+          "max": 0.9748413562774658,
+          "mean": 0.850520433468887
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0057,
+          "dG": 0.0043,
+          "dB": 0.0047,
+          "l1": 0.0147
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 19.5652,
+          "ssim": 0.8962
+        },
+        "blur_vs_gt": {
+          "psnr": 19.8138,
+          "ssim": 0.9017
+        },
+        "delta_psnr": -0.2486,
+        "delta_ssim": -0.0055
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 3.1274,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 160,
+          "above1": 420,
+          "clipPct": 0.29500325520833337,
+          "min": -0.0759458988904953,
+          "max": 1.0707768201828003,
+          "mean": 0.8270820865464165
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0181,
+          "dG": -0.0193,
+          "dB": -0.0183,
+          "l1": 0.0558
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 18.2723,
+          "ssim": 0.8719
+        },
+        "blur_vs_gt": {
+          "psnr": 19.8138,
+          "ssim": 0.9017
+        },
+        "delta_psnr": -1.5415,
+        "delta_ssim": -0.0298
+      }
+    },
+    {
+      "id": "synth_text_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0824,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 7,
+          "clipPct": 0.0035603841145833335,
+          "min": 0.16325245797634125,
+          "max": 1.0155221223831177,
+          "mean": 0.8453363117193172
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0003,
+          "dB": 0.0,
+          "l1": 0.0006
+        },
+        "vs_gt": {
+          "psnr": 13.3033,
+          "ssim": 0.6277
+        },
+        "blur_vs_gt": {
+          "psnr": 14.0855,
+          "ssim": 0.6448
+        },
+        "delta_psnr": -0.7822,
+        "delta_ssim": -0.0171,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.4381,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.25470274686813354,
+          "max": 0.983677864074707,
+          "mean": 0.8452680027750527
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": -0.0003,
+          "dB": -0.0004,
+          "l1": 0.001
+        },
+        "vs_gt": {
+          "psnr": 14.1113,
+          "ssim": 0.6554
+        },
+        "blur_vs_gt": {
+          "psnr": 14.0855,
+          "ssim": 0.6448
+        },
+        "delta_psnr": 0.0258,
+        "delta_ssim": 0.0106,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 4.9464,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.35267001390457153,
+          "max": 0.9668655395507812,
+          "mean": 0.8458043773436353
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": 0.0003,
+          "dB": 0.0003,
+          "l1": 0.0007
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 14.2855,
+          "ssim": 0.6616
+        },
+        "blur_vs_gt": {
+          "psnr": 14.0855,
+          "ssim": 0.6448
+        },
+        "delta_psnr": 0.2,
+        "delta_ssim": 0.0168
+      }
+    },
+    {
+      "id": "synth_text_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.039,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 50,
+          "above1": 0,
+          "clipPct": 0.025431315104166668,
+          "min": -0.02254735305905342,
+          "max": 0.9789337515830994,
+          "mean": 0.8459804882574057
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0008,
+          "dG": 0.0005,
+          "dB": 0.0005,
+          "l1": 0.0018
+        },
+        "vs_gt": {
+          "psnr": 14.2571,
+          "ssim": 0.6331
+        },
+        "blur_vs_gt": {
+          "psnr": 14.264,
+          "ssim": 0.6371
+        },
+        "delta_psnr": -0.0069,
+        "delta_ssim": -0.004,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.599,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 760,
+          "above1": 679,
+          "clipPct": 0.7319132486979167,
+          "min": -0.20317545533180237,
+          "max": 1.0451644659042358,
+          "mean": 0.8483313833998049
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0034,
+          "dG": 0.0028,
+          "dB": 0.0032,
+          "l1": 0.0094
+        },
+        "vs_gt": {
+          "psnr": 14.2355,
+          "ssim": 0.6048
+        },
+        "blur_vs_gt": {
+          "psnr": 14.264,
+          "ssim": 0.6371
+        },
+        "delta_psnr": -0.0285,
+        "delta_ssim": -0.0323,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.0256,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 75,
+          "above1": 0,
+          "clipPct": 0.03814697265625,
+          "min": -0.06130916625261307,
+          "max": 0.9870301485061646,
+          "mean": 0.8436789048203176
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0026,
+          "dG": -0.0013,
+          "dB": -0.0013,
+          "l1": 0.0053
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 14.1693,
+          "ssim": 0.6449
+        },
+        "blur_vs_gt": {
+          "psnr": 14.264,
+          "ssim": 0.6371
+        },
+        "delta_psnr": -0.0947,
+        "delta_ssim": 0.0078
+      }
+    },
+    {
+      "id": "synth_text_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "text",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9588,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.5031750798225403,
+          "max": 0.9459160566329956,
+          "mean": 0.8454853413571376
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": 0.0001,
+          "dB": 0.0,
+          "l1": 0.0002
+        },
+        "vs_gt": {
+          "psnr": 13.4538,
+          "ssim": 0.5817
+        },
+        "blur_vs_gt": {
+          "psnr": 13.4796,
+          "ssim": 0.5835
+        },
+        "delta_psnr": -0.0258,
+        "delta_ssim": -0.0018,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.042,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.4929606318473816,
+          "max": 0.9663606882095337,
+          "mean": 0.8456669379893356
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0004,
+          "dG": 0.0001,
+          "dB": -0.0,
+          "l1": 0.0005
+        },
+        "vs_gt": {
+          "psnr": 13.4637,
+          "ssim": 0.5904
+        },
+        "blur_vs_gt": {
+          "psnr": 13.4796,
+          "ssim": 0.5835
+        },
+        "delta_psnr": -0.0159,
+        "delta_ssim": 0.0069,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.5556,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.5073801279067993,
+          "max": 0.985033392906189,
+          "mean": 0.8455760147750576
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0,
+          "dG": 0.0004,
+          "dB": 0.0001,
+          "l1": 0.0005
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 13.488,
+          "ssim": 0.5854
+        },
+        "blur_vs_gt": {
+          "psnr": 13.4796,
+          "ssim": 0.5835
+        },
+        "delta_psnr": 0.0084,
+        "delta_ssim": 0.0019
+      }
+    },
+    {
+      "id": "synth_texture_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9518,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1,
+          "above1": 0,
+          "clipPct": 0.0005086263020833333,
+          "min": -0.012103840708732605,
+          "max": 0.576224148273468,
+          "mean": 0.19608402687485219
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0,
+          "dG": -0.0001,
+          "dB": -0.0007,
+          "l1": 0.0008
+        },
+        "vs_gt": {
+          "psnr": 25.366,
+          "ssim": 0.6798
+        },
+        "blur_vs_gt": {
+          "psnr": 25.499,
+          "ssim": 0.6945
+        },
+        "delta_psnr": -0.133,
+        "delta_ssim": -0.0147,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.1854,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.014228172600269318,
+          "max": 0.5357959270477295,
+          "mean": 0.19607412367965557
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": 0.0,
+          "dB": -0.0005,
+          "l1": 0.0008
+        },
+        "vs_gt": {
+          "psnr": 26.33,
+          "ssim": 0.7706
+        },
+        "blur_vs_gt": {
+          "psnr": 25.499,
+          "ssim": 0.6945
+        },
+        "delta_psnr": 0.831,
+        "delta_ssim": 0.0761,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.2433,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.010953918099403381,
+          "max": 0.505034327507019,
+          "mean": 0.19600343984131996
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": -0.0004,
+          "dB": -0.0004,
+          "l1": 0.001
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 26.4653,
+          "ssim": 0.7776
+        },
+        "blur_vs_gt": {
+          "psnr": 25.499,
+          "ssim": 0.6945
+        },
+        "delta_psnr": 0.9663,
+        "delta_ssim": 0.0831
+      }
+    },
+    {
+      "id": "synth_texture_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9287,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.004042282700538635,
+          "max": 0.5003863573074341,
+          "mean": 0.19615876907658958
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": 0.0001,
+          "dB": -0.0005,
+          "l1": 0.0006
+        },
+        "vs_gt": {
+          "psnr": 26.1561,
+          "ssim": 0.7577
+        },
+        "blur_vs_gt": {
+          "psnr": 24.8216,
+          "ssim": 0.6453
+        },
+        "delta_psnr": 1.3345,
+        "delta_ssim": 0.1124,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.9923,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.020505622029304504,
+          "max": 0.5023047924041748,
+          "mean": 0.19662547186955712
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": 0.0004,
+          "dB": 0.0004,
+          "l1": 0.0009
+        },
+        "vs_gt": {
+          "psnr": 25.9139,
+          "ssim": 0.7394
+        },
+        "blur_vs_gt": {
+          "psnr": 24.8216,
+          "ssim": 0.6453
+        },
+        "delta_psnr": 1.0923,
+        "delta_ssim": 0.0941,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.0554,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.028808563947677612,
+          "max": 0.48342496156692505,
+          "mean": 0.1958140673334583
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0004,
+          "dB": -0.0008,
+          "l1": 0.0015
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 25.5611,
+          "ssim": 0.7308
+        },
+        "blur_vs_gt": {
+          "psnr": 24.8216,
+          "ssim": 0.6453
+        },
+        "delta_psnr": 0.7395,
+        "delta_ssim": 0.0855
+      }
+    },
+    {
+      "id": "synth_texture_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0317,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.062235500663518906,
+          "max": 0.40964123606681824,
+          "mean": 0.1960947310195896
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0,
+          "dB": -0.0004,
+          "l1": 0.0007
+        },
+        "vs_gt": {
+          "psnr": 23.079,
+          "ssim": 0.3415
+        },
+        "blur_vs_gt": {
+          "psnr": 23.2721,
+          "ssim": 0.3885
+        },
+        "delta_psnr": -0.1931,
+        "delta_ssim": -0.047,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.4346,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.03612948954105377,
+          "max": 0.41670262813568115,
+          "mean": 0.19579401208062563
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0007,
+          "dG": -0.0005,
+          "dB": -0.0004,
+          "l1": 0.0016
+        },
+        "vs_gt": {
+          "psnr": 23.1453,
+          "ssim": 0.3602
+        },
+        "blur_vs_gt": {
+          "psnr": 23.2721,
+          "ssim": 0.3885
+        },
+        "delta_psnr": -0.1268,
+        "delta_ssim": -0.0283,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.4046,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 15,
+          "above1": 0,
+          "clipPct": 0.00762939453125,
+          "min": -0.015403501689434052,
+          "max": 0.548366367816925,
+          "mean": 0.19369720798007015
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0033,
+          "dG": -0.002,
+          "dB": -0.0025,
+          "l1": 0.0079
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 20.7748,
+          "ssim": 0.1065
+        },
+        "blur_vs_gt": {
+          "psnr": 23.2721,
+          "ssim": 0.3885
+        },
+        "delta_psnr": -2.4973,
+        "delta_ssim": -0.282
+      }
+    },
+    {
+      "id": "synth_texture_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9556,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.03184807300567627,
+          "max": 0.5114679932594299,
+          "mean": 0.19587850991748232
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0005,
+          "dG": -0.0007,
+          "dB": -0.0002,
+          "l1": 0.0014
+        },
+        "vs_gt": {
+          "psnr": 24.554,
+          "ssim": 0.6182
+        },
+        "blur_vs_gt": {
+          "psnr": 23.6403,
+          "ssim": 0.4965
+        },
+        "delta_psnr": 0.9137,
+        "delta_ssim": 0.1217,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.1264,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.024961695075035095,
+          "max": 0.4903014004230499,
+          "mean": 0.1959975378381955
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0005,
+          "dG": -0.0002,
+          "dB": -0.0003,
+          "l1": 0.001
+        },
+        "vs_gt": {
+          "psnr": 24.7465,
+          "ssim": 0.645
+        },
+        "blur_vs_gt": {
+          "psnr": 23.6403,
+          "ssim": 0.4965
+        },
+        "delta_psnr": 1.1062,
+        "delta_ssim": 0.1485,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.6067,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.031616613268852234,
+          "max": 0.4893845319747925,
+          "mean": 0.19614625420628803
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": 0.0001,
+          "dB": -0.0004,
+          "l1": 0.0008
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 24.7353,
+          "ssim": 0.6393
+        },
+        "blur_vs_gt": {
+          "psnr": 23.6403,
+          "ssim": 0.4965
+        },
+        "delta_psnr": 1.095,
+        "delta_ssim": 0.1428
+      }
+    },
+    {
+      "id": "synth_texture_gauss_s2.0",
+      "kind": "synthetic",
+      "category": "texture",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.0
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0316,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 75403,
+          "above1": 105314,
+          "clipPct": 91.91741943359375,
+          "min": -24.238222122192383,
+          "max": 28.380107879638672,
+          "mean": 1.5871981813499854
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.4899,
+          "dG": 0.3949,
+          "dB": 0.2549,
+          "l1": 1.1396
+        },
+        "vs_gt": {
+          "psnr": 4.3267,
+          "ssim": 0.0036
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4349,
+          "ssim": 0.7019
+        },
+        "delta_psnr": -21.1082,
+        "delta_ssim": -0.6983,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.4302,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.015564288944005966,
+          "max": 0.47322121262550354,
+          "mean": 0.2012158445645582
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0043,
+          "dG": 0.005,
+          "dB": 0.0054,
+          "l1": 0.0147
+        },
+        "vs_gt": {
+          "psnr": 25.1775,
+          "ssim": 0.7003
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4349,
+          "ssim": 0.7019
+        },
+        "delta_psnr": -0.2574,
+        "delta_ssim": -0.0016,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.3256,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.025926727801561356,
+          "max": 0.442069411277771,
+          "mean": 0.1956683380095683
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0005,
+          "dG": -0.0005,
+          "dB": -0.001,
+          "l1": 0.002
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 24.8469,
+          "ssim": 0.6556
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4349,
+          "ssim": 0.7019
+        },
+        "delta_psnr": -0.588,
+        "delta_ssim": -0.0463
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 10.7243,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.027651071548461914,
+          "max": 0.5767676830291748,
+          "mean": 0.22193819465547904
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.036,
+          "dG": 0.0297,
+          "dB": 0.0112,
+          "l1": 0.0768
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 21.9561,
+          "ssim": 0.5177
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4349,
+          "ssim": 0.7019
+        },
+        "delta_psnr": -3.4788,
+        "delta_ssim": -0.1842
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 3.523,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.05437139421701431,
+          "max": 0.410407692193985,
+          "mean": 0.19388748847302395
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0025,
+          "dG": -0.0036,
+          "dB": -0.0013,
+          "l1": 0.0073
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 25.6595,
+          "ssim": 0.733
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4349,
+          "ssim": 0.7019
+        },
+        "delta_psnr": 0.2246,
+        "delta_ssim": 0.0311
+      }
+    },
+    {
+      "id": "synth_vegetation_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0339,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 28906,
+          "above1": 0,
+          "clipPct": 14.702351888020834,
+          "min": -0.09643764048814774,
+          "max": 0.7969074249267578,
+          "mean": 0.17765172830180198
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0009,
+          "dG": -0.0022,
+          "dB": 0.0001,
+          "l1": 0.0032
+        },
+        "vs_gt": {
+          "psnr": 25.1728,
+          "ssim": 0.6679
+        },
+        "blur_vs_gt": {
+          "psnr": 24.188,
+          "ssim": 0.6316
+        },
+        "delta_psnr": 0.9848,
+        "delta_ssim": 0.0363,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.2172,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 21435,
+          "above1": 0,
+          "clipPct": 10.90240478515625,
+          "min": -0.10727641731500626,
+          "max": 0.7919466495513916,
+          "mean": 0.17930599154534613
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0005,
+          "dG": 0.0009,
+          "dB": -0.0008,
+          "l1": 0.0022
+        },
+        "vs_gt": {
+          "psnr": 25.4318,
+          "ssim": 0.6918
+        },
+        "blur_vs_gt": {
+          "psnr": 24.188,
+          "ssim": 0.6316
+        },
+        "delta_psnr": 1.2438,
+        "delta_ssim": 0.0602,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.5231,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 20761,
+          "above1": 0,
+          "clipPct": 10.559590657552082,
+          "min": -0.07430720329284668,
+          "max": 0.777365505695343,
+          "mean": 0.1801910463313622
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0017,
+          "dG": 0.0007,
+          "dB": 0.0003,
+          "l1": 0.0027
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 25.3209,
+          "ssim": 0.693
+        },
+        "blur_vs_gt": {
+          "psnr": 24.188,
+          "ssim": 0.6316
+        },
+        "delta_psnr": 1.1329,
+        "delta_ssim": 0.0614
+      }
+    },
+    {
+      "id": "synth_vegetation_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9755,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 21979,
+          "above1": 0,
+          "clipPct": 11.179097493489582,
+          "min": -0.0864887684583664,
+          "max": 0.7678666114807129,
+          "mean": 0.17762632764253797
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0021,
+          "dG": -0.0035,
+          "dB": 0.0018,
+          "l1": 0.0074
+        },
+        "vs_gt": {
+          "psnr": 24.7258,
+          "ssim": 0.6752
+        },
+        "blur_vs_gt": {
+          "psnr": 23.292,
+          "ssim": 0.5545
+        },
+        "delta_psnr": 1.4338,
+        "delta_ssim": 0.1207,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.3991,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 17166,
+          "above1": 0,
+          "clipPct": 8.7310791015625,
+          "min": -0.12157855927944183,
+          "max": 0.7729960083961487,
+          "mean": 0.17970678529309025
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0013,
+          "dG": 0.0012,
+          "dB": -0.0003,
+          "l1": 0.0028
+        },
+        "vs_gt": {
+          "psnr": 25.1295,
+          "ssim": 0.6883
+        },
+        "blur_vs_gt": {
+          "psnr": 23.292,
+          "ssim": 0.5545
+        },
+        "delta_psnr": 1.8375,
+        "delta_ssim": 0.1338,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.2084,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 13120,
+          "above1": 0,
+          "clipPct": 6.673177083333333,
+          "min": -0.07579746842384338,
+          "max": 0.7630916833877563,
+          "mean": 0.17068074567053038
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0053,
+          "dG": -0.0089,
+          "dB": -0.0116,
+          "l1": 0.0258
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 21.7786,
+          "ssim": 0.4842
+        },
+        "blur_vs_gt": {
+          "psnr": 23.292,
+          "ssim": 0.5545
+        },
+        "delta_psnr": -1.5134,
+        "delta_ssim": -0.0703
+      }
+    },
+    {
+      "id": "synth_vegetation_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9036,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 75458,
+          "above1": 108444,
+          "clipPct": 93.53739420572916,
+          "min": -22.670053482055664,
+          "max": 30.84162712097168,
+          "mean": 2.1544161171325555
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.5784,
+          "dG": 0.3913,
+          "dB": 0.2421,
+          "l1": 1.2118
+        },
+        "vs_gt": {
+          "psnr": 4.1731,
+          "ssim": 0.0167
+        },
+        "blur_vs_gt": {
+          "psnr": 24.8431,
+          "ssim": 0.7138
+        },
+        "delta_psnr": -20.67,
+        "delta_ssim": -0.6971,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.9999,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 18471,
+          "above1": 0,
+          "clipPct": 9.39483642578125,
+          "min": -0.31390631198883057,
+          "max": 0.9914346933364868,
+          "mean": 0.18974507607559232
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.008,
+          "dG": 0.0142,
+          "dB": 0.0146,
+          "l1": 0.0368
+        },
+        "vs_gt": {
+          "psnr": 22.5657,
+          "ssim": 0.4814
+        },
+        "blur_vs_gt": {
+          "psnr": 24.8431,
+          "ssim": 0.7138
+        },
+        "delta_psnr": -2.2774,
+        "delta_ssim": -0.2324,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 7.2849,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 30968,
+          "above1": 294,
+          "clipPct": 15.900675455729166,
+          "min": -0.7954213619232178,
+          "max": 1.4187672138214111,
+          "mean": 0.21581050253891032
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0706,
+          "dG": 0.0358,
+          "dB": 0.046,
+          "l1": 0.1524
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 16.0334,
+          "ssim": 0.2724
+        },
+        "blur_vs_gt": {
+          "psnr": 24.8431,
+          "ssim": 0.7138
+        },
+        "delta_psnr": -8.8097,
+        "delta_ssim": -0.4414
+      }
+    },
+    {
+      "id": "synth_vegetation_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "vegetation",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9678,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 22610,
+          "above1": 0,
+          "clipPct": 11.500040690104168,
+          "min": -0.08740678429603577,
+          "max": 0.7598536014556885,
+          "mean": 0.17759320971229187
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0023,
+          "dG": -0.0036,
+          "dB": 0.0023,
+          "l1": 0.0083
+        },
+        "vs_gt": {
+          "psnr": 24.5258,
+          "ssim": 0.653
+        },
+        "blur_vs_gt": {
+          "psnr": 22.9059,
+          "ssim": 0.5261
+        },
+        "delta_psnr": 1.6199,
+        "delta_ssim": 0.1269,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.2621,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 20732,
+          "above1": 0,
+          "clipPct": 10.544840494791668,
+          "min": -0.12027847021818161,
+          "max": 0.7577642798423767,
+          "mean": 0.17933719870510978
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0011,
+          "dG": 0.0012,
+          "dB": -0.0002,
+          "l1": 0.0024
+        },
+        "vs_gt": {
+          "psnr": 24.9439,
+          "ssim": 0.6702
+        },
+        "blur_vs_gt": {
+          "psnr": 22.9059,
+          "ssim": 0.5261
+        },
+        "delta_psnr": 2.038,
+        "delta_ssim": 0.1441,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.9401,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 21431,
+          "above1": 0,
+          "clipPct": 10.900370279947918,
+          "min": -0.10566070675849915,
+          "max": 0.749278724193573,
+          "mean": 0.18050778489272742
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0033,
+          "dG": 0.0018,
+          "dB": 0.0013,
+          "l1": 0.0063
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 25.0213,
+          "ssim": 0.6696
+        },
+        "blur_vs_gt": {
+          "psnr": 22.9059,
+          "ssim": 0.5261
+        },
+        "delta_psnr": 2.1154,
+        "delta_ssim": 0.1435
+      }
+    },
+    {
+      "id": "synth_natural_motion_L9_A0",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 9,
+        "angle_deg": 0
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0427,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 4,
+          "above1": 0,
+          "clipPct": 0.002034505208333333,
+          "min": -0.014801070094108582,
+          "max": 0.7542378902435303,
+          "mean": 0.34212804311965783
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0013,
+          "dG": -0.0006,
+          "dB": -0.0009,
+          "l1": 0.0028
+        },
+        "vs_gt": {
+          "psnr": 28.0662,
+          "ssim": 0.8079
+        },
+        "blur_vs_gt": {
+          "psnr": 24.24,
+          "ssim": 0.695
+        },
+        "delta_psnr": 3.8262,
+        "delta_ssim": 0.1129,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.5502,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.004156716167926788,
+          "max": 0.7456248998641968,
+          "mean": 0.3419022476834736
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0012,
+          "dG": -0.001,
+          "dB": -0.0013,
+          "l1": 0.0034
+        },
+        "vs_gt": {
+          "psnr": 25.0853,
+          "ssim": 0.7439
+        },
+        "blur_vs_gt": {
+          "psnr": 24.24,
+          "ssim": 0.695
+        },
+        "delta_psnr": 0.8453,
+        "delta_ssim": 0.0489,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.5257,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 8,
+          "above1": 0,
+          "clipPct": 0.004069010416666666,
+          "min": -0.004058130085468292,
+          "max": 0.7634125351905823,
+          "mean": 0.3430684613795165
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": 0.0001,
+          "dB": -0.0002,
+          "l1": 0.0004
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 25.2617,
+          "ssim": 0.7565
+        },
+        "blur_vs_gt": {
+          "psnr": 24.24,
+          "ssim": 0.695
+        },
+        "delta_psnr": 1.0217,
+        "delta_ssim": 0.0615
+      }
+    },
+    {
+      "id": "synth_natural_motion_L15_A30",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 30
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.046,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 126,
+          "above1": 0,
+          "clipPct": 0.0640869140625,
+          "min": -0.04491633176803589,
+          "max": 0.7504328489303589,
+          "mean": 0.34264648310621243
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0008,
+          "dG": 0.0002,
+          "dB": -0.0006,
+          "l1": 0.0016
+        },
+        "vs_gt": {
+          "psnr": 28.0954,
+          "ssim": 0.7976
+        },
+        "blur_vs_gt": {
+          "psnr": 23.758,
+          "ssim": 0.6645
+        },
+        "delta_psnr": 4.3374,
+        "delta_ssim": 0.1331,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.6867,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.00364869087934494,
+          "max": 0.766276478767395,
+          "mean": 0.34273885295759027
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0002,
+          "dB": -0.0005,
+          "l1": 0.0009
+        },
+        "vs_gt": {
+          "psnr": 26.0871,
+          "ssim": 0.7393
+        },
+        "blur_vs_gt": {
+          "psnr": 23.758,
+          "ssim": 0.6645
+        },
+        "delta_psnr": 2.3291,
+        "delta_ssim": 0.0748,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.0843,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 13,
+          "above1": 0,
+          "clipPct": 0.006612141927083333,
+          "min": -0.0076002925634384155,
+          "max": 0.7715978026390076,
+          "mean": 0.3419273249783714
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0011,
+          "dG": -0.0007,
+          "dB": -0.0015,
+          "l1": 0.0033
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 26.9744,
+          "ssim": 0.7471
+        },
+        "blur_vs_gt": {
+          "psnr": 23.758,
+          "ssim": 0.6645
+        },
+        "delta_psnr": 3.2164,
+        "delta_ssim": 0.0826
+      }
+    },
+    {
+      "id": "synth_natural_motion_L21_A90",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 21,
+        "angle_deg": 90
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0431,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.055514171719551086,
+          "max": 0.731130063533783,
+          "mean": 0.34310544330584963
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": 0.0001,
+          "dB": 0.0002,
+          "l1": 0.0004
+        },
+        "vs_gt": {
+          "psnr": 32.5936,
+          "ssim": 0.8477
+        },
+        "blur_vs_gt": {
+          "psnr": 29.7196,
+          "ssim": 0.7682
+        },
+        "delta_psnr": 2.874,
+        "delta_ssim": 0.0795,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.7234,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 162,
+          "above1": 0,
+          "clipPct": 0.0823974609375,
+          "min": -0.044136710464954376,
+          "max": 0.7870618104934692,
+          "mean": 0.34429527778371494
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0004,
+          "dG": 0.0017,
+          "dB": 0.0017,
+          "l1": 0.0038
+        },
+        "vs_gt": {
+          "psnr": 29.4048,
+          "ssim": 0.7613
+        },
+        "blur_vs_gt": {
+          "psnr": 29.7196,
+          "ssim": 0.7682
+        },
+        "delta_psnr": -0.3148,
+        "delta_ssim": -0.0069,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 14.4832,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 63377,
+          "above1": 12847,
+          "clipPct": 38.76953125,
+          "min": -4.872432708740234,
+          "max": 3.8908793926239014,
+          "mean": 0.1425179502212662
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0187,
+          "dG": -0.0334,
+          "dB": -0.044,
+          "l1": 0.0962
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 10.7002,
+          "ssim": 0.1094
+        },
+        "blur_vs_gt": {
+          "psnr": 29.7196,
+          "ssim": 0.7682
+        },
+        "delta_psnr": -19.0194,
+        "delta_ssim": -0.6588
+      }
+    },
+    {
+      "id": "synth_natural_motion_L17_A135",
+      "kind": "synthetic",
+      "category": "natural",
+      "degradation": {
+        "type": "motion",
+        "length": 17,
+        "angle_deg": 135
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0336,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.019829601049423218,
+          "max": 0.7588214874267578,
+          "mean": 0.34242423097265373
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0011,
+          "dG": -0.0004,
+          "dB": -0.0005,
+          "l1": 0.0019
+        },
+        "vs_gt": {
+          "psnr": 26.121,
+          "ssim": 0.7097
+        },
+        "blur_vs_gt": {
+          "psnr": 23.5458,
+          "ssim": 0.6148
+        },
+        "delta_psnr": 2.5752,
+        "delta_ssim": 0.0949,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.1003,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.03328116983175278,
+          "max": 0.76737380027771,
+          "mean": 0.3429266796763386
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0,
+          "dG": 0.0001,
+          "dB": -0.0005,
+          "l1": 0.0006
+        },
+        "vs_gt": {
+          "psnr": 24.3588,
+          "ssim": 0.6742
+        },
+        "blur_vs_gt": {
+          "psnr": 23.5458,
+          "ssim": 0.6148
+        },
+        "delta_psnr": 0.813,
+        "delta_ssim": 0.0594,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.835,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 145,
+          "above1": 0,
+          "clipPct": 0.07375081380208334,
+          "min": -0.01957288384437561,
+          "max": 0.7526894807815552,
+          "mean": 0.34306173871165885
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0002,
+          "dG": 0.0004,
+          "dB": -0.0006,
+          "l1": 0.0012
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 26.8148,
+          "ssim": 0.7449
+        },
+        "blur_vs_gt": {
+          "psnr": 23.5458,
+          "ssim": 0.6148
+        },
+        "delta_psnr": 3.269,
+        "delta_ssim": 0.1301
+      }
+    },
+    {
+      "id": "photo_img1_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "motion",
+        "length": 13,
+        "angle_deg": 15
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9233,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 103,
+          "above1": 1,
+          "clipPct": 0.052897135416666664,
+          "min": -0.09503258764743805,
+          "max": 1.0012893676757812,
+          "mean": 0.5486060554113218
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": 0.0005,
+          "dB": 0.0006,
+          "l1": 0.0011
+        },
+        "vs_gt": {
+          "psnr": 29.3305,
+          "ssim": 0.8932
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4663,
+          "ssim": 0.8252
+        },
+        "delta_psnr": 3.8642,
+        "delta_ssim": 0.068,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.5688,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 107,
+          "above1": 0,
+          "clipPct": 0.054423014322916664,
+          "min": -0.052080318331718445,
+          "max": 0.9735581874847412,
+          "mean": 0.5486580012137617
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0013,
+          "dG": 0.0002,
+          "dB": -0.0003,
+          "l1": 0.0018
+        },
+        "vs_gt": {
+          "psnr": 29.3072,
+          "ssim": 0.8949
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4663,
+          "ssim": 0.8252
+        },
+        "delta_psnr": 3.8409,
+        "delta_ssim": 0.0697,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.9817,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 30,
+          "above1": 0,
+          "clipPct": 0.0152587890625,
+          "min": -0.03361573815345764,
+          "max": 0.9812700152397156,
+          "mean": 0.5485560719152195
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0008,
+          "dG": 0.0003,
+          "dB": -0.0003,
+          "l1": 0.0014
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 29.5508,
+          "ssim": 0.8982
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4663,
+          "ssim": 0.8252
+        },
+        "delta_psnr": 4.0845,
+        "delta_ssim": 0.073
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 11.9833,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.02868364378809929,
+          "max": 0.9659979343414307,
+          "mean": 0.556409465742045
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0117,
+          "dG": 0.0091,
+          "dB": 0.0036,
+          "l1": 0.0244
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 25.1882,
+          "ssim": 0.8123
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4663,
+          "ssim": 0.8252
+        },
+        "delta_psnr": -0.2781,
+        "delta_ssim": -0.0129
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 4.1849,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1,
+          "above1": 4,
+          "clipPct": 0.002543131510416667,
+          "min": -0.0021698735654354095,
+          "max": 1.0107438564300537,
+          "mean": 0.5397688828953401
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.011,
+          "dG": -0.0091,
+          "dB": -0.0054,
+          "l1": 0.0255
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 28.3026,
+          "ssim": 0.898
+        },
+        "blur_vs_gt": {
+          "psnr": 25.4663,
+          "ssim": 0.8252
+        },
+        "delta_psnr": 2.8363,
+        "delta_ssim": 0.0728
+      }
+    },
+    {
+      "id": "photo_img2_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "motion",
+        "length": 19,
+        "angle_deg": 70
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9196,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1217,
+          "above1": 9,
+          "clipPct": 0.6235758463541667,
+          "min": -0.015433711931109428,
+          "max": 1.019705057144165,
+          "mean": 0.35546184207020204
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0027,
+          "dG": -0.0037,
+          "dB": 0.0025,
+          "l1": 0.009
+        },
+        "vs_gt": {
+          "psnr": 31.9548,
+          "ssim": 0.8702
+        },
+        "blur_vs_gt": {
+          "psnr": 30.5825,
+          "ssim": 0.8756
+        },
+        "delta_psnr": 1.3723,
+        "delta_ssim": -0.0054,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.946,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 27318,
+          "above1": 10,
+          "clipPct": 13.899739583333334,
+          "min": -0.09247222542762756,
+          "max": 1.0072933435440063,
+          "mean": 0.3542407631169031
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0003,
+          "dB": -0.0008,
+          "l1": 0.0015
+        },
+        "vs_gt": {
+          "psnr": 33.2999,
+          "ssim": 0.9082
+        },
+        "blur_vs_gt": {
+          "psnr": 30.5825,
+          "ssim": 0.8756
+        },
+        "delta_psnr": 2.7174,
+        "delta_ssim": 0.0326,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.2489,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 13763,
+          "above1": 19,
+          "clipPct": 7.0098876953125,
+          "min": -0.09900565445423126,
+          "max": 1.009934663772583,
+          "mean": 0.3552355089546608
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0011,
+          "dG": 0.0004,
+          "dB": 0.0002,
+          "l1": 0.0018
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 33.4332,
+          "ssim": 0.9134
+        },
+        "blur_vs_gt": {
+          "psnr": 30.5825,
+          "ssim": 0.8756
+        },
+        "delta_psnr": 2.8507,
+        "delta_ssim": 0.0378
+      }
+    },
+    {
+      "id": "photo_img3_gaussian",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "gaussian",
+        "sigma": 2.5
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9377,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 27,
+          "above1": 15,
+          "clipPct": 0.0213623046875,
+          "min": -0.09293593466281891,
+          "max": 1.229234218597412,
+          "mean": 0.35170030387509615
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.01,
+          "dG": -0.015,
+          "dB": -0.0106,
+          "l1": 0.0356
+        },
+        "vs_gt": {
+          "psnr": 23.376,
+          "ssim": 0.4755
+        },
+        "blur_vs_gt": {
+          "psnr": 23.9103,
+          "ssim": 0.4677
+        },
+        "delta_psnr": -0.5343,
+        "delta_ssim": 0.0078,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.3314,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07096041738986969,
+          "max": 0.7690955996513367,
+          "mean": 0.36510712018211205
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0017,
+          "dG": 0.0016,
+          "dB": 0.0013,
+          "l1": 0.0046
+        },
+        "vs_gt": {
+          "psnr": 23.8629,
+          "ssim": 0.4873
+        },
+        "blur_vs_gt": {
+          "psnr": 23.9103,
+          "ssim": 0.4677
+        },
+        "delta_psnr": -0.0474,
+        "delta_ssim": 0.0196,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.4921,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07393846660852432,
+          "max": 0.7663495540618896,
+          "mean": 0.3634245268780963
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": -0.0001,
+          "dB": -0.0002,
+          "l1": 0.0004
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 24.1211,
+          "ssim": 0.4863
+        },
+        "blur_vs_gt": {
+          "psnr": 23.9103,
+          "ssim": 0.4677
+        },
+        "delta_psnr": 0.2108,
+        "delta_ssim": 0.0186
+      }
+    },
+    {
+      "id": "photo_img4_defocus",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "defocus",
+        "radius": 6
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9158,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 177,
+          "above1": 0,
+          "clipPct": 0.09002685546875,
+          "min": -0.04144895076751709,
+          "max": 0.8761166334152222,
+          "mean": 0.1437145825630779
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0005,
+          "dG": -0.0004,
+          "dB": -0.0005,
+          "l1": 0.0014
+        },
+        "vs_gt": {
+          "psnr": 36.1516,
+          "ssim": 0.9226
+        },
+        "blur_vs_gt": {
+          "psnr": 34.6846,
+          "ssim": 0.9143
+        },
+        "delta_psnr": 1.467,
+        "delta_ssim": 0.0083,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.0375,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 53,
+          "above1": 0,
+          "clipPct": 0.026957194010416668,
+          "min": -0.02401832304894924,
+          "max": 0.8602770566940308,
+          "mean": 0.14394355222021224
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": -0.0003,
+          "dB": -0.0003,
+          "l1": 0.0007
+        },
+        "vs_gt": {
+          "psnr": 35.7809,
+          "ssim": 0.9197
+        },
+        "blur_vs_gt": {
+          "psnr": 34.6846,
+          "ssim": 0.9143
+        },
+        "delta_psnr": 1.0963,
+        "delta_ssim": 0.0054,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.6736,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 211,
+          "above1": 0,
+          "clipPct": 0.10732014973958333,
+          "min": -0.049708738923072815,
+          "max": 0.851554811000824,
+          "mean": 0.1439420426381067
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": -0.0002,
+          "dB": -0.0003,
+          "l1": 0.0007
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 36.3477,
+          "ssim": 0.9269
+        },
+        "blur_vs_gt": {
+          "psnr": 34.6846,
+          "ssim": 0.9143
+        },
+        "delta_psnr": 1.6631,
+        "delta_ssim": 0.0126
+      }
+    },
+    {
+      "id": "photo_img100_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "motion",
+        "length": 13,
+        "angle_deg": 15
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9579,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 4327,
+          "above1": 0,
+          "clipPct": 2.200826009114583,
+          "min": -0.07838219404220581,
+          "max": 0.9864853620529175,
+          "mean": 0.2561524086977392
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": 0.0004,
+          "dB": 0.0,
+          "l1": 0.0007
+        },
+        "vs_gt": {
+          "psnr": 28.7218,
+          "ssim": 0.8882
+        },
+        "blur_vs_gt": {
+          "psnr": 25.5172,
+          "ssim": 0.8173
+        },
+        "delta_psnr": 3.2046,
+        "delta_ssim": 0.0709,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.0626,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1818,
+          "above1": 0,
+          "clipPct": 0.9246826171875,
+          "min": -0.07875262945890427,
+          "max": 0.998112142086029,
+          "mean": 0.2564972438211649
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0011,
+          "dG": 0.0003,
+          "dB": -0.0002,
+          "l1": 0.0017
+        },
+        "vs_gt": {
+          "psnr": 28.963,
+          "ssim": 0.8903
+        },
+        "blur_vs_gt": {
+          "psnr": 25.5172,
+          "ssim": 0.8173
+        },
+        "delta_psnr": 3.4458,
+        "delta_ssim": 0.073,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.8652,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 3425,
+          "above1": 0,
+          "clipPct": 1.7420450846354167,
+          "min": -0.08733001351356506,
+          "max": 0.9967467784881592,
+          "mean": 0.2562111304476409
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0006,
+          "dG": 0.0001,
+          "dB": -0.0005,
+          "l1": 0.0011
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 28.9649,
+          "ssim": 0.8939
+        },
+        "blur_vs_gt": {
+          "psnr": 25.5172,
+          "ssim": 0.8173
+        },
+        "delta_psnr": 3.4477,
+        "delta_ssim": 0.0766
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 13.8811,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 37,
+          "above1": 0,
+          "clipPct": 0.018819173177083336,
+          "min": -0.0017302370397374034,
+          "max": 0.9397783279418945,
+          "mean": 0.2760855498881856
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0205,
+          "dG": 0.0215,
+          "dB": 0.0177,
+          "l1": 0.0597
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 24.9348,
+          "ssim": 0.8107
+        },
+        "blur_vs_gt": {
+          "psnr": 25.5172,
+          "ssim": 0.8173
+        },
+        "delta_psnr": -0.5824,
+        "delta_ssim": -0.0066
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 3.3402,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 5202,
+          "above1": 0,
+          "clipPct": 2.6458740234375,
+          "min": -0.004757210612297058,
+          "max": 0.9507588744163513,
+          "mean": 0.25103468952716074
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0068,
+          "dG": -0.0044,
+          "dB": -0.0041,
+          "l1": 0.0154
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 28.8009,
+          "ssim": 0.897
+        },
+        "blur_vs_gt": {
+          "psnr": 25.5172,
+          "ssim": 0.8173
+        },
+        "delta_psnr": 3.2837,
+        "delta_ssim": 0.0797
+      }
+    },
+    {
+      "id": "photo_img102_motion",
+      "kind": "photo_synthetic",
+      "category": "natural_photograph",
+      "degradation": {
+        "type": "motion",
+        "length": 19,
+        "angle_deg": 70
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9448,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 23805,
+          "above1": 243,
+          "clipPct": 12.2314453125,
+          "min": -0.15373364090919495,
+          "max": 1.088485836982727,
+          "mean": 0.22832431842376355
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0066,
+          "dG": 0.0002,
+          "dB": 0.0011,
+          "l1": 0.008
+        },
+        "vs_gt": {
+          "psnr": 25.5636,
+          "ssim": 0.6929
+        },
+        "blur_vs_gt": {
+          "psnr": 22.7665,
+          "ssim": 0.6188
+        },
+        "delta_psnr": 2.7971,
+        "delta_ssim": 0.0741,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.9945,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 19694,
+          "above1": 31,
+          "clipPct": 10.03265380859375,
+          "min": -0.14872795343399048,
+          "max": 1.0439453125,
+          "mean": 0.22949302003707084
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0043,
+          "dG": 0.0025,
+          "dB": 0.0022,
+          "l1": 0.0089
+        },
+        "vs_gt": {
+          "psnr": 23.9902,
+          "ssim": 0.6563
+        },
+        "blur_vs_gt": {
+          "psnr": 22.7665,
+          "ssim": 0.6188
+        },
+        "delta_psnr": 1.2237,
+        "delta_ssim": 0.0375,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.2869,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 26551,
+          "above1": 276,
+          "clipPct": 13.644917805989584,
+          "min": -0.1636374294757843,
+          "max": 1.054165005683899,
+          "mean": 0.2272051196333805
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0067,
+          "dG": -0.0007,
+          "dB": -0.0007,
+          "l1": 0.0081
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 25.9904,
+          "ssim": 0.7099
+        },
+        "blur_vs_gt": {
+          "psnr": 22.7665,
+          "ssim": 0.6188
+        },
+        "delta_psnr": 3.2239,
+        "delta_ssim": 0.0911
+      }
+    },
+    {
+      "id": "real_img13_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "has_reference": false,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9241,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 85435,
+          "above1": 103090,
+          "clipPct": 95.88877360026041,
+          "min": -51.768341064453125,
+          "max": 60.84941864013672,
+          "mean": 1.8008640671883
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.3163,
+          "dG": 0.3981,
+          "dB": 0.3957,
+          "l1": 1.1101
+        },
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.9828,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 271,
+          "above1": 0,
+          "clipPct": 0.13783772786458331,
+          "min": -0.07415390014648438,
+          "max": 0.9496521353721619,
+          "mean": 0.1747690082854092
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": 0.0001,
+          "dB": -0.0001,
+          "l1": 0.0003
+        },
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.0937,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 343,
+          "above1": 13,
+          "clipPct": 0.18107096354166669,
+          "min": -0.16104474663734436,
+          "max": 1.079710602760315,
+          "mean": 0.17520110452450174
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0006,
+          "dG": 0.0004,
+          "dB": 0.0001,
+          "l1": 0.0012
+        },
+        "lpips": null
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 12.6304,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.006890979595482349,
+          "max": 0.9428381323814392,
+          "mean": 0.18572832819323537
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0119,
+          "dG": 0.0109,
+          "dB": 0.0099,
+          "l1": 0.0327
+        },
+        "lpips": null
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 4.6035,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 31,
+          "above1": 0,
+          "clipPct": 0.015767415364583336,
+          "min": -0.024789832532405853,
+          "max": 0.9416126012802124,
+          "mean": 0.1742492961228379
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.003,
+          "dG": -0.0002,
+          "dB": 0.0014,
+          "l1": 0.0045
+        },
+        "lpips": null
+      }
+    },
+    {
+      "id": "realish_img13_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9285,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 395,
+          "above1": 0,
+          "clipPct": 0.20090738932291666,
+          "min": -0.10887964069843292,
+          "max": 0.9219029545783997,
+          "mean": 0.17502550911038384
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0002,
+          "dG": 0.0003,
+          "dB": 0.0,
+          "l1": 0.0006
+        },
+        "vs_gt": {
+          "psnr": 36.6368,
+          "ssim": 0.9228
+        },
+        "blur_vs_gt": {
+          "psnr": 32.8901,
+          "ssim": 0.8901
+        },
+        "delta_psnr": 3.7467,
+        "delta_ssim": 0.0327,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.1573,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 348,
+          "above1": 0,
+          "clipPct": 0.177001953125,
+          "min": -0.06219351664185524,
+          "max": 0.9238935708999634,
+          "mean": 0.1742939715883504
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0006,
+          "dB": -0.0008,
+          "l1": 0.0017
+        },
+        "vs_gt": {
+          "psnr": 36.5671,
+          "ssim": 0.9208
+        },
+        "blur_vs_gt": {
+          "psnr": 32.8901,
+          "ssim": 0.8901
+        },
+        "delta_psnr": 3.677,
+        "delta_ssim": 0.0307,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.1428,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 371,
+          "above1": 0,
+          "clipPct": 0.18870035807291669,
+          "min": -0.05161613970994949,
+          "max": 0.9234740734100342,
+          "mean": 0.1746892338504343
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": -0.0001,
+          "dB": -0.0003,
+          "l1": 0.0005
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 36.5813,
+          "ssim": 0.9247
+        },
+        "blur_vs_gt": {
+          "psnr": 32.8901,
+          "ssim": 0.8901
+        },
+        "delta_psnr": 3.6912,
+        "delta_ssim": 0.0346
+      }
+    },
+    {
+      "id": "realish_img13_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9195,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 377,
+          "above1": 0,
+          "clipPct": 0.19175211588541669,
+          "min": -0.07440795004367828,
+          "max": 0.9033744931221008,
+          "mean": 0.1746569226016419
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": -0.0,
+          "dB": -0.0004,
+          "l1": 0.0005
+        },
+        "vs_gt": {
+          "psnr": 35.5233,
+          "ssim": 0.9139
+        },
+        "blur_vs_gt": {
+          "psnr": 32.1284,
+          "ssim": 0.8877
+        },
+        "delta_psnr": 3.3949,
+        "delta_ssim": 0.0262,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.044,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 114,
+          "above1": 0,
+          "clipPct": 0.0579833984375,
+          "min": -0.05073970556259155,
+          "max": 0.9031301140785217,
+          "mean": 0.1732298320283642
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0016,
+          "dG": -0.0015,
+          "dB": -0.0018,
+          "l1": 0.0049
+        },
+        "vs_gt": {
+          "psnr": 31.1009,
+          "ssim": 0.8682
+        },
+        "blur_vs_gt": {
+          "psnr": 32.1284,
+          "ssim": 0.8877
+        },
+        "delta_psnr": -1.0275,
+        "delta_ssim": -0.0195,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.9504,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 61,
+          "above1": 0,
+          "clipPct": 0.031026204427083332,
+          "min": -0.039524927735328674,
+          "max": 0.8882059454917908,
+          "mean": 0.17474555544488624
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": -0.0001,
+          "dB": -0.0001,
+          "l1": 0.0004
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 31.9258,
+          "ssim": 0.8833
+        },
+        "blur_vs_gt": {
+          "psnr": 32.1284,
+          "ssim": 0.8877
+        },
+        "delta_psnr": -0.2026,
+        "delta_ssim": -0.0044
+      }
+    },
+    {
+      "id": "realish_img13_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9714,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 139,
+          "above1": 0,
+          "clipPct": 0.07069905598958334,
+          "min": -0.0656035840511322,
+          "max": 0.9049295783042908,
+          "mean": 0.1743537366430464
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0005,
+          "dG": -0.0003,
+          "dB": -0.0006,
+          "l1": 0.0014
+        },
+        "vs_gt": {
+          "psnr": 33.8355,
+          "ssim": 0.8955
+        },
+        "blur_vs_gt": {
+          "psnr": 32.688,
+          "ssim": 0.8867
+        },
+        "delta_psnr": 1.1475,
+        "delta_ssim": 0.0088,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.4948,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 30,
+          "above1": 0,
+          "clipPct": 0.0152587890625,
+          "min": -0.035960160195827484,
+          "max": 0.9032414555549622,
+          "mean": 0.17455593528680424
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0,
+          "dG": -0.0004,
+          "dB": -0.0005,
+          "l1": 0.0009
+        },
+        "vs_gt": {
+          "psnr": 33.3408,
+          "ssim": 0.8912
+        },
+        "blur_vs_gt": {
+          "psnr": 32.688,
+          "ssim": 0.8867
+        },
+        "delta_psnr": 0.6528,
+        "delta_ssim": 0.0045,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 7.1323,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 93,
+          "above1": 0,
+          "clipPct": 0.04730224609375,
+          "min": -0.03208138048648834,
+          "max": 0.8903692960739136,
+          "mean": 0.17458216738209842
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": -0.0002,
+          "dB": -0.0004,
+          "l1": 0.0007
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 33.7062,
+          "ssim": 0.8972
+        },
+        "blur_vs_gt": {
+          "psnr": 32.688,
+          "ssim": 0.8867
+        },
+        "delta_psnr": 1.0182,
+        "delta_ssim": 0.0105
+      }
+    },
+    {
+      "id": "real_img0_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "has_reference": false,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9237,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 71103,
+          "above1": 121247,
+          "clipPct": 97.83426920572916,
+          "min": -126.5481948852539,
+          "max": 116.19058227539062,
+          "mean": 8.923703356968815
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.6283,
+          "dG": 0.1256,
+          "dB": -0.426,
+          "l1": 1.1799
+        },
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.0435,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 3288,
+          "above1": 2226,
+          "clipPct": 2.8045654296875,
+          "min": -0.023172395303845406,
+          "max": 1.03132164478302,
+          "mean": 0.5189829984757676
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0003,
+          "dG": 0.0011,
+          "dB": 0.0012,
+          "l1": 0.0025
+        },
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.6361,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 5731,
+          "above1": 709,
+          "clipPct": 3.2755533854166665,
+          "min": -0.021717756986618042,
+          "max": 1.011061191558838,
+          "mean": 0.51825056327495
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0004,
+          "dG": 0.0003,
+          "dB": -0.0003,
+          "l1": 0.001
+        },
+        "lpips": null
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 10.6917,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 616,
+          "above1": 2955,
+          "clipPct": 1.8163045247395833,
+          "min": -0.04062449187040329,
+          "max": 1.023291826248169,
+          "mean": 0.5286679174519063
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0161,
+          "dG": 0.0108,
+          "dB": 0.0045,
+          "l1": 0.0314
+        },
+        "lpips": null
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 3.028,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 6740,
+          "above1": 98,
+          "clipPct": 3.4779866536458335,
+          "min": -0.012112656608223915,
+          "max": 1.0116015672683716,
+          "mean": 0.5143383857615339
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": -0.0045,
+          "dB": -0.0069,
+          "l1": 0.0115
+        },
+        "lpips": null
+      }
+    },
+    {
+      "id": "realish_img0_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9876,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 70228,
+          "above1": 122192,
+          "clipPct": 97.869873046875,
+          "min": -101.71438598632812,
+          "max": 102.95378875732422,
+          "mean": 8.874636002193496
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.6258,
+          "dG": 0.1274,
+          "dB": -0.4105,
+          "l1": 1.1637
+        },
+        "vs_gt": {
+          "psnr": 3.7877,
+          "ssim": 0.0032
+        },
+        "blur_vs_gt": {
+          "psnr": 42.4524,
+          "ssim": 0.9774
+        },
+        "delta_psnr": -38.6647,
+        "delta_ssim": -0.9742,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.9633,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1405,
+          "above1": 629,
+          "clipPct": 1.0345458984375,
+          "min": -0.024396836757659912,
+          "max": 1.0160757303237915,
+          "mean": 0.5191927567369833
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0004,
+          "dG": 0.0013,
+          "dB": 0.0016,
+          "l1": 0.0033
+        },
+        "vs_gt": {
+          "psnr": 42.2406,
+          "ssim": 0.9699
+        },
+        "blur_vs_gt": {
+          "psnr": 42.4524,
+          "ssim": 0.9774
+        },
+        "delta_psnr": -0.2118,
+        "delta_ssim": -0.0075,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.4244,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 2375,
+          "above1": 958,
+          "clipPct": 1.69525146484375,
+          "min": -0.016148731112480164,
+          "max": 1.0344148874282837,
+          "mean": 0.5181898228373388
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0003,
+          "dG": 0.0002,
+          "dB": -0.0003,
+          "l1": 0.0008
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 45.0262,
+          "ssim": 0.9847
+        },
+        "blur_vs_gt": {
+          "psnr": 42.4524,
+          "ssim": 0.9774
+        },
+        "delta_psnr": 2.5738,
+        "delta_ssim": 0.0073
+      }
+    },
+    {
+      "id": "realish_img0_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9154,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 69691,
+          "above1": 123030,
+          "clipPct": 98.02296956380209,
+          "min": -104.13382720947266,
+          "max": 107.94474029541016,
+          "mean": 9.338152953986867
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.6264,
+          "dG": 0.1321,
+          "dB": -0.4057,
+          "l1": 1.1642
+        },
+        "vs_gt": {
+          "psnr": 3.7951,
+          "ssim": 0.0036
+        },
+        "blur_vs_gt": {
+          "psnr": 43.6087,
+          "ssim": 0.9828
+        },
+        "delta_psnr": -39.8136,
+        "delta_ssim": -0.9792,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.1895,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1456,
+          "above1": 696,
+          "clipPct": 1.0945638020833335,
+          "min": -0.022185157984495163,
+          "max": 1.0087013244628906,
+          "mean": 0.519010000303509
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0003,
+          "dG": 0.0011,
+          "dB": 0.0014,
+          "l1": 0.0027
+        },
+        "vs_gt": {
+          "psnr": 43.1023,
+          "ssim": 0.9761
+        },
+        "blur_vs_gt": {
+          "psnr": 43.6087,
+          "ssim": 0.9828
+        },
+        "delta_psnr": -0.5064,
+        "delta_ssim": -0.0067,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 5.5433,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 2063,
+          "above1": 656,
+          "clipPct": 1.3829549153645835,
+          "min": -0.01486740168184042,
+          "max": 1.0204519033432007,
+          "mean": 0.5180644587471823
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0002,
+          "dG": 0.0,
+          "dB": -0.0004,
+          "l1": 0.0007
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 45.2743,
+          "ssim": 0.9861
+        },
+        "blur_vs_gt": {
+          "psnr": 43.6087,
+          "ssim": 0.9828
+        },
+        "delta_psnr": 1.6656,
+        "delta_ssim": 0.0033
+      }
+    },
+    {
+      "id": "realish_img0_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9288,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 69505,
+          "above1": 122676,
+          "clipPct": 97.74831136067709,
+          "min": -100.44032287597656,
+          "max": 102.05655670166016,
+          "mean": 8.995461005789181
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.6299,
+          "dG": 0.1291,
+          "dB": -0.4072,
+          "l1": 1.1662
+        },
+        "vs_gt": {
+          "psnr": 3.7897,
+          "ssim": 0.0032
+        },
+        "blur_vs_gt": {
+          "psnr": 42.7393,
+          "ssim": 0.9776
+        },
+        "delta_psnr": -38.9496,
+        "delta_ssim": -0.9744,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.9765,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 2032,
+          "above1": 745,
+          "clipPct": 1.4124552408854165,
+          "min": -0.023513738065958023,
+          "max": 1.0102230310440063,
+          "mean": 0.5189246233454502
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": 0.001,
+          "dB": 0.0013,
+          "l1": 0.0025
+        },
+        "vs_gt": {
+          "psnr": 42.5632,
+          "ssim": 0.9695
+        },
+        "blur_vs_gt": {
+          "psnr": 42.7393,
+          "ssim": 0.9776
+        },
+        "delta_psnr": -0.1761,
+        "delta_ssim": -0.0081,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.4447,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1606,
+          "above1": 642,
+          "clipPct": 1.1433919270833335,
+          "min": -0.014700135216116905,
+          "max": 1.015042781829834,
+          "mean": 0.51808635906082
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0002,
+          "dG": 0.0001,
+          "dB": -0.0004,
+          "l1": 0.0006
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 43.6513,
+          "ssim": 0.98
+        },
+        "blur_vs_gt": {
+          "psnr": 42.7393,
+          "ssim": 0.9776
+        },
+        "delta_psnr": 0.912,
+        "delta_ssim": 0.0024
+      }
+    },
+    {
+      "id": "real_img101_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "has_reference": false,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9152,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 2876,
+          "above1": 3,
+          "clipPct": 1.4643351236979165,
+          "min": -0.01489449292421341,
+          "max": 1.0016541481018066,
+          "mean": 0.4784686804254739
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": 0.0,
+          "dB": 0.0,
+          "l1": 0.0002
+        },
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.9074,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 3705,
+          "above1": 477,
+          "clipPct": 2.1270751953125,
+          "min": -0.24018892645835876,
+          "max": 1.126929759979248,
+          "mean": 0.4797289423855595
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0013,
+          "dG": 0.0021,
+          "dB": 0.002,
+          "l1": 0.0054
+        },
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.3387,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1484,
+          "above1": 14,
+          "clipPct": 0.7619222005208333,
+          "min": -0.03812512382864952,
+          "max": 1.026116967201233,
+          "mean": 0.478622516777226
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0004,
+          "dG": 0.0002,
+          "dB": 0.0001,
+          "l1": 0.0006
+        },
+        "lpips": null
+      }
+    },
+    {
+      "id": "realish_img101_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.966,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1184,
+          "above1": 56,
+          "clipPct": 0.6306966145833333,
+          "min": -0.05312316119670868,
+          "max": 1.0338947772979736,
+          "mean": 0.47820416392057724
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": -0.0004,
+          "dB": 0.0001,
+          "l1": 0.0007
+        },
+        "vs_gt": {
+          "psnr": 22.1393,
+          "ssim": 0.8112
+        },
+        "blur_vs_gt": {
+          "psnr": 19.4555,
+          "ssim": 0.6732
+        },
+        "delta_psnr": 2.6838,
+        "delta_ssim": 0.138,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.1946,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1063,
+          "above1": 8,
+          "clipPct": 0.54473876953125,
+          "min": -0.03839205205440521,
+          "max": 1.0103845596313477,
+          "mean": 0.4791176454994905
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0006,
+          "dG": 0.0009,
+          "dB": 0.0007,
+          "l1": 0.0021
+        },
+        "vs_gt": {
+          "psnr": 20.9839,
+          "ssim": 0.7746
+        },
+        "blur_vs_gt": {
+          "psnr": 19.4555,
+          "ssim": 0.6732
+        },
+        "delta_psnr": 1.5284,
+        "delta_ssim": 0.1014,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.438,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1037,
+          "above1": 32,
+          "clipPct": 0.5437215169270833,
+          "min": -0.04864658787846565,
+          "max": 1.0310946702957153,
+          "mean": 0.4786201258883924
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0003,
+          "dG": 0.0004,
+          "dB": 0.0001,
+          "l1": 0.0007
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 20.9125,
+          "ssim": 0.7697
+        },
+        "blur_vs_gt": {
+          "psnr": 19.4555,
+          "ssim": 0.6732
+        },
+        "delta_psnr": 1.457,
+        "delta_ssim": 0.0965
+      }
+    },
+    {
+      "id": "realish_img101_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0333,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1594,
+          "above1": 27,
+          "clipPct": 0.8244832356770834,
+          "min": -0.0308393482118845,
+          "max": 1.0481739044189453,
+          "mean": 0.4784885656346905
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": -0.0001,
+          "dB": 0.0003,
+          "l1": 0.0005
+        },
+        "vs_gt": {
+          "psnr": 20.1264,
+          "ssim": 0.7653
+        },
+        "blur_vs_gt": {
+          "psnr": 19.4528,
+          "ssim": 0.7235
+        },
+        "delta_psnr": 0.6736,
+        "delta_ssim": 0.0418,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.2767,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1108,
+          "above1": 20,
+          "clipPct": 0.57373046875,
+          "min": -0.03317929059267044,
+          "max": 1.010392427444458,
+          "mean": 0.4783418285774397
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": -0.0001,
+          "dB": -0.0003,
+          "l1": 0.0005
+        },
+        "vs_gt": {
+          "psnr": 19.7776,
+          "ssim": 0.7557
+        },
+        "blur_vs_gt": {
+          "psnr": 19.4528,
+          "ssim": 0.7235
+        },
+        "delta_psnr": 0.3248,
+        "delta_ssim": 0.0322,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.8979,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 701,
+          "above1": 0,
+          "clipPct": 0.35654703776041663,
+          "min": -0.02825642004609108,
+          "max": 0.9852874279022217,
+          "mean": 0.47841353540849835
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": 0.0001,
+          "dB": -0.0001,
+          "l1": 0.0002
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 19.2697,
+          "ssim": 0.7134
+        },
+        "blur_vs_gt": {
+          "psnr": 19.4528,
+          "ssim": 0.7235
+        },
+        "delta_psnr": -0.1831,
+        "delta_ssim": -0.0101
+      }
+    },
+    {
+      "id": "realish_img101_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0447,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 391,
+          "above1": 0,
+          "clipPct": 0.19887288411458334,
+          "min": -0.006031371653079987,
+          "max": 0.9868360161781311,
+          "mean": 0.47788675285880416
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0004,
+          "dG": -0.0009,
+          "dB": -0.0004,
+          "l1": 0.0018
+        },
+        "vs_gt": {
+          "psnr": 21.8413,
+          "ssim": 0.7669
+        },
+        "blur_vs_gt": {
+          "psnr": 20.7829,
+          "ssim": 0.7047
+        },
+        "delta_psnr": 1.0584,
+        "delta_ssim": 0.0622,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.5028,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1150,
+          "above1": 0,
+          "clipPct": 0.5849202473958333,
+          "min": -0.03942245990037918,
+          "max": 0.994088888168335,
+          "mean": 0.47862969564962005
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0001,
+          "dG": 0.0004,
+          "dB": 0.0002,
+          "l1": 0.0006
+        },
+        "vs_gt": {
+          "psnr": 21.6279,
+          "ssim": 0.7545
+        },
+        "blur_vs_gt": {
+          "psnr": 20.7829,
+          "ssim": 0.7047
+        },
+        "delta_psnr": 0.845,
+        "delta_ssim": 0.0498,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.7144,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 478,
+          "above1": 0,
+          "clipPct": 0.24312337239583334,
+          "min": -0.02211419865489006,
+          "max": 0.9950613379478455,
+          "mean": 0.4786634470207323
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0002,
+          "dG": 0.0003,
+          "dB": 0.0001,
+          "l1": 0.0006
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 21.2845,
+          "ssim": 0.7425
+        },
+        "blur_vs_gt": {
+          "psnr": 20.7829,
+          "ssim": 0.7047
+        },
+        "delta_psnr": 0.5016,
+        "delta_ssim": 0.0378
+      }
+    },
+    {
+      "id": "real_img104_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "has_reference": false,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9323,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1131,
+          "above1": 3,
+          "clipPct": 0.5767822265625,
+          "min": -0.018280072137713432,
+          "max": 1.0241963863372803,
+          "mean": 0.514740713869965
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": -0.0002,
+          "dB": -0.0006,
+          "l1": 0.001
+        },
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.515,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 3486,
+          "above1": 0,
+          "clipPct": 1.7730712890625,
+          "min": -0.030559400096535683,
+          "max": 0.9996498227119446,
+          "mean": 0.5144522911994921
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0009,
+          "dG": -0.0005,
+          "dB": -0.0003,
+          "l1": 0.0017
+        },
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 7.5658,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 857,
+          "above1": 0,
+          "clipPct": 0.4358927408854167,
+          "min": -0.02521415799856186,
+          "max": 0.9953093528747559,
+          "mean": 0.5148261673305775
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0002,
+          "dB": -0.0002,
+          "l1": 0.0007
+        },
+        "lpips": null
+      }
+    },
+    {
+      "id": "realish_img104_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9394,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1061,
+          "above1": 0,
+          "clipPct": 0.5396525065104167,
+          "min": -0.011500716209411621,
+          "max": 0.9824461936950684,
+          "mean": 0.5144991263758195
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0006,
+          "dG": 0.0001,
+          "dB": -0.0006,
+          "l1": 0.0012
+        },
+        "vs_gt": {
+          "psnr": 33.728,
+          "ssim": 0.9067
+        },
+        "blur_vs_gt": {
+          "psnr": 24.3634,
+          "ssim": 0.7933
+        },
+        "delta_psnr": 9.3646,
+        "delta_ssim": 0.1134,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.0074,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1287,
+          "above1": 0,
+          "clipPct": 0.65460205078125,
+          "min": -0.013575546443462372,
+          "max": 0.9826081395149231,
+          "mean": 0.5149446803282386
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": 0.0001,
+          "dB": 0.0004,
+          "l1": 0.0007
+        },
+        "vs_gt": {
+          "psnr": 33.8673,
+          "ssim": 0.9106
+        },
+        "blur_vs_gt": {
+          "psnr": 24.3634,
+          "ssim": 0.7933
+        },
+        "delta_psnr": 9.5039,
+        "delta_ssim": 0.1173,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 7.5316,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 438,
+          "above1": 0,
+          "clipPct": 0.2227783203125,
+          "min": -0.014819835312664509,
+          "max": 0.996771514415741,
+          "mean": 0.5150929142214467
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0002,
+          "dG": 0.0004,
+          "dB": 0.0002,
+          "l1": 0.0007
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 34.3157,
+          "ssim": 0.9143
+        },
+        "blur_vs_gt": {
+          "psnr": 24.3634,
+          "ssim": 0.7933
+        },
+        "delta_psnr": 9.9523,
+        "delta_ssim": 0.121
+      }
+    },
+    {
+      "id": "realish_img104_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9586,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 867,
+          "above1": 0,
+          "clipPct": 0.44097900390625,
+          "min": -0.015379190444946289,
+          "max": 0.984829843044281,
+          "mean": 0.5143344176752266
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0008,
+          "dG": -0.0004,
+          "dB": -0.001,
+          "l1": 0.0022
+        },
+        "vs_gt": {
+          "psnr": 33.5563,
+          "ssim": 0.9147
+        },
+        "blur_vs_gt": {
+          "psnr": 26.133,
+          "ssim": 0.8529
+        },
+        "delta_psnr": 7.4233,
+        "delta_ssim": 0.0618,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.0235,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 2282,
+          "above1": 0,
+          "clipPct": 1.1606852213541665,
+          "min": -0.0420919805765152,
+          "max": 0.9941197633743286,
+          "mean": 0.514891829494321
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0004,
+          "dG": -0.0001,
+          "dB": 0.0001,
+          "l1": 0.0006
+        },
+        "vs_gt": {
+          "psnr": 31.8149,
+          "ssim": 0.8807
+        },
+        "blur_vs_gt": {
+          "psnr": 26.133,
+          "ssim": 0.8529
+        },
+        "delta_psnr": 5.6819,
+        "delta_ssim": 0.0278,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 7.1637,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 387,
+          "above1": 0,
+          "clipPct": 0.19683837890625,
+          "min": -0.013761081732809544,
+          "max": 0.9995594620704651,
+          "mean": 0.5152588288869123
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": 0.0003,
+          "dB": 0.0002,
+          "l1": 0.0006
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 33.0561,
+          "ssim": 0.9122
+        },
+        "blur_vs_gt": {
+          "psnr": 26.133,
+          "ssim": 0.8529
+        },
+        "delta_psnr": 6.9231,
+        "delta_ssim": 0.0593
+      }
+    },
+    {
+      "id": "realish_img104_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9657,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 2392,
+          "above1": 0,
+          "clipPct": 1.2166341145833335,
+          "min": -0.004824602510780096,
+          "max": 0.9688146114349365,
+          "mean": 0.5148762220552228
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": 0.0001,
+          "dB": -0.0005,
+          "l1": 0.0009
+        },
+        "vs_gt": {
+          "psnr": 29.6608,
+          "ssim": 0.8333
+        },
+        "blur_vs_gt": {
+          "psnr": 25.8952,
+          "ssim": 0.7946
+        },
+        "delta_psnr": 3.7656,
+        "delta_ssim": 0.0387,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.9711,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1171,
+          "above1": 0,
+          "clipPct": 0.5956013997395833,
+          "min": -0.008342156186699867,
+          "max": 0.9686571359634399,
+          "mean": 0.5150946325399826
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0003,
+          "dG": -0.0,
+          "dB": 0.0003,
+          "l1": 0.0006
+        },
+        "vs_gt": {
+          "psnr": 28.7953,
+          "ssim": 0.8301
+        },
+        "blur_vs_gt": {
+          "psnr": 25.8952,
+          "ssim": 0.7946
+        },
+        "delta_psnr": 2.9001,
+        "delta_ssim": 0.0355,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 7.6691,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1076,
+          "above1": 0,
+          "clipPct": 0.5472819010416667,
+          "min": -0.013098799623548985,
+          "max": 0.9718965888023376,
+          "mean": 0.5143254326117214
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0008,
+          "dG": -0.0006,
+          "dB": -0.0009,
+          "l1": 0.0023
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 27.5844,
+          "ssim": 0.8219
+        },
+        "blur_vs_gt": {
+          "psnr": 25.8952,
+          "ssim": 0.7946
+        },
+        "delta_psnr": 1.6892,
+        "delta_ssim": 0.0273
+      }
+    },
+    {
+      "id": "real_img10_as_is",
+      "kind": "real_noref",
+      "category": "real_photograph",
+      "degradation": null,
+      "has_reference": false,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.0224,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 4894,
+          "above1": 1956,
+          "clipPct": 3.4840901692708335,
+          "min": -0.08998195827007294,
+          "max": 1.091538429260254,
+          "mean": 0.23215639253305723
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0015,
+          "dG": -0.0028,
+          "dB": -0.0034,
+          "l1": 0.0078
+        },
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.3226,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 4105,
+          "above1": 69,
+          "clipPct": 2.123006184895833,
+          "min": -0.08658555150032043,
+          "max": 1.0407942533493042,
+          "mean": 0.2344565855662113
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0011,
+          "dG": 0.0004,
+          "dB": 0.0002,
+          "l1": 0.0016
+        },
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.6994,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 3278,
+          "above1": 341,
+          "clipPct": 1.8407185872395833,
+          "min": -0.036841925233602524,
+          "max": 1.031549334526062,
+          "mean": 0.23397748045245156
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0009,
+          "dG": -0.0007,
+          "dB": -0.0007,
+          "l1": 0.0022
+        },
+        "lpips": null
+      }
+    },
+    {
+      "id": "realish_img10_shake",
+      "kind": "photo_synthetic",
+      "category": "camera_shake_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 23,
+        "angle_deg": 25,
+        "intent": "camera_shake"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.8967,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 4503,
+          "above1": 724,
+          "clipPct": 2.658589680989583,
+          "min": -0.0707259252667427,
+          "max": 1.0649513006210327,
+          "mean": 0.234133332900844
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0002,
+          "dG": -0.0002,
+          "dB": -0.001,
+          "l1": 0.0013
+        },
+        "vs_gt": {
+          "psnr": 32.0039,
+          "ssim": 0.9233
+        },
+        "blur_vs_gt": {
+          "psnr": 28.446,
+          "ssim": 0.8967
+        },
+        "delta_psnr": 3.5579,
+        "delta_ssim": 0.0266,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.276,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 4787,
+          "above1": 2,
+          "clipPct": 2.435811360677083,
+          "min": -0.02199588343501091,
+          "max": 1.0024045705795288,
+          "mean": 0.2334946312085918
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0019,
+          "dG": -0.0006,
+          "dB": -0.0007,
+          "l1": 0.0033
+        },
+        "vs_gt": {
+          "psnr": 30.9633,
+          "ssim": 0.9115
+        },
+        "blur_vs_gt": {
+          "psnr": 28.446,
+          "ssim": 0.8967
+        },
+        "delta_psnr": 2.5173,
+        "delta_ssim": 0.0148,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 8.1829,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 2324,
+          "above1": 284,
+          "clipPct": 1.3264973958333335,
+          "min": -0.05365201458334923,
+          "max": 1.014236330986023,
+          "mean": 0.2343920363025056
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0,
+          "dG": -0.0004,
+          "dB": -0.0002,
+          "l1": 0.0006
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 32.4535,
+          "ssim": 0.9365
+        },
+        "blur_vs_gt": {
+          "psnr": 28.446,
+          "ssim": 0.8967
+        },
+        "delta_psnr": 4.0075,
+        "delta_ssim": 0.0398
+      }
+    },
+    {
+      "id": "realish_img10_moving",
+      "kind": "photo_synthetic",
+      "category": "moving_object_proxy",
+      "degradation": {
+        "type": "motion",
+        "length": 27,
+        "angle_deg": 0,
+        "intent": "moving_object"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9905,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 2399,
+          "above1": 835,
+          "clipPct": 1.6448974609375,
+          "min": -0.02405766025185585,
+          "max": 1.0481711626052856,
+          "mean": 0.23345181861137268
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0003,
+          "dG": -0.0016,
+          "dB": -0.0029,
+          "l1": 0.0049
+        },
+        "vs_gt": {
+          "psnr": 27.699,
+          "ssim": 0.8836
+        },
+        "blur_vs_gt": {
+          "psnr": 27.6062,
+          "ssim": 0.8868
+        },
+        "delta_psnr": 0.0928,
+        "delta_ssim": -0.0032,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.7354,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 4821,
+          "above1": 12,
+          "clipPct": 2.45819091796875,
+          "min": -0.011630211025476456,
+          "max": 1.012619137763977,
+          "mean": 0.23340734512132189
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0014,
+          "dG": -0.0011,
+          "dB": -0.0015,
+          "l1": 0.004
+        },
+        "vs_gt": {
+          "psnr": 27.5292,
+          "ssim": 0.885
+        },
+        "blur_vs_gt": {
+          "psnr": 27.6062,
+          "ssim": 0.8868
+        },
+        "delta_psnr": -0.077,
+        "delta_ssim": -0.0018,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.0834,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 449,
+          "above1": 289,
+          "clipPct": 0.3753662109375,
+          "min": -0.00714352261275053,
+          "max": 1.0103425979614258,
+          "mean": 0.234600042391058
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0,
+          "dG": -0.0001,
+          "dB": -0.0004,
+          "l1": 0.0006
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 27.4894,
+          "ssim": 0.8798
+        },
+        "blur_vs_gt": {
+          "psnr": 27.6062,
+          "ssim": 0.8868
+        },
+        "delta_psnr": -0.1168,
+        "delta_ssim": -0.007
+      }
+    },
+    {
+      "id": "realish_img10_soft",
+      "kind": "photo_synthetic",
+      "category": "out_of_focus_proxy",
+      "degradation": {
+        "type": "defocus",
+        "radius": 7,
+        "intent": "out_of_focus"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9775,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 3883,
+          "above1": 1962,
+          "clipPct": 2.972920735677083,
+          "min": -0.011761640198528767,
+          "max": 1.0754351615905762,
+          "mean": 0.23574148550224253
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0041,
+          "dG": -0.0,
+          "dB": -0.0018,
+          "l1": 0.006
+        },
+        "vs_gt": {
+          "psnr": 31.5737,
+          "ssim": 0.9275
+        },
+        "blur_vs_gt": {
+          "psnr": 31.5696,
+          "ssim": 0.9298
+        },
+        "delta_psnr": 0.0041,
+        "delta_ssim": -0.0023,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.2074,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 4879,
+          "above1": 19,
+          "clipPct": 2.491251627604167,
+          "min": -0.016609765589237213,
+          "max": 1.0141336917877197,
+          "mean": 0.23343892122395937
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.002,
+          "dG": -0.0008,
+          "dB": -0.0009,
+          "l1": 0.0038
+        },
+        "vs_gt": {
+          "psnr": 31.4784,
+          "ssim": 0.9239
+        },
+        "blur_vs_gt": {
+          "psnr": 31.5696,
+          "ssim": 0.9298
+        },
+        "delta_psnr": -0.0912,
+        "delta_ssim": -0.0059,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.1929,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1409,
+          "above1": 505,
+          "clipPct": 0.9735107421875,
+          "min": -0.024530407041311264,
+          "max": 1.0185741186141968,
+          "mean": 0.23453090193783024
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0,
+          "dG": -0.0001,
+          "dB": -0.0006,
+          "l1": 0.0007
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 32.0675,
+          "ssim": 0.9344
+        },
+        "blur_vs_gt": {
+          "psnr": 31.5696,
+          "ssim": 0.9298
+        },
+        "delta_psnr": 0.4979,
+        "delta_ssim": 0.0046
+      }
+    },
+    {
+      "id": "near_sharp_landscape",
+      "kind": "near_sharp",
+      "category": "landscape",
+      "degradation": {
+        "type": "none"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.9489,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 659,
+          "clipPct": 0.33518473307291663,
+          "min": 0.05344671756029129,
+          "max": 1.1424024105072021,
+          "mean": 0.44246269305942104
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0004,
+          "dG": 0.0015,
+          "dB": 0.0014,
+          "l1": 0.0032
+        },
+        "vs_gt": {
+          "psnr": 34.089,
+          "ssim": 0.9813
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.0187,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.47,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.0670795664191246,
+          "max": 0.9786595106124878,
+          "mean": 0.4408750459965252
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0,
+          "dG": -0.0001,
+          "dB": -0.0009,
+          "l1": 0.001
+        },
+        "vs_gt": {
+          "psnr": 42.2099,
+          "ssim": 0.9899
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.0101,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 6.4719,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.07031486183404922,
+          "max": 0.9769444465637207,
+          "mean": 0.44109865150918875
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0001,
+          "dG": 0.0001,
+          "dB": -0.0006,
+          "l1": 0.0009
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 45.0048,
+          "ssim": 0.9928
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.0072
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 15.3532,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.06837530434131622,
+          "max": 0.990395188331604,
+          "mean": 0.45087090417886583
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0071,
+          "dG": 0.0082,
+          "dB": 0.0137,
+          "l1": 0.029
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 29.8305,
+          "ssim": 0.9347
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.0653
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 5.5157,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.08609513193368912,
+          "max": 0.9397232532501221,
+          "mean": 0.4404014852021116
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0009,
+          "dG": -0.0017,
+          "dB": 0.0002,
+          "l1": 0.0028
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 37.805,
+          "ssim": 0.9797
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.0203
+      }
+    },
+    {
+      "id": "near_sharp_text",
+      "kind": "near_sharp",
+      "category": "text",
+      "degradation": {
+        "type": "none"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 1.016,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 65283,
+          "above1": 116617,
+          "clipPct": 92.51912434895834,
+          "min": -34.313716888427734,
+          "max": 40.87107467651367,
+          "mean": 3.2067033035788675
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.4106,
+          "dG": -0.0935,
+          "dB": -0.1395,
+          "l1": 0.6436
+        },
+        "vs_gt": {
+          "psnr": 4.9329,
+          "ssim": 0.023
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.977,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 5.8441,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 65570,
+          "above1": 92240,
+          "clipPct": 80.26631673177084,
+          "min": -625.1005249023438,
+          "max": 561.988525390625,
+          "mean": 1.5639537172326452
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.2859,
+          "dG": -0.1931,
+          "dB": -0.2285,
+          "l1": 0.7076
+        },
+        "vs_gt": {
+          "psnr": 5.2412,
+          "ssim": 0.0897
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.9103,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 9.0341,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 5945,
+          "above1": 17057,
+          "clipPct": 11.699422200520832,
+          "min": -0.6457118988037109,
+          "max": 1.6967923641204834,
+          "mean": 0.8513345563640845
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0135,
+          "dG": 0.018,
+          "dB": 0.0008,
+          "l1": 0.0322
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 21.7848,
+          "ssim": 0.903
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.097
+      }
+    },
+    {
+      "id": "near_sharp_texture",
+      "kind": "near_sharp",
+      "category": "texture",
+      "degradation": {
+        "type": "none"
+      },
+      "has_reference": true,
+      "size": [
+        256,
+        256
+      ],
+      "nafnet": {
+        "ok": true,
+        "infer_s": 0.998,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 27,
+          "above1": 18,
+          "clipPct": 0.02288818359375,
+          "min": -0.046887047588825226,
+          "max": 1.0900633335113525,
+          "mean": 0.19611430531635202
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0004,
+          "dG": -0.0004,
+          "dB": -0.0007,
+          "l1": 0.0015
+        },
+        "vs_gt": {
+          "psnr": 37.4628,
+          "ssim": 0.9734
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.0266,
+        "lpips": null
+      },
+      "fsnet": {
+        "ok": true,
+        "infer_s": 6.7837,
+        "n_outputs": 3,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 67018,
+          "above1": 76350,
+          "clipPct": 72.92073567708334,
+          "min": -20.52785873413086,
+          "max": 20.2789363861084,
+          "mean": 0.6200671943006739
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.2788,
+          "dG": 0.317,
+          "dB": 0.3883,
+          "l1": 0.9841
+        },
+        "vs_gt": {
+          "psnr": 5.0347,
+          "ssim": 0.0108
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.9892,
+        "lpips": null
+      },
+      "convir": {
+        "ok": true,
+        "infer_s": 9.3876,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 7647,
+          "above1": 507,
+          "clipPct": 4.1473388671875,
+          "min": -0.7624768614768982,
+          "max": 1.646143913269043,
+          "mean": 0.3748741968762393
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.172,
+          "dG": 0.1952,
+          "dB": 0.1803,
+          "l1": 0.5474
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 11.6521,
+          "ssim": 0.2696
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.7304
+      },
+      "restormer_dpdd": {
+        "ok": true,
+        "infer_s": 13.249,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 0,
+          "above1": 0,
+          "clipPct": 0.0,
+          "min": 0.017280109226703644,
+          "max": 0.831312894821167,
+          "mean": 0.20665494328572245
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": 0.0153,
+          "dG": 0.0087,
+          "dB": 0.0069,
+          "l1": 0.0309
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 29.5549,
+          "ssim": 0.9001
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.0999
+      },
+      "unimotion": {
+        "ok": true,
+        "infer_s": 4.8536,
+        "raw": {
+          "nan": 0,
+          "posInf": 0,
+          "negInf": 0,
+          "finite": true,
+          "below0": 1,
+          "above1": 0,
+          "clipPct": 0.0005086263020833333,
+          "min": -0.006848715245723724,
+          "max": 0.5526618957519531,
+          "mean": 0.18887920075157658
+        },
+        "exception": null,
+        "color_shift_vs_input": {
+          "dR": -0.0076,
+          "dG": -0.0112,
+          "dB": -0.0036,
+          "l1": 0.0224
+        },
+        "lpips": null,
+        "vs_gt": {
+          "psnr": 27.1541,
+          "ssim": 0.8439
+        },
+        "blur_vs_gt": {
+          "psnr": Infinity,
+          "ssim": 1.0
+        },
+        "delta_psnr": -Infinity,
+        "delta_ssim": -0.1561
+      }
+    }
+  ]
+}

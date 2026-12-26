@@ -1,0 +1,36 @@
+[
+  {
+    "method": "ai-upscale-x4",
+    "n_ok": 10,
+    "n_failed": 0,
+    "psnr_report": "25.6892 ± 5.5543 (n=10)",
+    "psnr_mean": 25.689245999999997,
+    "psnr_std": 5.554271167131311,
+    "psnr_n": 10,
+    "ssim_report": "0.6496 ± 0.1535 (n=10)",
+    "ssim_mean": 0.6496374999999999,
+    "ssim_std": 0.1535201010286058,
+    "ssim_n": 10,
+    "wall_ms_report": "9796.8000 ± 507.5934 (n=10)",
+    "wall_ms_mean": 9796.8,
+    "wall_ms_std": 507.59340683924046,
+    "wall_ms_n": 10
+  },
+  {
+    "method": "bicubic-x4",
+    "n_ok": 10,
+    "n_failed": 0,
+    "psnr_report": "27.1343 ± 6.3649 (n=10)",
+    "psnr_mean": 27.1343341,
+    "psnr_std": 6.364855326750228,
+    "psnr_n": 10,
+    "ssim_report": "0.6609 ± 0.1748 (n=10)",
+    "ssim_mean": 0.6609046000000001,
+    "ssim_std": 0.1748286265653057,
+    "ssim_n": 10,
+    "wall_ms_report": "n/a (n=0)",
+    "wall_ms_mean": null,
+    "wall_ms_std": "",
+    "wall_ms_n": 0
+  }
+]

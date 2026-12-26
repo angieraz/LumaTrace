@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-18T19:36:49Z",
+  "scope": "pilot",
+  "crop_size": 256,
+  "crop_origin": [
+    384,
+    384
+  ],
+  "inspection_status": "pending",
+  "cases": [
+    {
+      "kind": "successful_restoration",
+      "present": true,
+      "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__motion15.png",
+      "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "degradation": "motion15",
+      "status": "ok",
+      "delta_psnr_db": 4.954411277108932,
+      "delta_ssim": 0.25479460152072775,
+      "psnr_db": 27.9372267122899,
+      "ssim": 0.8155920845071049,
+      "export_file": "restored/Aerial_view_of_a_forest_road_(Unsplash)__motion15__ai-deblur-nafnet-gopro-w32.png",
+      "note": "Largest positive PSNR change among accepted motion inputs.",
+      "crop": "crops/successful_restoration__Aerial_view_of_a_forest_road_(Unsplash)__motion15.png"
+    },
+    {
+      "kind": "rejected_output",
+      "present": false,
+      "note": "No quality-gate rejection in this set."
+    },
+    {
+      "kind": "accepted_but_worse",
+      "present": false,
+      "note": "No accepted output had a lower PSNR than its degraded baseline."
+    },
+    {
+      "kind": "strongest_quantitative",
+      "present": true,
+      "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__motion15.png",
+      "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "degradation": "motion15",
+      "status": "ok",
+      "delta_psnr_db": 4.954411277108932,
+      "delta_ssim": 0.25479460152072775,
+      "psnr_db": 27.9372267122899,
+      "ssim": 0.8155920845071049,
+      "export_file": "restored/Aerial_view_of_a_forest_road_(Unsplash)__motion15__ai-deblur-nafnet-gopro-w32.png",
+      "note": "Largest PSNR change among accepted outputs.",
+      "crop": "crops/strongest_quantitative__Aerial_view_of_a_forest_road_(Unsplash)__motion15.png"
+    },
+    {
+      "kind": "weakest_quantitative",
+      "present": true,
+      "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__defocus3.png",
+      "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "degradation": "defocus3",
+      "status": "ok",
+      "delta_psnr_db": 0.32818914556279566,
+      "delta_ssim": 0.027531221094025393,
+      "psnr_db": 25.630553854629163,
+      "ssim": 0.696731828026695,
+      "export_file": "restored/Aerial_view_of_a_forest_road_(Unsplash)__defocus3__ai-deblur-nafnet-gopro-w32.png",
+      "note": "Smallest PSNR change among accepted outputs.",
+      "crop": "crops/weakest_quantitative__Aerial_view_of_a_forest_road_(Unsplash)__defocus3.png"
+    }
+  ],
+  "findings": [],
+  "note": "Visual findings are filled only after the crop PNGs are inspected. No finding is inferred from PSNR alone."
+}

@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-18T20:44:43Z",
+  "inspected_at": "2026-12-18T21:00:00Z",
+  "scope": "full",
+  "crop_size": 256,
+  "crop_origin": [384, 384],
+  "inspection_status": "complete",
+  "cases": [
+    {
+      "kind": "successful_restoration",
+      "present": true,
+      "source_image": "Drone_view_of_highway_(Unsplash)__motion25.png",
+      "reference_image": "Drone_view_of_highway_(Unsplash).png",
+      "degradation": "motion25",
+      "status": "ok",
+      "delta_psnr_db": 5.631080697993799,
+      "delta_ssim": 0.18370587342787215,
+      "psnr_db": 28.336848704551233,
+      "ssim": 0.7812950279708568,
+      "export_file": "restored/Drone_view_of_highway_(Unsplash)__motion25__ai-deblur-nafnet-gopro-w32.png",
+      "note": "Largest positive PSNR change among accepted motion inputs. Same image as strongest_quantitative.",
+      "crop": "crops/successful_restoration__Drone_view_of_highway_(Unsplash)__motion25.png"
+    },
+    {
+      "kind": "rejected_output",
+      "present": false,
+      "note": "No quality-gate rejection in the 30-image matrix. No rejected crop exists."
+    },
+    {
+      "kind": "accepted_but_worse",
+      "present": true,
+      "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__motion25.png",
+      "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "degradation": "motion25",
+      "status": "ok",
+      "delta_psnr_db": -3.0657526538008995,
+      "delta_ssim": -0.1363322494086262,
+      "psnr_db": 22.132203909660323,
+      "ssim": 0.45368698971355625,
+      "export_file": "restored/Aerial_view_of_agricultural_fields_in_Punjab,_India__motion25__ai-deblur-nafnet-gopro-w32.png",
+      "note": "Accepted output with the most negative PSNR change versus the degraded baseline. Same image as weakest_quantitative.",
+      "crop": "crops/accepted_but_worse__Aerial_view_of_agricultural_fields_in_Punjab,_India__motion25.png"
+    },
+    {
+      "kind": "strongest_quantitative",
+      "present": true,
+      "source_image": "Drone_view_of_highway_(Unsplash)__motion25.png",
+      "reference_image": "Drone_view_of_highway_(Unsplash).png",
+      "degradation": "motion25",
+      "status": "ok",
+      "delta_psnr_db": 5.631080697993799,
+      "delta_ssim": 0.18370587342787215,
+      "export_file": "restored/Drone_view_of_highway_(Unsplash)__motion25__ai-deblur-nafnet-gopro-w32.png",
+      "crop": "crops/strongest_quantitative__Drone_view_of_highway_(Unsplash)__motion25.png"
+    },
+    {
+      "kind": "weakest_quantitative",
+      "present": true,
+      "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__motion25.png",
+      "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "degradation": "motion25",
+      "status": "ok",
+      "delta_psnr_db": -3.0657526538008995,
+      "delta_ssim": -0.1363322494086262,
+      "export_file": "restored/Aerial_view_of_agricultural_fields_in_Punjab,_India__motion25__ai-deblur-nafnet-gopro-w32.png",
+      "crop": "crops/weakest_quantitative__Aerial_view_of_agricultural_fields_in_Punjab,_India__motion25.png"
+    }
+  ],
+  "findings": [
+    {
+      "case": "successful_restoration / strongest_quantitative",
+      "image": "Drone_view_of_highway_(Unsplash)__motion25.png",
+      "observed": [
+        "The degraded input shows horizontal motion smear across the interchange.",
+        "The accepted output recovers bridge edges and lane lines that are smeared in the input and closer to the pristine crop.",
+        "Some residual softness remains on fine structure such as vehicles and distant rails.",
+        "No halo, ghost duplicate, or grid pattern was visible in this crop or the full output."
+      ]
+    },
+    {
+      "case": "rejected_output",
+      "observed": [
+        "The quality gate accepted every run. There is no rejected output to inspect."
+      ]
+    },
+    {
+      "case": "accepted_but_worse / weakest_quantitative",
+      "image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__motion25.png",
+      "observed": [
+        "The accepted output keeps much of the horizontal smear and adds a regular dark grid across the field texture.",
+        "A pale vertical band is visible through the crop and the full output.",
+        "Tree and field detail is not restored to the pristine crop.",
+        "The same output has a large rise in Tenengrad and Immerkaer sigma, so those reference-free rises are not restored detail."
+      ]
+    },
+    {
+      "case": "defocus3 forest road, inspected separately",
+      "image": "Aerial_view_of_a_forest_road_(Unsplash)__defocus3.png",
+      "observed": [
+        "The accepted output still looks soft. Canopy and road edges remain less distinct than the pristine crop.",
+        "No grid or ghosting was apparent at this viewing scale.",
+        "The measured PSNR change is +0.33 dB. This inspection does not support a claim that NAFNet restores defocus."
+      ]
+    },
+    {
+      "case": "pristine pilot control",
+      "image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "observed": [
+        "At full-image scale the accepted output looks like the input.",
+        "It is not pixel-identical: PSNR against the same file is 44.3047 dB and SSIM is 0.9936."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+record_id,record_type,source_image,reference_image,degradation,psnr_db,ssim,rms_contrast,immerkaer_sigma,tenengrad,p5,p95,p5_p95_span,near_black_pct,near_white_pct,status,error
+Aerial_view_of_a_forest_road_(Unsplash)__soft1_5::baseline,baseline,Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png,Aerial_view_of_a_forest_road_(Unsplash).png,soft1_5,26.418369,0.746967,0.182934,0.218031,3342.725020,37,189,152,0.000000,0.000000,ok,

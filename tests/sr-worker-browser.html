@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>LumaTrace — Stages 4.2C/4.2D SR worker browser verification</title>
+</head>
+<body>
+  <pre id="out">running…</pre>
+  <!-- Same core scripts and order as frontend/index.html (without app.js). -->
+  <script src="/core/image-io.js"></script>
+  <script src="/core/analysis.js"></script>
+  <script src="/core/enhance.js"></script>
+  <script src="/core/export.js"></script>
+  <script src="/core/image-frame.js"></script>
+  <script src="/core/result.js"></script>
+  <script src="/core/registry.js"></script>
+  <script src="/core/pipeline.js"></script>
+  <script src="/core/opencv/opencv-loader.js"></script>
+  <script src="/core/adapters/opencv-adapter.js"></script>
+  <script src="/core/methods/builtin.js"></script>
+  <script src="/core/methods/clahe.js"></script>
+  <script src="/core/methods/opencv-filter-utils.js"></script>
+  <script src="/core/methods/median-blur.js"></script>
+  <script src="/core/methods/gaussian-blur.js"></script>
+  <script src="/core/methods/bilateral-filter.js"></script>
+  <script src="/core/methods/denoising.js"></script>
+  <script src="/core/methods/unsharp-mask.js"></script>
+  <script src="/core/methods/deblurring.js"></script>
+  <script src="/core/workers/super-resolution-client.js"></script>
+  <script src="/core/methods/super-resolution.js"></script>
+  <script src="/core/engine.js"></script>
+  <script type="module">
+    const LT = window.LumaTrace;
+    const out = document.getElementById('out');
+    const report = { status: 'running', steps: [], uncaught: [] };
+    window.__srWorkerBrowser = report;
+    window.addEventListener('error', (e) => report.uncaught.push(String(e.message || e)));
+    window.addEventListener('unhandledrejection', (e) => report.uncaught.push(String((e.reason && e.reason.message) || e.reason)));
+
+    function log(line) {
+      out.textContent += '\n' + line;
+    }
+
+    function withTimeout(promise, ms, label) {
+      let timer;
+      return Promise.race([
+        promise,
+        new Promise((_, reject) => {
+          timer = setTimeout(() => reject(new Error(label + ' timed out after ' + ms + 'ms')), ms);
+        }),
+      ]).finally(() => clearTimeout(timer));
+    }
+
+    async function step(name, ms, fn) {
+      const t0 = performance.now();
+      try {
+        const detail = await withTimeout(fn(), ms, name);
+        report.steps.push({ name, ok: true, ms: Math.round(performance.now() - t0), detail });
+        log('✓ ' + name + ' ' + JSON.stringify(detail));
+        return detail;
+      } catch (err) {
+        report.steps.push({ name, ok: false, ms: Math.round(performance.now() - t0), error: (err.code ? err.code + ': ' : '') + err.message });
+        log('✗ ' + name + ' ' + err.message);
+        throw err;
+      }
+    }
+
+    function heartbeat() {
+      let last = performance.now();
+      let maxGap = 0;
+      let ticks = 0;
+      let frames = 0;
+      let raf = 0;
+      const id = setInterval(() => {
+        const now = performance.now();
+        maxGap = Math.max(maxGap, now - last);
+        last = now;
+        ticks += 1;
+      }, 16);
+      const onFrame = () => {
+        frames += 1;
+        raf = requestAnimationFrame(onFrame);
+      };
+      raf = requestAnimationFrame(onFrame);
+      return () => {
+        clearInterval(id);
+        cancelAnimationFrame(raf);
+        return { maxGapMs: Math.round(maxGap), ticks, frames };
+      };
+    }
+
+    function naturalFrame(w, h, alpha) {
+      const data = new Uint8ClampedArray(w * h * 4);
+      for (let y = 0; y < h; y += 1) {
+        for (let x = 0; x < w; x += 1) {
+          const p = (y * w + x) * 4;
+          data[p] = Math.round((255 * x) / Math.max(1, w - 1));
+          data[p + 1] = Math.round((255 * y) / Math.max(1, h - 1));
+          data[p + 2] = ((x >> 2) + (y >> 2)) & 1 ? 220 : 35;
+          data[p + 3] = alpha ? alpha(x, y) : 255;
+        }
+      }
+      return LT.createFrameFromBuffer(w, h, data);
+    }
+
+    function drawnCanvasFrame(w, h) {
+      const canvas = document.createElement('canvas');
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext('2d', { willReadFrequently: true });
+      const g = ctx.createLinearGradient(0, 0, w, h);
+      g.addColorStop(0, '#1d3557');
+      g.addColorStop(0.5, '#a8dadc');
+      g.addColorStop(1, '#e63946');
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, w, h);
+      ctx.fillStyle = '#f1faee';
+      ctx.beginPath();
+      ctx.arc(w * 0.3, h * 0.45, h * 0.25, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = '#000';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(w * 0.55, h * 0.2, w * 0.3, h * 0.5);
+      ctx.fillStyle = '#000';
+      ctx.font = 'bold 12px sans-serif';
+      ctx.fillText('Luma', 4, h - 6);
+      return LT.createFrameFromCanvas(canvas);
+    }
+
+    function assertX4(result, w, h) {
+      if (!result || !result.ok) {
+        const e = result && result.errors && result.errors[0];
+        throw new Error(e ? e.code + ': ' + e.message : 'no result');
+      }
+      const img = result.image;
+      if (img.width !== w * 4 || img.height !== h * 4) throw new Error('output ' + img.width + 'x' + img.height);
+      if (!(img.data instanceof Uint8ClampedArray) || img.data.length !== w * h * 64) throw new Error('RGBA length');
+    }
+
+    async function waitIdle(c, ms) {
+      const end = performance.now() + ms;
+      while (c.getState().drainingRequestId && performance.now() < end) await new Promise((r) => setTimeout(r, 20));
+      if (c.getState().drainingRequestId) throw new Error('worker did not acknowledge the cancel within ' + ms + 'ms');
+    }
+
+    const client = LT.createSuperResolutionWorkerClient({ initTimeoutMs: 60000, requestTimeoutMs: 180000, cancelGraceMs: 30000 });
+    window.__srClient = client;
+
+    try {
+      await step('worker INIT loads local runtime + verified model', 60000, async () => {
+        const info = await client.initialize();
+        if (info.ortVersion !== '1.31.1' || info.executionProviders[0] !== 'wasm') throw new Error(JSON.stringify(info));
+        return { sha256: info.sha256, sessionCreateMs: Math.round(info.sessionCreateMs), crossOriginIsolated: self.crossOriginIsolated };
+      });
+
+      await step('real canvas image 96×72 → 384×288', 60000, async () => {
+        const frame = drawnCanvasFrame(96, 72);
+        const r = await client.upscale(frame).promise;
+        assertX4(r, 96, 72);
+        let sum = 0;
+        let sq = 0;
+        let alphaOk = true;
+        const d = r.image.data;
+        for (let i = 0; i < d.length; i += 4) {
+          sum += d[i];
+          sq += d[i] * d[i];
+          if (d[i + 3] !== 255) alphaOk = false;
+        }
+        const n = d.length / 4;
+        const std = Math.sqrt(sq / n - (sum / n) ** 2);
+        if (!alphaOk || std < 10) throw new Error('unexpected output content: std ' + std);
+        return { inferenceMs: Math.round(r.meta.timings.inferenceMs), totalMs: Math.round(r.meta.durationMs), redStd: Math.round(std) };
+      });
+
+      await step('main thread stays responsive during 128×128 inference', 60000, async () => {
+        const stop = heartbeat();
+        const t0 = performance.now();
+        const r = await client.upscale(naturalFrame(128, 128)).promise;
+        const wall = performance.now() - t0;
+        const hb = stop();
+        assertX4(r, 128, 128);
+        if (hb.maxGapMs > 250) throw new Error('main thread blocked: max heartbeat gap ' + hb.maxGapMs + 'ms');
+        return { inferenceMs: Math.round(r.meta.timings.inferenceMs), wallMs: Math.round(wall), ...hb };
+      });
+
+      await step('tiled 320×240 (tileSize 128 → 3×2 tiles): progress per tile, responsive main thread, exact ×4', 150000, async () => {
+        const events = [];
+        const stop = heartbeat();
+        const t0 = performance.now();
+        const r = await client.upscale(naturalFrame(320, 240), { tileSize: 128, onProgress: (p) => events.push(p) }).promise;
+        const wall = performance.now() - t0;
+        const hb = stop();
+        assertX4(r, 320, 240);
+        for (let i = 3; i < r.image.data.length; i += 4) if (r.image.data[i] !== 255) throw new Error('unwritten output pixel ' + (i >> 2));
+        const done = events.filter((p) => p.stage === 'tile-complete');
+        if (done.length !== 6 || done.some((p, i) => p.completedTiles !== i + 1 || p.totalTiles !== 6)) throw new Error('tile events ' + JSON.stringify(done));
+        let last = -1;
+        for (const p of events) {
+          if (p.percent === undefined) continue;
+          if (p.percent < last) throw new Error('percent went backwards');
+          last = p.percent;
+        }
+        if (last !== 100) throw new Error('final percent ' + last);
+        if (hb.maxGapMs > 250) throw new Error('main thread blocked: max heartbeat gap ' + hb.maxGapMs + 'ms');
+        return {
+          tiles: r.meta.tiling.totalTiles,
+          overlap: r.meta.tiling.overlap,
+          percents: done.map((p) => p.percent),
+          inferenceMs: Math.round(r.meta.timings.inferenceMs),
+          wallMs: Math.round(wall),
+          ...hb,
+        };
+      });
+
+      await step('deterministic multi-tile 72×40 (tileSize 32 → 3×2 tiles, for Node comparison)', 60000, async () => {
+        const r = await client.upscale(naturalFrame(72, 40), { tileSize: 32 }).promise;
+        assertX4(r, 72, 40);
+        report.deterministicTiled = Array.from(r.image.data);
+        return { tiles: r.meta.tiling.totalTiles, overlap: r.meta.tiling.overlap };
+      });
+
+      await step('deterministic 32×24 buffer image (for Node comparison)', 30000, async () => {
+        const r = await client.upscale(naturalFrame(32, 24)).promise;
+        assertX4(r, 32, 24);
+        report.deterministic = Array.from(r.image.data);
+        return { bytes: r.image.data.length };
+      });
+
+      await step('RGBA alpha preserved', 30000, async () => {
+        const r = await client.upscale(naturalFrame(24, 16, (x) => (x < 6 ? 0 : 200))).promise;
+        assertX4(r, 24, 16);
+        const a = (x, y) => r.image.data[(y * 96 + x) * 4 + 3];
+        if (a(2, 30) !== 0 || a(90, 30) !== 200) throw new Error('alpha ' + a(2, 30) + '/' + a(90, 30));
+        return { transparentAlpha: a(2, 30), opaqueAlpha: a(90, 30), mode: r.meta.alpha };
+      });
+
+      await step('cooperative cancel between tiles keeps the worker and model', 90000, async () => {
+        let cancelAt = 0;
+        const task = client.upscale(naturalFrame(384, 128), {
+          tileSize: 128,
+          onProgress: (p) => {
+            if (p.stage === 'tile-complete' && p.completedTiles === 1 && !cancelAt) {
+              cancelAt = performance.now();
+              task.cancel();
+            }
+          },
+        });
+        let code = null;
+        try {
+          await task.promise;
+        } catch (err) {
+          code = err.code;
+        }
+        const latency = performance.now() - cancelAt;
+        if (code !== 'CANCELLED') throw new Error('expected CANCELLED, got ' + code);
+        const d0 = performance.now();
+        await waitIdle(client, 40000);
+        const drainMs = performance.now() - d0;
+        const r = await client.upscale(naturalFrame(16, 16)).promise;
+        assertX4(r, 16, 16);
+        const st = client.getState().stats;
+        if (st.workersCreated !== 1 || st.workersTerminated !== 0 || st.cooperativeCancels !== 1) throw new Error(JSON.stringify(st));
+        if (r.meta.worker.sessionLoads !== 1) throw new Error('model reloaded');
+        return { cancelLatencyMs: Math.round(latency * 10) / 10, workerAckMs: Math.round(drainMs), workersCreated: st.workersCreated, sessionLoads: r.meta.worker.sessionLoads };
+      });
+
+      await step('hard cancel during 256×256 inference terminates and recreates the worker', 60000, async () => {
+        let cancelAt = 0;
+        const task = client.upscale(naturalFrame(256, 256), {
+          onProgress: (p) => {
+            if (p.stage === 'inference') setTimeout(() => { cancelAt = performance.now(); task.cancel({ hard: true }); }, 300);
+          },
+        });
+        let code = null;
+        try {
+          await task.promise;
+        } catch (err) {
+          code = err.code;
+        }
+        const latency = performance.now() - cancelAt;
+        if (code !== 'CANCELLED') throw new Error('expected CANCELLED, got ' + code);
+        const r = await client.upscale(naturalFrame(16, 16)).promise;
+        assertX4(r, 16, 16);
+        const st = client.getState().stats;
+        if (st.workersCreated !== 2 || st.workersTerminated !== 1) throw new Error(JSON.stringify(st));
+        return { cancelLatencyMs: Math.round(latency * 10) / 10, workersCreated: st.workersCreated, recoveredOutput: r.image.width + 'x' + r.image.height };
+      });
+
+      client.dispose();
+
+      // ---------------------------------------------------------------- engine (Stage 4.2E)
+      const engine = LT.getDefaultEngine();
+      const metaOf = (r) => r.meta.methodMeta && r.meta.methodMeta['ai-upscale-x4'];
+
+      await step('engine registers AI Upscale ×4 without starting a worker', 10000, async () => {
+        const m = engine.getMethod('ai-upscale-x4');
+        if (!m || m.name !== 'AI Upscale ×4' || m.category !== 'Super Resolution') throw new Error('method missing');
+        if (engine.getSuperResolutionProvider().getState() !== null) throw new Error('worker started at registration');
+        return { methods: engine.listMethods().length, async: engine.isAsyncMethod('ai-upscale-x4') };
+      });
+
+      let photoCanvas = null;
+      await step('real photo through runUiEnhancementAsync → exact ×4, tile progress, responsive UI thread', 150000, async () => {
+        let sourceName = 'synthetic canvas';
+        if (window.__srRealPhoto) {
+          const img = new Image();
+          img.src = 'data:image/jpeg;base64,' + window.__srRealPhoto.base64;
+          await img.decode();
+          const scale = Math.min(384 / img.naturalWidth, 256 / img.naturalHeight, 1);
+          photoCanvas = document.createElement('canvas');
+          photoCanvas.width = Math.round(img.naturalWidth * scale);
+          photoCanvas.height = Math.round(img.naturalHeight * scale);
+          photoCanvas.getContext('2d').drawImage(img, 0, 0, photoCanvas.width, photoCanvas.height);
+          sourceName = window.__srRealPhoto.name + ' (' + img.naturalWidth + '×' + img.naturalHeight + ' downscaled)';
+        } else {
+          photoCanvas = drawnCanvasFrame(384, 240).canvas;
+        }
+        const w = photoCanvas.width;
+        const h = photoCanvas.height;
+        const events = [];
+        const stop = heartbeat();
+        const r = await engine.runUiEnhancementAsync({ source: photoCanvas, methodId: 'ai-upscale-x4', onProgress: (e) => events.push(e) });
+        const hb = stop();
+        if (!r.ok) throw new Error(r.errors[0].code + ': ' + r.errors[0].message);
+        if (!r.canvas || r.canvas.width !== w * 4 || r.canvas.height !== h * 4) throw new Error('canvas ' + (r.canvas && r.canvas.width));
+        const m = metaOf(r);
+        if (m.overlap !== 32 || m.tileSize !== 256 || m.executionProvider !== 'wasm') throw new Error(JSON.stringify(m));
+        const done = events.filter((e) => e.stage === 'tile-complete');
+        if (done.length !== m.tileCount || events[events.length - 1].stage !== 'complete') throw new Error('progress ' + JSON.stringify(events));
+        if (hb.maxGapMs > 250) throw new Error('main thread blocked: ' + hb.maxGapMs + 'ms');
+        const src = photoCanvas.getContext('2d').getImageData(0, 0, 1, 1).data;
+        report.photo = {
+          input: photoCanvas.toDataURL('image/png'),
+          outputCrop: (() => {
+            const c = document.createElement('canvas');
+            c.width = 384;
+            c.height = 256;
+            c.getContext('2d').drawImage(r.canvas, Math.floor(r.canvas.width / 2) - 192, Math.floor(r.canvas.height / 2) - 128, 384, 256, 0, 0, 384, 256);
+            return c.toDataURL('image/png');
+          })(),
+          inputCrop: (() => {
+            const c = document.createElement('canvas');
+            c.width = 384;
+            c.height = 256;
+            c.getContext('2d').imageSmoothingEnabled = false;
+            c.getContext('2d').drawImage(photoCanvas, Math.floor(w / 2) - 48, Math.floor(h / 2) - 32, 96, 64, 0, 0, 384, 256);
+            return c.toDataURL('image/png');
+          })(),
+        };
+        return {
+          source: sourceName,
+          input: w + '×' + h,
+          output: r.canvas.width + '×' + r.canvas.height,
+          tiles: m.tileCount,
+          durationMs: Math.round(m.durationMs),
+          inferenceMs: Math.round(m.timings.inferenceMs),
+          percents: done.map((e) => e.percent),
+          sha256: m.modelSha256.slice(0, 12),
+          sourcePixelIntact: src[3] === 255,
+          maxGapMs: hb.maxGapMs,
+        };
+      });
+
+      await step('engine AbortSignal cancels between tiles → CANCELLED, no image', 90000, async () => {
+        const ac = new AbortController();
+        const r = await engine.runUiEnhancementAsync({
+          frame: naturalFrame(384, 128),
+          methodId: 'ai-upscale-x4',
+          signal: ac.signal,
+          onProgress: (e) => e.stage === 'tile-complete' && ac.abort(),
+        });
+        if (r.ok || r.image || r.errors[0].code !== 'CANCELLED') throw new Error(JSON.stringify(r.errors));
+        return { code: r.errors[0].code };
+      });
+
+      await step('newer engine request supersedes an older one (stale result discarded)', 90000, async () => {
+        const older = engine.runUiEnhancementAsync({ frame: naturalFrame(256, 256), methodId: 'ai-upscale-x4' });
+        await new Promise((r) => setTimeout(r, 300));
+        const newer = engine.runUiEnhancementAsync({ frame: naturalFrame(24, 16), methodId: 'ai-upscale-x4' });
+        const [a, b] = await Promise.all([older, newer]);
+        if (a.ok || a.errors[0].code !== 'SUPERSEDED') throw new Error('older ' + JSON.stringify(a.errors));
+        if (!b.ok || b.canvas.width !== 96 || b.canvas.height !== 64) throw new Error('newer ' + JSON.stringify(b.errors));
+        return { older: a.errors[0].code, newer: b.canvas.width + '×' + b.canvas.height };
+      });
+
+      await step('existing synchronous UI path (balanced) unchanged', 30000, async () => {
+        const r = engine.runUiEnhancement({ source: photoCanvas, methodId: 'balanced', sliders: {}, metrics: { brightness: 50 } });
+        if (typeof r.then === 'function') throw new Error('balanced became asynchronous');
+        if (!r.ok || r.canvas.width !== photoCanvas.width) throw new Error(JSON.stringify(r.errors));
+        return { ok: r.ok, size: r.canvas.width + '×' + r.canvas.height, steps: r.meta.methodIds };
+      });
+
+      await step('releaseSuperResolution terminates the engine worker', 10000, async () => {
+        const before = engine.getSuperResolutionProvider().getState();
+        engine.releaseSuperResolution();
+        if (!before || before.workerAlive !== true) throw new Error('no worker before release');
+        if (engine.getSuperResolutionProvider().getState() !== null) throw new Error('client not released');
+        return { workersCreated: before.stats.workersCreated };
+      });
+
+      report.status = report.uncaught.length ? 'error' : 'ok';
+    } catch (err) {
+      client.dispose();
+      LT.getDefaultEngine().releaseSuperResolution();
+      report.error = (err.code ? err.code + ': ' : '') + err.message;
+      report.status = 'error';
+    }
+  </script>
+</body>
+</html>

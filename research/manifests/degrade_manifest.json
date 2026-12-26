@@ -1,0 +1,2838 @@
+{
+  "tool": "lumatrace_research_tools",
+  "version": "1.0.0",
+  "command": "degrade",
+  "seed": 42,
+  "source_directory": "E:\\LumaTrace_photo\\research\\raw",
+  "output_directory": "E:\\LumaTrace_photo\\research\\data",
+  "crop": 1024,
+  "types": [
+    "dark",
+    "noise_g",
+    "noise_sp",
+    "motion",
+    "defocus",
+    "soft",
+    "lr"
+  ],
+  "motion_angle_deg": 0.0,
+  "interpolation_lr": "Pillow Image.BICUBIC (cubic convolution)",
+  "color_space": "sRGB 8-bit as stored; degradations on RGB (or L); alpha copied (except downscale: bicubic alpha)",
+  "brightness_model": "multiplicative: output = clip(rgb * (1 - percent_darker/100))",
+  "gaussian_noise_units": "8-bit RGB, independent additive N(0, sigma) per channel, then clip 0..255",
+  "salt_pepper_model": "per-pixel; probability density; half salt (255) half pepper (0) on all RGB channels",
+  "timestamp": "2026-12-16T13:19:59Z",
+  "source_images": [
+    {
+      "filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "original_filename": "Aerial_view_of_a_forest_road_(Unsplash).jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 3669,
+        "height": 2752
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "original_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 5280,
+        "height": 2970
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "original_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 5336,
+        "height": 3555
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "original_filename": "CSIRO_ScienceImage_11631_Farmland.jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 2657,
+        "height": 1993
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "Drone_Forest_(Unsplash).png",
+      "original_filename": "Drone_Forest_(Unsplash).jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 4000,
+        "height": 3000
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "Drone_view_of_a_city_(Unsplash).png",
+      "original_filename": "Drone_view_of_a_city_(Unsplash).jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 3977,
+        "height": 2234
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "Drone_view_of_highway_(Unsplash).png",
+      "original_filename": "Drone_view_of_highway_(Unsplash).jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 6000,
+        "height": 4000
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "Highways_roadways_aerial_photography.png",
+      "original_filename": "Highways_roadways_aerial_photography.jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 3000,
+        "height": 2006
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "original_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 5132,
+        "height": 3419
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "original_filename": "Seattle_Downtown_Aerial,_May_2024.jpg",
+      "source_url": "unknown",
+      "dataset_name": "unknown",
+      "original_dimensions": {
+        "width": 5040,
+        "height": 2160
+      },
+      "color_mode": "RGB",
+      "license": "unknown",
+      "notes": "unknown",
+      "cropped_dimensions": {
+        "width": 1024,
+        "height": 1024
+      }
+    }
+  ],
+  "degradations": [
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:39Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:39Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:39Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:39Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:40Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:40Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:40Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:40Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:41Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:43Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:43Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:44Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:45Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:45Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:46Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "output_filename": "Aerial_view_of_a_forest_road_(Unsplash)__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:46Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:46Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:47Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:47Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:47Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:48Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:48Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:48Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:48Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:49Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:51Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:51Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:52Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:53Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:54Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:54Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "output_filename": "Aerial_view_of_agricultural_fields_in_Punjab,_India__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:54Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:55Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:55Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:55Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:56Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:56Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:56Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:56Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:56Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:57Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:59Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:18:59Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:00Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:01Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:01Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:02Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "output_filename": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:02Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:02Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:03Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:03Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:03Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:04Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:04Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:04Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:04Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:05Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:07Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:07Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:08Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:08Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:09Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:10Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "CSIRO_ScienceImage_11631_Farmland.png",
+      "output_filename": "CSIRO_ScienceImage_11631_Farmland__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:10Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:10Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:10Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:11Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:11Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:11Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:12Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:12Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:12Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:13Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:14Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:15Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:16Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:16Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:17Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:17Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_Forest_(Unsplash).png",
+      "output_filename": "Drone_Forest_(Unsplash)__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:17Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:18Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:18Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:19Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:19Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:19Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:19Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:20Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:20Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:21Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:22Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:23Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:24Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:24Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:25Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:25Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_a_city_(Unsplash).png",
+      "output_filename": "Drone_view_of_a_city_(Unsplash)__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:26Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:27Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:27Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:27Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:27Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:28Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:28Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:28Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:28Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:29Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:31Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:31Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:32Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:33Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:34Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:34Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Drone_view_of_highway_(Unsplash).png",
+      "output_filename": "Drone_view_of_highway_(Unsplash)__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:34Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:35Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:35Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:35Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:36Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:36Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:36Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:36Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:37Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:37Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:39Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:40Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:40Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:41Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:42Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:42Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Highways_roadways_aerial_photography.png",
+      "output_filename": "Highways_roadways_aerial_photography__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:42Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:43Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:44Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:44Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:44Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:44Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:45Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:45Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:45Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:46Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:47Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:48Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:49Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:49Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:50Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:50Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+      "output_filename": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:51Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__dark30.png",
+      "degradation_type": "brightness",
+      "tag": "dark30",
+      "parameters": {
+        "percent_darker": 30
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:51Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__dark50.png",
+      "degradation_type": "brightness",
+      "tag": "dark50",
+      "parameters": {
+        "percent_darker": 50
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:51Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__noise_g10.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g10",
+      "parameters": {
+        "sigma": 10.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:52Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__noise_g15.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g15",
+      "parameters": {
+        "sigma": 15.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:52Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__noise_g25.png",
+      "degradation_type": "gaussian_noise",
+      "tag": "noise_g25",
+      "parameters": {
+        "sigma": 25.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:52Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__noise_sp1.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp1",
+      "parameters": {
+        "density_percent": 1.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:53Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__noise_sp2.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp2",
+      "parameters": {
+        "density_percent": 2.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:53Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__noise_sp5.png",
+      "degradation_type": "salt_pepper",
+      "tag": "noise_sp5",
+      "parameters": {
+        "density_percent": 5.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:53Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__motion15.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion15",
+      "parameters": {
+        "length_px": 15,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:54Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__motion25.png",
+      "degradation_type": "motion_blur",
+      "tag": "motion25",
+      "parameters": {
+        "length_px": 25,
+        "angle_deg": 0.0
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:55Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__defocus3.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus3",
+      "parameters": {
+        "radius_px": 3
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:56Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__defocus5.png",
+      "degradation_type": "defocus_blur",
+      "tag": "defocus5",
+      "parameters": {
+        "radius_px": 5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:57Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__soft1_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft1_5",
+      "parameters": {
+        "sigma": 1.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:57Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__soft2_5.png",
+      "degradation_type": "gaussian_blur",
+      "tag": "soft2_5",
+      "parameters": {
+        "sigma": 2.5
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:58Z",
+      "output_dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__lr2.png",
+      "degradation_type": "resolution",
+      "tag": "lr2",
+      "parameters": {
+        "factor": 2,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:58Z",
+      "output_dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "color_mode": "RGB"
+    },
+    {
+      "reference_filename": "Seattle_Downtown_Aerial,_May_2024.png",
+      "output_filename": "Seattle_Downtown_Aerial,_May_2024__lr4.png",
+      "degradation_type": "resolution",
+      "tag": "lr4",
+      "parameters": {
+        "factor": 4,
+        "interpolation": "Pillow BICUBIC"
+      },
+      "random_seed": 42,
+      "generation_timestamp": "2026-12-16T13:19:59Z",
+      "output_dimensions": {
+        "width": 256,
+        "height": 256
+      },
+      "color_mode": "RGB"
+    }
+  ],
+  "skipped_images": [
+    {
+      "filename": "20260812084806!Aerial_view_of_agricultural_fields_in_Punjab,_India.jpg",
+      "width": 120,
+      "height": 67,
+      "reason": "minimum required: larger than 1024x1024"
+    },
+    {
+      "filename": "img01.png",
+      "width": 64,
+      "height": 64,
+      "reason": "minimum required: larger than 1024x1024"
+    },
+    {
+      "filename": "img02.png",
+      "width": 64,
+      "height": 64,
+      "reason": "minimum required: larger than 1024x1024"
+    }
+  ],
+  "failed_images": [],
+  "counts": {
+    "processed": 10,
+    "skipped": 3,
+    "failed": 0,
+    "references": 10,
+    "degraded": 160
+  },
+  "lumatrace_notes": {
+    "input_formats": [
+      "png",
+      "jpeg",
+      "webp"
+    ],
+    "ai_upscale_max_input_pixels": 1048576,
+    "ai_upscale_max_side": 2048,
+    "ai_deblur_max_side": 1024,
+    "sr_lr4_tip": "For ×4 compare, crop so width and height are multiples of 4, otherwise bicubic/AI output may not match the HR grid."
+  }
+}

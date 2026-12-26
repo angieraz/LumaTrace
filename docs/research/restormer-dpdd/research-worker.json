@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "name": "INIT",
+      "ok": true,
+      "detail": {
+        "inferReady": true
+      }
+    },
+    {
+      "name": "INFER 128×128",
+      "ok": true,
+      "detail": {
+        "inferMs": 7931.106000000002,
+        "bytes": 65536
+      }
+    },
+    {
+      "name": "CANCEL race handled",
+      "ok": true,
+      "detail": {
+        "type": "SUCCESS",
+        "code": null
+      }
+    },
+    {
+      "name": "INFER after cancel",
+      "ok": true,
+      "detail": {
+        "inferMs": 1928.1263
+      }
+    },
+    {
+      "name": "DISPOSE",
+      "ok": true
+    }
+  ],
+  "ok": true
+}

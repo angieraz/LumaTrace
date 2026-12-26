@@ -1,0 +1,33 @@
+{
+  "id": "restormer-dpdd-single",
+  "stage": "6.1A",
+  "verdict": "VERIFIED_WITH_RISKS",
+  "checkpoint": {
+    "file": "single_image_defocus_deblurring.pth",
+    "sourceUrl": "https://github.com/swz30/Restormer/releases/download/v1.0/single_image_defocus_deblurring.pth",
+    "bytes": 104700429,
+    "sha256": "7dce451f33f8f5e0faf7c4e3996e5dcc1bd425ecd1ada99b0f9750e490fd4c9e",
+    "nTensors": 494,
+    "dualPixel": false
+  },
+  "onnx": {
+    "file": "restormer-dpdd-single.onnx",
+    "bytes": 106257660,
+    "sha256": "0edc3680ae2b4c8efe0c32ce1e7f60716301a29c20b98298e11e112066d5fb66",
+    "opset": 17,
+    "padderSize": 8,
+    "padMode": "reflect"
+  },
+  "parity": {
+    "ok": true,
+    "maxAbsObserved": 3.666e-6,
+    "thresholdMaxAbs": 0.0002
+  },
+  "wasm": {
+    "ortWeb": "1.31.1",
+    "node": "PASS",
+    "browser": "PASS",
+    "researchWorker": "PASS"
+  },
+  "productionRegistered": false
+}

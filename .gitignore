@@ -1,0 +1,158 @@
+# LumaTrace — project-specific ignore rules
+# Keep production source, tests, docs, package manifests, and vendor runtimes/models trackable.
+# Do not add broad rules such as *.png, *.jpg, or *.json.
+
+# ---------------------------------------------------------------------------
+# Dependencies and local tool caches
+# ---------------------------------------------------------------------------
+node_modules/
+.playwright/
+.cache/
+.npm/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Playwright, test output, coverage, and logs
+# ---------------------------------------------------------------------------
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+coverage/
+.nyc_output/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Generated browser-smoke fixture. tests/browser-smoke.mjs recreates it.
+tests/fixtures/
+
+# ---------------------------------------------------------------------------
+# Local environment and machine-specific configuration
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.local
+
+# ---------------------------------------------------------------------------
+# Operating system files
+# ---------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------------------------------------------------------------------------
+# IDE and editor files
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.temp
+*.orig
+
+# ---------------------------------------------------------------------------
+# Research photographs, generated images, and local experiment archives
+# Keep toolkit source, manifests, metrics CSV/JSON, reports, and .gitkeep files.
+# ---------------------------------------------------------------------------
+research/raw/*.jpg
+research/raw/*.jpeg
+research/raw/*.png
+research/raw/*.webp
+research/raw/*.tif
+research/raw/*.tiff
+research/raw/*.bmp
+
+research/data/
+
+research/degraded/*.png
+research/degraded/*.jpg
+research/degraded/*.jpeg
+research/degraded/*.webp
+
+research/restored/*.png
+research/restored/*.jpg
+research/restored/*.jpeg
+research/restored/*.webp
+
+research/comparisons/*.png
+research/comparisons/*.jpg
+research/comparisons/*.jpeg
+research/comparisons/*.webp
+
+research/experiments/*.rar
+research/experiments/*.zip
+research/experiments/*.7z
+
+research/experiments/**/restored/
+research/experiments/**/baselines/
+research/experiments/**/crops/
+research/experiments/**/bicubic/
+research/experiments/**/ui_evidence/
+research/experiments/**/inputs/
+research/experiments/E7/*.png
+
+# ---------------------------------------------------------------------------
+# Research visual evidence, intermediate tensors, and downloaded research weights
+# Keep markdown, JSON results, SHA256SUMS, and notices.
+# ---------------------------------------------------------------------------
+docs/research/final-deblur-comparison/compare/
+docs/research/final-deblur-comparison/convir/
+docs/research/final-deblur-comparison/input/
+docs/research/final-deblur-comparison/restormer/
+docs/research/final-deblur-comparison/unimotion/
+docs/research/final-deblur-comparison/weights/*.pkl
+docs/research/final-deblur-comparison/weights/*.pth
+docs/research/final-deblur-comparison/weights/*.onnx
+
+docs/research/fsnet/smoke/
+docs/research/fsnet-quality/compare/
+docs/research/fsnet-quality/fsnet/
+docs/research/fsnet-quality/input/
+docs/research/fsnet-quality/nafnet/
+
+docs/research/nafnet-quality/blurred/
+docs/research/nafnet-quality/clean/
+docs/research/nafnet-quality/meta/
+docs/research/nafnet-quality/real_inputs/
+docs/research/nafnet-quality/real_restored/
+docs/research/nafnet-quality/restored/
+
+docs/research/nafnet-tiled/compare/
+docs/research/nafnet-tiled/meta/
+
+docs/research/nafnet64-unimotion/quality/*.png
+docs/research/nafnet64-unimotion/weights/
+docs/research/nafnet64-unimotion/*.onnx
+docs/research/nafnet64-unimotion/*.pth
+
+docs/research/restormer-dpdd/quality/
+docs/research/sr-tiling/*.png
+
+# Production runtimes and models under vendor/ stay trackable:
+#   vendor/opencv/
+#   vendor/onnxruntime/
+#   vendor/models/
+# Large vendor binaries may need Git LFS before a GitHub upload; do not ignore them here.
+
+# ONNX weights stay on disk locally and are kept out of Git history.
+*.onnx

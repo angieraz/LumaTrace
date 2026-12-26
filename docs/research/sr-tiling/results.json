@@ -1,0 +1,163 @@
+{
+  "target": {
+    "maxAbs": 1,
+    "bandMae": 0.05
+  },
+  "overlapConvention": "halo-per-side (neighbouring inference regions share 2×overlap input px)",
+  "experiments": [
+    {
+      "label": "A-384-tile128",
+      "width": 384,
+      "height": 384,
+      "tileSize": 128,
+      "referenceInferenceMs": 26791,
+      "rows": [
+        {
+          "overlap": 8,
+          "sharedWidth": 16,
+          "tiles": 9,
+          "overheadRatio": 1.174,
+          "inferenceMs": 32311,
+          "maxAbs": 21,
+          "mae": 0.13384713066948783,
+          "psnrDb": 53.62769770497981,
+          "differingValues": 675706,
+          "differingPct": 9.54671789098669,
+          "bandMae": 0.9073464912280702,
+          "bandMaxAbs": 21,
+          "interiorMae": 0.10058210610947639,
+          "seamStepExcess": 0.8758823242187513,
+          "meetsTarget": false
+        },
+        {
+          "overlap": 16,
+          "sharedWidth": 32,
+          "tiles": 9,
+          "overheadRatio": 1.361,
+          "inferenceMs": 48171,
+          "maxAbs": 9,
+          "mae": 0.02896344220196759,
+          "psnrDb": 62.622872194704016,
+          "differingValues": 188729,
+          "differingPct": 2.666459260163484,
+          "bandMae": 0.29890693530701756,
+          "bandMaxAbs": 9,
+          "interiorMae": 0.01735428337671646,
+          "seamStepExcess": 0.2770055338541673,
+          "meetsTarget": false
+        },
+        {
+          "overlap": 32,
+          "sharedWidth": 64,
+          "tiles": 9,
+          "overheadRatio": 1.778,
+          "inferenceMs": 60313,
+          "maxAbs": 1,
+          "mae": 0.0000012715657552083333,
+          "psnrDb": 107.08741537539234,
+          "differingValues": 9,
+          "differingPct": 0.00012715657552083334,
+          "bandMae": 0.000030838815789473685,
+          "bandMaxAbs": 1,
+          "interiorMae": 0,
+          "seamStepExcess": 0.00017252604166666935,
+          "meetsTarget": true
+        },
+        {
+          "overlap": 48,
+          "sharedWidth": 96,
+          "tiles": 9,
+          "overheadRatio": 2.25,
+          "inferenceMs": 69615,
+          "maxAbs": 0,
+          "mae": 0,
+          "psnrDb": null,
+          "differingValues": 0,
+          "differingPct": 0,
+          "bandMae": 0,
+          "bandMaxAbs": 0,
+          "interiorMae": 0,
+          "seamStepExcess": 0,
+          "meetsTarget": true
+        },
+        {
+          "overlap": 64,
+          "sharedWidth": 128,
+          "tiles": 9,
+          "overheadRatio": 2.778,
+          "inferenceMs": 96333,
+          "maxAbs": 0,
+          "mae": 0,
+          "psnrDb": null,
+          "differingValues": 0,
+          "differingPct": 0,
+          "bandMae": 0,
+          "bandMaxAbs": 0,
+          "interiorMae": 0,
+          "seamStepExcess": 0,
+          "meetsTarget": true
+        },
+        {
+          "overlap": 72,
+          "sharedWidth": 144,
+          "tiles": 9,
+          "overheadRatio": 3.063,
+          "inferenceMs": 95333,
+          "maxAbs": 0,
+          "mae": 0,
+          "psnrDb": null,
+          "differingValues": 0,
+          "differingPct": 0,
+          "bandMae": 0,
+          "bandMaxAbs": 0,
+          "interiorMae": 0,
+          "seamStepExcess": 0,
+          "meetsTarget": true
+        }
+      ]
+    },
+    {
+      "label": "B-512-tile256",
+      "width": 512,
+      "height": 512,
+      "tileSize": 256,
+      "referenceInferenceMs": 53399,
+      "rows": [
+        {
+          "overlap": 32,
+          "sharedWidth": 64,
+          "tiles": 4,
+          "overheadRatio": 1.266,
+          "inferenceMs": 77019,
+          "maxAbs": 1,
+          "mae": 3.973642985026042e-7,
+          "psnrDb": 112.1389151585914,
+          "differingValues": 5,
+          "differingPct": 0.000039736429850260414,
+          "bandMae": 0.000025531045751633988,
+          "bandMaxAbs": 1,
+          "interiorMae": 0,
+          "seamStepExcess": 0,
+          "meetsTarget": true
+        },
+        {
+          "overlap": 48,
+          "sharedWidth": 96,
+          "tiles": 4,
+          "overheadRatio": 1.41,
+          "inferenceMs": 81597,
+          "maxAbs": 0,
+          "mae": 0,
+          "psnrDb": null,
+          "differingValues": 0,
+          "differingPct": 0,
+          "bandMae": 0,
+          "bandMaxAbs": 0,
+          "interiorMae": 0,
+          "seamStepExcess": 0,
+          "meetsTarget": true
+        }
+      ]
+    }
+  ]
+}

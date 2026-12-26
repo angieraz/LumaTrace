@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>LumaTrace — Stage 5.2B NAFNet WASM browser verification</title>
+</head>
+<body>
+  <pre id="out">running…</pre>
+  <script type="module">
+    import {
+      NAFNET_MODEL,
+      syntheticNchw,
+      rgbaToNchwFloat01,
+      syntheticRgba,
+      prepareInferenceInput,
+      postprocessOutput,
+      tensorStats,
+      maxAbsDiff,
+      round,
+    } from '/scripts/nafnet/nafnet-wasm-lib.mjs';
+
+    const out = document.getElementById('out');
+    const report = {
+      status: 'running',
+      steps: [],
+      inference: [],
+      metadata: null,
+      sessionCreateMs: null,
+      ortVersion: null,
+      preprocessPath: null,
+      uncaught: [],
+      paddingStrategy: 'constant-zero right/bottom (matches F.pad default)',
+    };
+    window.__nafnetWasmBrowser = report;
+    window.addEventListener('error', (e) => report.uncaught.push(String(e.message || e)));
+    window.addEventListener('unhandledrejection', (e) =>
+      report.uncaught.push(String((e.reason && e.reason.message) || e.reason))
+    );
+
+    function log(line) {
+      out.textContent += '\n' + line;
+    }
+
+    function withTimeout(promise, ms, label) {
+      let timer;
+      return Promise.race([
+        promise,
+        new Promise((_, reject) => {
+          timer = setTimeout(() => reject(new Error(label + ' timed out after ' + ms + 'ms')), ms);
+        }),
+      ]).finally(() => clearTimeout(timer));
+    }
+
+    async function step(name, ms, fn) {
+      const t0 = performance.now();
+      try {
+        const detail = await withTimeout(fn(), ms, name);
+        report.steps.push({ name, ok: true, ms: Math.round(performance.now() - t0), detail });
+        log('✓ ' + name + (detail != null ? ' ' + JSON.stringify(detail) : ''));
+        return detail;
+      } catch (err) {
+        report.steps.push({
+          name,
+          ok: false,
+          ms: Math.round(performance.now() - t0),
+          error: err.message,
+        });
+        log('✗ ' + name + ' ' + err.message);
+        throw err;
+      }
+    }
+
+    async function sha256Hex(bytes) {
+      const digest = await crypto.subtle.digest('SHA-256', bytes);
+      return Array.from(new Uint8Array(digest))
+        .map((b) => b.toString(16).padStart(2, '0'))
+        .join('');
+    }
+
+    async function runOne(session, ort, height, width, label) {
+      const input = syntheticNchw(height, width);
+      const prepared = prepareInferenceInput(input, height, width);
+      const feeds = {
+        [NAFNET_MODEL.inputName]: new ort.Tensor('float32', prepared.data, prepared.dims),
+      };
+      const t0 = performance.now();
+      const results = await session.run(feeds);
+      const elapsedMs = performance.now() - t0;
+      const tensor = results[NAFNET_MODEL.outputName];
+      if (!tensor) throw new Error('Missing output');
+      if (tensor.dims.join(',') !== prepared.dims.join(',')) {
+        throw new Error(`dims ${tensor.dims} != ${prepared.dims}`);
+      }
+      const cropped = postprocessOutput(tensor.data, prepared);
+      const outS = tensorStats(cropped);
+      if (outS.nonFinite) throw new Error('non-finite');
+      const identical = maxAbsDiff(input, cropped) === 0;
+      const entry = {
+        label,
+        input: [1, 3, height, width],
+        padded: prepared.dims.slice(),
+        padH: prepared.padH,
+        padW: prepared.padW,
+        elapsedMs: round(elapsedMs, 1),
+        outputMin: round(outS.min),
+        outputMax: round(outS.max),
+        outputMean: round(outS.mean),
+        maxAbsVsInput: round(maxAbsDiff(input, cropped), 6),
+        identicalToInput: identical,
+      };
+      report.inference.push(entry);
+      if (identical && (height >= 32 || width >= 32)) {
+        throw new Error('identical to nontrivial input');
+      }
+      return entry;
+    }
+
+    try {
+      let ort = null;
+      let session = null;
+
+      await step('import ORT Web from /vendor/onnxruntime', 30000, async () => {
+        const mod = await import('/vendor/onnxruntime/ort.wasm.min.mjs');
+        const api = mod && (mod.InferenceSession ? mod : mod.default);
+        if (!api || !api.InferenceSession) throw new Error('ORT API missing');
+        api.env.wasm.wasmPaths = '/vendor/onnxruntime/';
+        api.env.wasm.numThreads = 1;
+        api.env.wasm.proxy = false;
+        ort = api;
+        report.ortVersion = api.env.versions && api.env.versions.web;
+        if (report.ortVersion !== '1.31.1') {
+          throw new Error('Expected 1.31.1, got ' + report.ortVersion);
+        }
+        return { ortVersion: report.ortVersion };
+      });
+
+      await step('fetch + SHA-256 verify NAFNet ONNX', 120000, async () => {
+        const res = await fetch('/' + NAFNET_MODEL.relativePath);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const buf = await res.arrayBuffer();
+        if (buf.byteLength !== NAFNET_MODEL.byteLength) {
+          throw new Error('byteLength ' + buf.byteLength);
+        }
+        const hash = await sha256Hex(buf);
+        if (hash !== NAFNET_MODEL.sha256) throw new Error('hash mismatch ' + hash);
+        report.modelBytes = buf.byteLength;
+        report.modelSha256 = hash;
+        return { bytes: buf.byteLength, sha256: hash };
+      });
+
+      await step('create InferenceSession (wasm)', 180000, async () => {
+        const res = await fetch('/' + NAFNET_MODEL.relativePath);
+        const bytes = new Uint8Array(await res.arrayBuffer());
+        const t0 = performance.now();
+        session = await ort.InferenceSession.create(bytes, {
+          executionProviders: ['wasm'],
+          graphOptimizationLevel: 'all',
+        });
+        report.sessionCreateMs = round(performance.now() - t0, 1);
+        return { sessionCreateMs: report.sessionCreateMs };
+      });
+
+      await step('inspect I/O metadata', 5000, () => {
+        report.metadata = {
+          inputNames: session.inputNames.slice(),
+          outputNames: session.outputNames.slice(),
+          inputMetadata: session.inputMetadata.map((m) => ({
+            name: m.name,
+            type: m.type,
+            shape: m.shape && m.shape.slice(),
+          })),
+          outputMetadata: session.outputMetadata.map((m) => ({
+            name: m.name,
+            type: m.type,
+            shape: m.shape && m.shape.slice(),
+          })),
+        };
+        if (report.metadata.inputNames[0] !== 'input') throw new Error('bad input name');
+        if (report.metadata.outputNames[0] !== 'output') throw new Error('bad output name');
+        return report.metadata;
+      });
+
+      const sizes = [
+        [16, 16],
+        [32, 32],
+        [64, 64],
+        [128, 128],
+        [256, 256],
+      ];
+      for (const [h, w] of sizes) {
+        await step(`infer ${w}×${h}`, 300000, () => runOne(session, ort, h, w, 'aligned'));
+      }
+
+      const padded = [
+        [100, 80],
+        [255, 255],
+        [37, 19],
+      ];
+      for (const [h, w] of padded) {
+        await step(`infer ${w}×${h} padded`, 300000, () => runOne(session, ort, h, w, 'padded'));
+      }
+
+      await step('RGBA preprocess path', 300000, async () => {
+        const h = 37;
+        const w = 51;
+        const nchw = rgbaToNchwFloat01(syntheticRgba(h, w), h, w);
+        const prepared = prepareInferenceInput(nchw, h, w);
+        const feeds = {
+          [NAFNET_MODEL.inputName]: new ort.Tensor('float32', prepared.data, prepared.dims),
+        };
+        const t0 = performance.now();
+        const results = await session.run(feeds);
+        const cropped = postprocessOutput(results[NAFNET_MODEL.outputName].data, prepared);
+        const outS = tensorStats(cropped);
+        if (outS.nonFinite) throw new Error('non-finite');
+        report.preprocessPath = {
+          orig: [h, w],
+          padded: prepared.dims.slice(),
+          padH: prepared.padH,
+          padW: prepared.padW,
+          elapsedMs: round(performance.now() - t0, 1),
+          outputMean: round(outS.mean),
+        };
+        return report.preprocessPath;
+      });
+
+      report.status = 'ok';
+      log('\nDONE ok');
+    } catch (err) {
+      report.status = 'error';
+      report.error = err && err.message ? err.message : String(err);
+      log('\nDONE error: ' + report.error);
+    }
+  </script>
+</body>
+</html>

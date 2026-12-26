@@ -1,0 +1,227 @@
+{
+  "ok": true,
+  "thresholds": {
+    "maxAbs": 0.0002,
+    "meanAbs": 2e-05
+  },
+  "onnx": {
+    "ir_version": 8,
+    "opset": 17,
+    "producer": "pytorch",
+    "inputs": [
+      {
+        "name": "input",
+        "shape": [
+          1,
+          3,
+          "height",
+          "width"
+        ],
+        "dtype": "float32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "output",
+        "shape": [
+          "Addoutput_dim_0",
+          3,
+          "height",
+          "width"
+        ],
+        "dtype": "float32"
+      }
+    ],
+    "operators": {
+      "Add": 397,
+      "Clip": 88,
+      "Concat": 355,
+      "Constant": 2875,
+      "Conv": 274,
+      "DepthToSpace": 3,
+      "Div": 308,
+      "Erf": 44,
+      "Expand": 88,
+      "Gather": 748,
+      "MatMul": 88,
+      "Mul": 704,
+      "ReduceL2": 88,
+      "ReduceMean": 264,
+      "Reshape": 361,
+      "Shape": 836,
+      "Slice": 220,
+      "Softmax": 44,
+      "Sqrt": 88,
+      "Squeeze": 3,
+      "Sub": 176,
+      "Transpose": 223,
+      "Unsqueeze": 1015
+    },
+    "num_nodes": 9290,
+    "sha256": "0edc3680ae2b4c8efe0c32ce1e7f60716301a29c20b98298e11e112066d5fb66",
+    "bytes": 106257660
+  },
+  "cases": [
+    {
+      "maxAbs": 4.172325134277344e-07,
+      "meanAbs": 4.7031790018081665e-08,
+      "maxRel": 9.549177596177885e-07,
+      "meanRel": 1.0723938974377076e-07,
+      "hasNan": false,
+      "hasInf": false,
+      "shape": [
+        1,
+        3,
+        64,
+        64
+      ],
+      "outMin": 0.1758832484483719,
+      "outMax": 0.8023278713226318,
+      "hw": [
+        64,
+        64
+      ],
+      "ok": true
+    },
+    {
+      "maxAbs": 4.172325134277344e-07,
+      "meanAbs": 6.52829233634596e-08,
+      "maxRel": 1.4101698506666916e-06,
+      "meanRel": 1.4736505764358817e-07,
+      "hasNan": false,
+      "hasInf": false,
+      "shape": [
+        1,
+        3,
+        128,
+        128
+      ],
+      "outMin": 0.1337425708770752,
+      "outMax": 0.8742769360542297,
+      "hw": [
+        128,
+        128
+      ],
+      "ok": true
+    },
+    {
+      "maxAbs": 1.1324882507324219e-06,
+      "meanAbs": 1.541743586130906e-07,
+      "maxRel": 2.728697231259137e-06,
+      "meanRel": 3.387551264181653e-07,
+      "hasNan": false,
+      "hasInf": false,
+      "shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "outMin": 0.15655475854873657,
+      "outMax": 0.893498957157135,
+      "hw": [
+        256,
+        256
+      ],
+      "ok": true
+    },
+    {
+      "maxAbs": 3.6656856536865234e-06,
+      "meanAbs": 5.274799790371347e-07,
+      "maxRel": 1.1626578358126678e-05,
+      "meanRel": 1.1630102746911536e-06,
+      "hasNan": false,
+      "hasInf": false,
+      "shape": [
+        1,
+        3,
+        384,
+        384
+      ],
+      "outMin": 0.14420881867408752,
+      "outMax": 0.8926725387573242,
+      "hw": [
+        384,
+        384
+      ],
+      "ok": true
+    },
+    {
+      "maxAbs": 2.980232238769531e-07,
+      "meanAbs": 4.7957285471523984e-08,
+      "maxRel": 9.916861004086144e-07,
+      "meanRel": 1.1022227567568317e-07,
+      "hasNan": false,
+      "hasInf": false,
+      "shape": [
+        1,
+        3,
+        63,
+        63
+      ],
+      "outMin": 0.19442790746688843,
+      "outMax": 0.8044885993003845,
+      "hw": [
+        63,
+        63
+      ],
+      "ok": true
+    },
+    {
+      "maxAbs": 4.76837158203125e-07,
+      "meanAbs": 5.108863115310669e-08,
+      "maxRel": 1.1313119428642216e-06,
+      "meanRel": 1.1618546786728122e-07,
+      "hasNan": false,
+      "hasInf": false,
+      "shape": [
+        1,
+        3,
+        100,
+        80
+      ],
+      "outMin": 0.1799740195274353,
+      "outMax": 0.8155155777931213,
+      "hw": [
+        100,
+        80
+      ],
+      "ok": true
+    },
+    {
+      "maxAbs": 1.2814998626708984e-06,
+      "meanAbs": 1.696753798678703e-07,
+      "maxRel": 4.0546610355934666e-06,
+      "meanRel": 3.8214255987497654e-07,
+      "hasNan": false,
+      "hasInf": false,
+      "shape": [
+        1,
+        3,
+        255,
+        241
+      ],
+      "outMin": 0.12999768555164337,
+      "outMax": 0.8503654599189758,
+      "hw": [
+        255,
+        241
+      ],
+      "ok": true
+    }
+  ],
+  "channelProbe": {
+    "ptMeans": [
+      0.8857099413871765,
+      0.09746129810810089,
+      0.04918431118130684
+    ],
+    "onnxMeans": [
+      0.8857091665267944,
+      0.0974610224366188,
+      0.049184054136276245
+    ],
+    "maxAbs": 1.1324882507324219e-06
+  },
+  "failures": []
+}

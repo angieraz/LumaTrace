@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Restormer DPDD WASM browser verification</title>
+</head>
+<body>
+  <pre id="log">running…</pre>
+  <script type="module">
+    import {
+      RESTORMER_MODEL,
+      ORT_ASSETS,
+      syntheticNchw,
+      prepareInferenceInput,
+      postprocessOutput,
+      tensorStats,
+      round,
+    } from '../scripts/restormer/restormer-wasm-lib.mjs';
+
+    const EXPECTED_SHA = '0edc3680ae2b4c8efe0c32ce1e7f60716301a29c20b98298e11e112066d5fb66';
+    window.__restormerWasmBrowser = { status: 'running', steps: [] };
+
+    function log(line) {
+      const el = document.getElementById('log');
+      el.textContent += '\n' + line;
+    }
+
+    async function sha256(buf) {
+      const hash = await crypto.subtle.digest('SHA-256', buf);
+      return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    async function step(name, fn) {
+      const t0 = performance.now();
+      try {
+        const detail = await fn();
+        const ms = Math.round(performance.now() - t0);
+        window.__restormerWasmBrowser.steps.push({ name, ok: true, ms, detail });
+        log(`✓ ${name} (${ms}ms)`);
+        return detail;
+      } catch (err) {
+        const ms = Math.round(performance.now() - t0);
+        window.__restormerWasmBrowser.steps.push({
+          name,
+          ok: false,
+          ms,
+          error: String(err && err.message ? err.message : err),
+        });
+        log(`✗ ${name}: ${err && err.message ? err.message : err}`);
+        throw err;
+      }
+    }
+
+    try {
+      const ort = await step('import ORT Web from /vendor/onnxruntime', async () => {
+        const mod = await import('/vendor/onnxruntime/ort.wasm.min.mjs');
+        mod.env.wasm.numThreads = 1;
+        mod.env.wasm.wasmPaths = '/vendor/onnxruntime/';
+        return { ortVersion: mod.env?.versions?.web || ORT_ASSETS.version };
+      });
+
+      const modelBuf = await step('fetch + SHA-256 verify Restormer ONNX', async () => {
+        const res = await fetch('/' + RESTORMER_MODEL.relativePath);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const buf = await res.arrayBuffer();
+        const sha = await sha256(buf);
+        if (sha !== EXPECTED_SHA) throw new Error('sha mismatch ' + sha);
+        return { bytes: buf.byteLength, sha256: sha, buf };
+      });
+
+      const session = await step('create InferenceSession (wasm)', async () => {
+        const t0 = performance.now();
+        const s = await (await import('/vendor/onnxruntime/ort.wasm.min.mjs')).InferenceSession.create(
+          modelBuf.buf,
+          { executionProviders: ['wasm'] }
+        );
+        return { session: s, sessionCreateMs: round(performance.now() - t0, 1) };
+      });
+
+      await step('inspect I/O metadata', async () => ({
+        inputNames: session.session.inputNames,
+        outputNames: session.session.outputNames,
+      }));
+
+      const sizes = [
+        [128, 128],
+        [256, 256],
+        [100, 80],
+      ];
+      const inference = [];
+      for (const [h, w] of sizes) {
+        await step(`infer ${h}×${w}`, async () => {
+          const ortMod = await import('/vendor/onnxruntime/ort.wasm.min.mjs');
+          const nchw = syntheticNchw(h, w, 7);
+          const prepared = prepareInferenceInput(nchw, h, w);
+          const tensor = new ortMod.Tensor('float32', prepared.data, prepared.dims);
+          const t0 = performance.now();
+          const outMap = await session.session.run({ [session.session.inputNames[0]]: tensor });
+          const inferMs = performance.now() - t0;
+          const restored = postprocessOutput(outMap[session.session.outputNames[0]].data, prepared);
+          const st = tensorStats(restored);
+          if (st.nan || st.inf) throw new Error('non-finite');
+          const row = {
+            hw: [h, w],
+            padH: prepared.padH,
+            padW: prepared.padW,
+            elapsedMs: round(inferMs, 1),
+            outputMin: round(st.min, 4),
+            outputMax: round(st.max, 4),
+          };
+          inference.push(row);
+          return row;
+        });
+      }
+
+      window.__restormerWasmBrowser = {
+        status: 'ok',
+        steps: window.__restormerWasmBrowser.steps,
+        inference,
+        sessionCreateMs: session.sessionCreateMs,
+        ortVersion: ort.ortVersion,
+        modelSha256: modelBuf.sha256,
+        modelBytes: modelBuf.bytes,
+        uncaught: [],
+      };
+      log('DONE ok');
+    } catch (err) {
+      window.__restormerWasmBrowser.status = 'error';
+      window.__restormerWasmBrowser.error = String(err && err.message ? err.message : err);
+      log('DONE error');
+    }
+  </script>
+</body>
+</html>

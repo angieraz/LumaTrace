@@ -1,0 +1,233 @@
+{
+  "baseUrl": "http://127.0.0.1:53633",
+  "memory": {
+    "performance_memory": {
+      "jsHeapSizeLimit": 2190000000,
+      "totalJSHeapSize": 10000000,
+      "usedJSHeapSize": 10000000
+    },
+    "cdp_metrics": [
+      {
+        "name": "JSHeapUsedSize",
+        "value": 1699636
+      },
+      {
+        "name": "JSHeapTotalSize",
+        "value": 4993024
+      }
+    ],
+    "chrome_processes_after_load": "[{\"Id\":272,\"ProcessName\":\"chrome\",\"WorkingSet64\":18477056,\"PeakWorkingSet64\":21200896},{\"Id\":2344,\"ProcessName\":\"chrome\",\"WorkingSet64\":3817472,\"PeakWorkingSet64\":16338944},{\"Id\":2468,\"ProcessName\":\"chrome\",\"WorkingSet64\":653410304,\"PeakWorkingSet64\":1225273344},{\"Id\":2920,\"ProcessName\":\"chrome\",\"WorkingSet64\":174714880,\"PeakWorkingSet64\":600551424},{\"Id\":2964,\"ProcessName\":\"chrome\",\"WorkingSet64\":100806656,\"PeakWorkingSet64\":166940672},{\"Id\":3476,\"ProcessName\":\"chrome\",\"WorkingSet64\":600059904,\"PeakWorkingSet64\":872091648},{\"Id\":4208,\"ProcessName\":\"chrome\",\"WorkingSet64\":64532480,\"PeakWorkingSet64\":104087552},{\"Id\":5068,\"ProcessName\":\"chrome\",\"WorkingSet64\":33533952,\"PeakWorkingSet64\":34066432},{\"Id\":5856,\"ProcessName\":\"chrome\",\"WorkingSet64\":119934976,\"PeakWorkingSet64\":745189376},{\"Id\":6416,\"ProcessName\":\"chrome\",\"WorkingSet64\":641298432,\"PeakWorkingSet64\":1210093568},{\"Id\":6748,\"ProcessName\":\"chrome\",\"WorkingSet64\":15200256,\"PeakWorkingSet64\":31907840},{\"Id\":6904,\"ProcessName\":\"chrome\",\"WorkingSet64\":327409664,\"PeakWorkingSet64\":1004752896},{\"Id\":9048,\"ProcessName\":\"chrome\",\"WorkingSet64\":243544064,\"PeakWorkingSet64\":444596224},{\"Id\":10424,\"ProcessName\":\"chrome\",\"WorkingSet64\":80019456,\"PeakWorkingSet64\":147173376},{\"Id\":11452,\"ProcessName\":\"chrome\",\"WorkingSet64\":14430208,\"PeakWorkingSet64\":56815616},{\"Id\":11896,\"ProcessName\":\"chrome\",\"WorkingSet64\":338976768,\"PeakWorkingSet64\":558911488},{\"Id\":12564,\"ProcessName\":\"chrome\",\"WorkingSet64\":27185152,\"PeakWorkingSet64\":80089088},{\"Id\":12936,\"ProcessName\":\"chrome\",\"WorkingSet64\":198307840,\"PeakWorkingSet64\":553345024},{\"Id\":13092,\"ProcessName\":\"chrome\",\"WorkingSet64\":83570688,\"PeakWorkingSet64\":264245248},{\"Id\":13436,\"ProcessName\":\"chrome\",\"WorkingSet64\":49881088,\"PeakWorkingSet64\":53153792},{\"Id\":15320,\"ProcessName\":\"chrome\",\"WorkingSet64\":119738368,\"PeakWorkingSet64\":424468480},{\"Id\":19236,\"ProcessName\":\"chrome\",\"WorkingSet64\":66138112,\"PeakWorkingSet64\":110800896},{\"Id\":19284,\"ProcessName\":\"chrome\",\"WorkingSet64\":242089984,\"PeakWorkingSet64\":420700160},{\"Id\":19884,\"ProcessName\":\"chrome\",\"WorkingSet64\":94998528,\"PeakWorkingSet64\":1501937664},{\"Id\":22708,\"ProcessName\":\"chrome\",\"WorkingSet64\":110530560,\"PeakWorkingSet64\":442298368},{\"Id\":23616,\"ProcessName\":\"chrome\",\"WorkingSet64\":61542400,\"PeakWorkingSet64\":623386624},{\"Id\":23624,\"ProcessName\":\"chrome\",\"WorkingSet64\":73084928,\"PeakWorkingSet64\":167849984},{\"Id\":23672,\"ProcessName\":\"chrome\",\"WorkingSet64\":63021056,\"PeakWorkingSet64\":83296256},{\"Id\":24624,\"ProcessName\":\"chrome\",\"WorkingSet64\":322387968,\"PeakWorkingSet64\":701779968},{\"Id\":24860,\"ProcessName\":\"chrome\",\"WorkingSet64\":18419712,\"PeakWorkingSet64\":46952448},{\"Id\":26144,\"ProcessName\":\"chrome\",\"WorkingSet64\":179941376,\"PeakWorkingSet64\":568455168},{\"Id\":26268,\"ProcessName\":\"chrome\",\"WorkingSet64\":276410368,\"PeakWorkingSet64\":584065024},{\"Id\":28156,\"ProcessName\":\"chrome\",\"WorkingSet64\":150331392,\"PeakWorkingSet64\":241438720},{\"Id\":28792,\"ProcessName\":\"chrome\",\"WorkingSet64\":46903296,\"PeakWorkingSet64\":52576256},{\"Id\":29344,\"ProcessName\":\"chrome\",\"WorkingSet64\":108425216,\"PeakWorkingSet64\":124743680},{\"Id\":29528,\"ProcessName\":\"chrome\",\"WorkingSet64\":80109568,\"PeakWorkingSet64\":249733120},{\"Id\":30252,\"ProcessName\":\"chrome\",\"WorkingSet64\":98553856,\"PeakWorkingSet64\":124964864},{\"Id\":30384,\"ProcessName\":\"chrome\",\"WorkingSet64\":57024512,\"PeakWorkingSet64\":116289536},{\"Id\":30652,\"ProcessName\":\"chrome\",\"WorkingSet64\":27602944,\"PeakWorkingSet64\":112701440},{\"Id\":30872,\"ProcessName\":\"chrome\",\"WorkingSet64\":42758144,\"PeakWorkingSet64\":90705920},{\"Id\":30912,\"ProcessName\":\"chrome\",\"WorkingSet64\":76021760,\"PeakWorkingSet64\":107085824},{\"Id\":33800,\"ProcessName\":\"chrome\",\"WorkingSet64\":116944896,\"PeakWorkingSet64\":486739968},{\"Id\":33984,\"ProcessName\":\"chrome\",\"WorkingSet64\":113192960,\"PeakWorkingSet64\":361209856},{\"Id\":35612,\"ProcessName\":\"chrome\",\"WorkingSet64\":375271424,\"PeakWorkingSet64\":798220288},{\"Id\":21244,\"ProcessName\":\"headless_shell\",\"WorkingSet64\":76058624,\"PeakWorkingSet64\":76062720},{\"Id\":22884,\"ProcessName\":\"headless_shell\",\"WorkingSet64\":40292352,\"PeakWorkingSet64\":40296448},{\"Id\":31028,\"ProcessName\":\"headless_shell\",\"WorkingSet64\":30187520,\"PeakWorkingSet64\":30601216},{\"Id\":31032,\"ProcessName\":\"headless_shell\",\"WorkingSet64\":44802048,\"PeakWorkingSet64\":46542848}]"
+  },
+  "cases": [
+    {
+      "file": "forest_road_1024.png",
+      "method": "clahe",
+      "side": 1024,
+      "sizeOk": true,
+      "state": {
+        "width": 1024,
+        "height": 1024,
+        "selectedMethod": "clahe",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": false,
+        "claheControlsVisible": true,
+        "bilateralControlsVisible": false,
+        "aiSizeText": "Очікуваний результат: 1024 × 1024 → 4096 × 4096 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 1024 × 1024 px. Очікувана обробка: 1024 × 1024 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_2048.png",
+      "method": "clahe",
+      "side": 2048,
+      "sizeOk": true,
+      "state": {
+        "width": 2048,
+        "height": 2048,
+        "selectedMethod": "clahe",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": false,
+        "claheControlsVisible": true,
+        "bilateralControlsVisible": false,
+        "aiSizeText": "2048 × 2048 px — обробку не буде запущено.",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 2048 × 2048 px. Очікувана обробка: відхилено (ліміт 1024 px на сторону / 1 Мп). Автоматичне масштабування вимкнено.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_1024.png",
+      "method": "bilateral-filter",
+      "side": 1024,
+      "sizeOk": true,
+      "state": {
+        "width": 1024,
+        "height": 1024,
+        "selectedMethod": "bilateral-filter",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": false,
+        "claheControlsVisible": false,
+        "bilateralControlsVisible": true,
+        "aiSizeText": "Очікуваний результат: 1024 × 1024 → 4096 × 4096 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 1024 × 1024 px. Очікувана обробка: 1024 × 1024 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_2048.png",
+      "method": "bilateral-filter",
+      "side": 2048,
+      "sizeOk": true,
+      "state": {
+        "width": 2048,
+        "height": 2048,
+        "selectedMethod": "bilateral-filter",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": false,
+        "claheControlsVisible": false,
+        "bilateralControlsVisible": true,
+        "aiSizeText": "2048 × 2048 px — обробку не буде запущено.",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 2048 × 2048 px. Очікувана обробка: відхилено (ліміт 1024 px на сторону / 1 Мп). Автоматичне масштабування вимкнено.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_256.png",
+      "method": "ai-upscale-x4",
+      "side": 256,
+      "sizeOk": true,
+      "state": {
+        "width": 256,
+        "height": 256,
+        "selectedMethod": "ai-upscale-x4",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": true,
+        "aiDeblurControlsVisible": false,
+        "claheControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "aiSizeText": "Очікуваний результат: 256 × 256 → 1024 × 1024 px (рівно ×4).",
+        "aiWarningVisible": false,
+        "aiDeblurSizeText": "Оригінал: 256 × 256 px. Очікувана обробка: 256 × 256 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": false,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_512.png",
+      "method": "ai-upscale-x4",
+      "side": 512,
+      "sizeOk": true,
+      "state": {
+        "width": 512,
+        "height": 512,
+        "selectedMethod": "ai-upscale-x4",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": true,
+        "aiDeblurControlsVisible": false,
+        "claheControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "aiSizeText": "Очікуваний результат: 512 × 512 → 2048 × 2048 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 512 × 512 px. Очікувана обробка: 512 × 512 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_1024.png",
+      "method": "ai-upscale-x4",
+      "side": 1024,
+      "sizeOk": true,
+      "state": {
+        "width": 1024,
+        "height": 1024,
+        "selectedMethod": "ai-upscale-x4",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": true,
+        "aiDeblurControlsVisible": false,
+        "claheControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "aiSizeText": "Очікуваний результат: 1024 × 1024 → 4096 × 4096 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 1024 × 1024 px. Очікувана обробка: 1024 × 1024 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_512.png",
+      "method": "ai-deblur-nafnet-gopro-w32",
+      "side": 512,
+      "sizeOk": true,
+      "state": {
+        "width": 512,
+        "height": 512,
+        "selectedMethod": "ai-deblur-nafnet-gopro-w32",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": true,
+        "claheControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "aiSizeText": "Очікуваний результат: 512 × 512 → 2048 × 2048 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 512 × 512 px. Очікувана обробка: 512 × 512 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_748.png",
+      "method": "ai-deblur-nafnet-gopro-w32",
+      "side": 748,
+      "sizeOk": true,
+      "state": {
+        "width": 748,
+        "height": 748,
+        "selectedMethod": "ai-deblur-nafnet-gopro-w32",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": true,
+        "claheControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "aiSizeText": "Очікуваний результат: 748 × 748 → 2992 × 2992 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 748 × 748 px. Очікувана обробка: 748 × 748 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    },
+    {
+      "file": "forest_road_1024.png",
+      "method": "ai-deblur-nafnet-gopro-w32",
+      "side": 1024,
+      "sizeOk": true,
+      "state": {
+        "width": 1024,
+        "height": 1024,
+        "selectedMethod": "ai-deblur-nafnet-gopro-w32",
+        "applyDisabled": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": true,
+        "claheControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "aiSizeText": "Очікуваний результат: 1024 × 1024 → 4096 × 4096 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "aiDeblurSizeText": "Оригінал: 1024 × 1024 px. Очікувана обробка: 1024 × 1024 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "lastDurationMs": null
+      }
+    }
+  ]
+}

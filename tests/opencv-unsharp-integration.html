@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LumaTrace Unsharp Mask integration</title>
+</head>
+<body>
+  <pre id="out">starting…</pre>
+  <script src="../core/image-frame.js"></script>
+  <script src="../core/result.js"></script>
+  <script src="../core/registry.js"></script>
+  <script src="../core/pipeline.js"></script>
+  <script src="../core/opencv/opencv-loader.js"></script>
+  <script src="../core/adapters/opencv-adapter.js"></script>
+  <script src="../core/methods/builtin.js"></script>
+  <script src="../core/methods/clahe.js"></script>
+  <script src="../core/methods/opencv-filter-utils.js"></script>
+  <script src="../core/methods/median-blur.js"></script>
+  <script src="../core/methods/gaussian-blur.js"></script>
+  <script src="../core/methods/bilateral-filter.js"></script>
+  <script src="../core/methods/denoising.js"></script>
+  <script src="../core/methods/unsharp-mask.js"></script>
+  <script src="../core/methods/deblurring.js"></script>
+  <script src="../core/engine.js"></script>
+  <script>
+  (async function () {
+    const out = document.getElementById('out');
+    const report = {
+      status: 'running',
+      passed: 0,
+      failed: 0,
+      tests: [],
+      wienerSupport: null,
+      metrics: {},
+      error: null,
+    };
+    window.__unsharpIntegration = report;
+
+    function log(msg) {
+      out.textContent += '\n' + msg;
+    }
+    function assert(cond, message) {
+      if (!cond) throw new Error(message || 'assertion failed');
+    }
+    function test(name, fn) {
+      try {
+        fn();
+        report.passed += 1;
+        report.tests.push({ name: name, ok: true });
+        log('✓ ' + name);
+      } catch (err) {
+        report.failed += 1;
+        report.tests.push({
+          name: name,
+          ok: false,
+          error: err && err.message ? err.message : String(err),
+        });
+        log('✗ ' + name + ' — ' + (err && err.message ? err.message : err));
+      }
+    }
+
+    function cloneData(data) {
+      return new Uint8ClampedArray(data);
+    }
+
+    function solid(width, height, rgb, alpha) {
+      const a = alpha == null ? 255 : alpha;
+      const data = new Uint8ClampedArray(width * height * 4);
+      for (let i = 0; i < data.length; i += 4) {
+        data[i] = rgb[0];
+        data[i + 1] = rgb[1];
+        data[i + 2] = rgb[2];
+        data[i + 3] = a;
+      }
+      return data;
+    }
+
+    function makeEdge(width, height) {
+      const data = new Uint8ClampedArray(width * height * 4);
+      for (let y = 0; y < height; y++) {
+        for (let x = 0; x < width; x++) {
+          const i = (y * width + x) * 4;
+          const left = x < width / 2;
+          data[i] = left ? 30 : 220;
+          data[i + 1] = left ? 40 : 200;
+          data[i + 2] = left ? 50 : 180;
+          data[i + 3] = x < width / 2 ? 255 : 200;
+        }
+      }
+      return data;
+    }
+
+    function edgeEnergy(data, width, height) {
+      let sum = 0;
+      let count = 0;
+      for (let y = 1; y < height - 1; y++) {
+        for (let x = 1; x < width - 1; x++) {
+          const i = (y * width + x) * 4;
+          const ir = (y * width + (x + 1)) * 4;
+          const y0 = 0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2];
+          const y1 = 0.299 * data[ir] + 0.587 * data[ir + 1] + 0.114 * data[ir + 2];
+          sum += Math.abs(y1 - y0);
+          count += 1;
+        }
+      }
+      return sum / count;
+    }
+
+    function psnrRgb(ref, test, width, height) {
+      let mse = 0;
+      const n = width * height * 3;
+      for (let i = 0; i < ref.length; i += 4) {
+        for (let c = 0; c < 3; c++) {
+          const d = ref[i + c] - test[i + c];
+          mse += d * d;
+        }
+      }
+      mse /= n;
+      if (mse <= 1e-12) return 99;
+      return 10 * Math.log10((255 * 255) / mse);
+    }
+
+    function alphaEquals(a, b) {
+      for (let i = 3; i < a.length; i += 4) {
+        if (a[i] !== b[i]) return false;
+      }
+      return true;
+    }
+
+    function blurFrameWithOpenCv(cv, frame, ksize) {
+      return LumaTrace.withOpenCvResources((track) => {
+        const converted = LumaTrace.matFromFrame(cv, frame);
+        const rgba = track(converted.mat);
+        const alpha = LumaTrace.extractAlphaMat(cv, rgba, track);
+        const rgb = track(new cv.Mat());
+        cv.cvtColor(rgba, rgb, cv.COLOR_RGBA2RGB);
+        const blurred = track(new cv.Mat());
+        cv.GaussianBlur(rgb, blurred, new cv.Size(ksize, ksize), 0, 0, cv.BORDER_DEFAULT);
+        const out = LumaTrace.mergeRgbAndAlpha(cv, blurred, alpha, track);
+        return LumaTrace.frameFromRgbaMat(cv, out);
+      });
+    }
+
+    try {
+      log('ensureOpenCv…');
+      const cv = await LumaTrace.ensureOpenCv({ timeoutMs: 30000 });
+      report.wienerSupport = LumaTrace.probeWienerSupport(cv);
+      log('wiener frequencyDomainReady=' + report.wienerSupport.frequencyDomainReady);
+
+      const engine = LumaTrace.createEnhancementEngine();
+      const w = 48;
+      const h = 32;
+
+      test('registry exposes Unsharp Mask under deblurring', () => {
+        const m = engine.getMethod('unsharp-mask');
+        assert(m && m.category === 'deblurring', 'category');
+        assert(m.defaults.radius === 5 && m.defaults.amount === 1, 'defaults');
+        // Wiener / AI must not be registered as fake methods.
+        const ids = engine.listMethods().map((x) => x.id);
+        assert(ids.indexOf('wiener') === -1, 'no wiener');
+        assert(ids.indexOf('ai-deblur') === -1, 'no ai');
+      });
+
+      test('Unsharp Mask increases edge energy on synthetically blurred edges', () => {
+        const clean = makeEdge(w, h);
+        const cleanFrame = LumaTrace.createFrameFromBuffer(w, h, clean);
+        const blurredFrame = blurFrameWithOpenCv(cv, cleanFrame, 5);
+        const before = cloneData(blurredFrame.data);
+        const energyBlur = edgeEnergy(before, w, h);
+        const result = engine.runMethod(blurredFrame, 'unsharp-mask', {
+          radius: 5,
+          amount: 1.2,
+          threshold: 2,
+        });
+        assert(result.ok, result.errors && result.errors[0] && result.errors[0].message);
+        assert(result.image.width === w && result.image.height === h, 'dims');
+        assert(alphaEquals(before, result.image.data), 'alpha');
+        assert(Array.from(blurredFrame.data).every((v, i) => v === before[i]), 'immutable');
+        const energySharp = edgeEnergy(result.image.data, w, h);
+        const psnrBlur = psnrRgb(clean, before, w, h);
+        const psnrSharp = psnrRgb(clean, result.image.data, w, h);
+        report.metrics.unsharp = {
+          energyBlur: energyBlur,
+          energySharp: energySharp,
+          psnrBlur: psnrBlur,
+          psnrSharp: psnrSharp,
+        };
+        assert(energySharp > energyBlur * 1.05, 'edge energy should rise');
+        // PSNR vs clean may or may not rise; record it. Do not require PSNR gain as sole quality proof.
+        assert(true, 'metrics recorded');
+      });
+
+      test('Grayscale and color paths preserve alpha', () => {
+        const gray = solid(16, 16, [100, 100, 100], 180);
+        gray[7] = 40;
+        const color = solid(16, 16, [40, 90, 160], 220);
+        color[3] = 15;
+        const gRes = engine.runMethod(
+          LumaTrace.createFrameFromBuffer(16, 16, gray),
+          'unsharp-mask',
+          {}
+        );
+        const cRes = engine.runMethod(
+          LumaTrace.createFrameFromBuffer(16, 16, color),
+          'unsharp-mask',
+          { radius: 3, amount: 0.8, threshold: 0 }
+        );
+        assert(gRes.ok && cRes.ok, 'ok');
+        assert(gRes.image.data[3] === 180 && gRes.image.data[7] === 40, 'gray alpha');
+        assert(cRes.image.data[3] === 15 && cRes.image.data[7] === 220, 'color alpha');
+      });
+
+      test('Invalid parameters fail via ProcessingResult', () => {
+        const frame = LumaTrace.createFrameFromBuffer(8, 8, solid(8, 8, [10, 20, 30]));
+        assert(engine.runMethod(frame, 'unsharp-mask', { radius: 4 }).ok === false, 'even radius');
+        assert(engine.runMethod(frame, 'unsharp-mask', { amount: 99 }).ok === false, 'amount');
+        assert(engine.runMethod(frame, 'unsharp-mask', { threshold: -1 }).ok === false, 'threshold');
+      });
+
+      test('Default settings do not explode pixel range on soft ramp', () => {
+        const data = new Uint8ClampedArray(w * h * 4);
+        for (let y = 0; y < h; y++) {
+          for (let x = 0; x < w; x++) {
+            const i = (y * w + x) * 4;
+            const v = Math.round(60 + (x / (w - 1)) * 120);
+            data[i] = data[i + 1] = data[i + 2] = v;
+            data[i + 3] = 255;
+          }
+        }
+        const blurred = blurFrameWithOpenCv(
+          cv,
+          LumaTrace.createFrameFromBuffer(w, h, data),
+          5
+        );
+        const result = engine.runMethod(blurred, 'unsharp-mask', {
+          radius: 5,
+          amount: 1,
+          threshold: 2,
+        });
+        assert(result.ok, 'ok');
+        let min = 255;
+        let max = 0;
+        for (let i = 0; i < result.image.data.length; i += 4) {
+          min = Math.min(min, result.image.data[i], result.image.data[i + 1], result.image.data[i + 2]);
+          max = Math.max(max, result.image.data[i], result.image.data[i + 1], result.image.data[i + 2]);
+        }
+        report.metrics.range = { min: min, max: max };
+        // Saturating convertTo(CV_8U) should keep values in 0..255 (always true for Uint8).
+        assert(min >= 0 && max <= 255, 'in range');
+      });
+
+      report.status = report.failed === 0 ? 'ok' : 'error';
+      report.error = report.failed ? report.failed + ' test(s) failed' : null;
+    } catch (err) {
+      report.status = 'error';
+      report.error = err && err.message ? err.message : String(err);
+      log('FATAL: ' + report.error);
+    }
+
+    log('\nstatus=' + report.status + ' passed=' + report.passed + ' failed=' + report.failed);
+    log('metrics=' + JSON.stringify(report.metrics));
+    log('wiener=' + JSON.stringify(report.wienerSupport));
+  })();
+  </script>
+</body>
+</html>

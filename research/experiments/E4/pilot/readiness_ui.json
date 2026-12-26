@@ -1,0 +1,44 @@
+{
+  "captured_at": "2026-12-16T20:39:57.370Z",
+  "registeredMethods": [
+    "basic-adjust",
+    "brightness",
+    "contrast",
+    "saturation",
+    "sharp",
+    "balanced",
+    "auto",
+    "clahe",
+    "median-blur",
+    "gaussian-blur",
+    "bilateral-filter",
+    "unsharp-mask",
+    "ai-upscale-x4",
+    "ai-deblur-nafnet-gopro-w32"
+  ],
+  "laplacianButtonPresent": false,
+  "unsharpButtonPresent": true,
+  "unsharpControlsVisible": true,
+  "sliders": {
+    "radius": {
+      "min": "3",
+      "max": "9",
+      "step": "2",
+      "value": "5"
+    },
+    "amount": {
+      "min": "0.1",
+      "max": "3",
+      "step": "0.1",
+      "value": "1"
+    },
+    "threshold": {
+      "min": "0",
+      "max": "32",
+      "step": "1",
+      "value": "2"
+    }
+  },
+  "laplacianRegistered": false,
+  "unsharpRegistered": true
+}

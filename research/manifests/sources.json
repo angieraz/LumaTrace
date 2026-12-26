@@ -1,0 +1,19 @@
+{
+  "description": "Synthetic toolkit fixtures. Not a public photo dataset.",
+  "images": [
+    {
+      "filename": "img01.png",
+      "source_url": "unknown",
+      "dataset_name": "lumatrace-research-synthetic",
+      "license": "generated",
+      "notes": "64x64 procedural colour-bar/checker pattern created by the research toolkit for CLI verification. Not a photograph."
+    },
+    {
+      "filename": "img02.png",
+      "source_url": "unknown",
+      "dataset_name": "lumatrace-research-synthetic",
+      "license": "generated",
+      "notes": "64x64 procedural RGBA gradient created by the research toolkit for CLI verification. Not a photograph."
+    }
+  ]
+}

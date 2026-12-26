@@ -1,0 +1,656 @@
+[
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "config_id": "usm_a1_t2",
+    "ui_method": "unsharp-mask",
+    "expected_params": {
+      "radius": 5,
+      "amount": 1,
+      "threshold": 2
+    },
+    "started_at": "2026-12-16T20:39:57.531Z",
+    "upload": {
+      "imageName": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5",
+      "width": 1024,
+      "height": 1024,
+      "fileTag": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png"
+    },
+    "beforeApply": {
+      "selectedMethodAttr": "unsharp-mask",
+      "selectedMethod": "unsharp-mask",
+      "params": {
+        "radius": 5,
+        "amount": 1,
+        "threshold": 2
+      },
+      "planned": [
+        {
+          "methodId": "unsharp-mask",
+          "params": {
+            "radius": 5,
+            "amount": 1,
+            "threshold": 2
+          },
+          "uiMethod": "unsharp-mask"
+        }
+      ],
+      "unsharpControlsVisible": true,
+      "basicControlsVisible": false,
+      "unsharpParams": {
+        "radius": 5,
+        "amount": 1,
+        "threshold": 2
+      },
+      "registeredMethods": [
+        "basic-adjust",
+        "brightness",
+        "contrast",
+        "saturation",
+        "sharp",
+        "balanced",
+        "auto",
+        "clahe",
+        "median-blur",
+        "gaussian-blur",
+        "bilateral-filter",
+        "unsharp-mask",
+        "ai-upscale-x4",
+        "ai-deblur-nafnet-gopro-w32"
+      ],
+      "laplacianButtonPresent": false,
+      "unsharpButtonPresent": true,
+      "sliders": {
+        "radius": {
+          "min": "3",
+          "max": "9",
+          "step": "2",
+          "value": "5"
+        },
+        "amount": {
+          "min": "0.1",
+          "max": "3",
+          "step": "0.1",
+          "value": "1"
+        },
+        "threshold": {
+          "min": "0",
+          "max": "32",
+          "step": "1",
+          "value": "2"
+        }
+      }
+    },
+    "afterApply": {
+      "selectedMethod": "unsharp-mask",
+      "lastResultOk": true,
+      "hasProcessed": true,
+      "processedWidth": 1024,
+      "processedHeight": 1024,
+      "lastDurationMs": null,
+      "toastText": "Застосовано: Unsharp Mask",
+      "exportStatus": "Готово · 1024 × 1024 px",
+      "statusMode": "idle",
+      "wallMs": 839,
+      "planned": [
+        {
+          "methodId": "unsharp-mask",
+          "params": {
+            "radius": 5,
+            "amount": 1,
+            "threshold": 2
+          },
+          "uiMethod": "unsharp-mask"
+        }
+      ],
+      "params": {
+        "radius": 5,
+        "amount": 1,
+        "threshold": 2
+      }
+    },
+    "methodConfirmation": {
+      "selectedMethod": "unsharp-mask",
+      "plannedMethodId": "unsharp-mask",
+      "plannedParams": {
+        "radius": 5,
+        "amount": 1,
+        "threshold": 2
+      },
+      "uiParams": {
+        "radius": 5,
+        "amount": 1,
+        "threshold": 2
+      },
+      "toastText": "Застосовано: Unsharp Mask",
+      "lastResultOk": true
+    },
+    "compare": {
+      "qualityMetricsStatus": "ready",
+      "qualityStatusText": "Показники розраховано локально, без еталонного зображення.",
+      "qualityRows": {
+        "sharpness": {
+          "original": "3 343",
+          "enhanced": "4 404",
+          "change": "+1 061 (+31,7%)"
+        },
+        "noise": {
+          "original": "0,22 σ",
+          "enhanced": "0,7 σ",
+          "change": "+0,49 (+223,1%)"
+        },
+        "contrast": {
+          "original": "0,183 RMS",
+          "enhanced": "0,185 RMS",
+          "change": "+0,002 (+1,2%)"
+        },
+        "dynamicRange": {
+          "original": "p5–p95: 37–189 (діапазон 152)",
+          "enhanced": "p5–p95: 36–190 (діапазон 154)",
+          "change": "+2 (+1,3%)"
+        },
+        "clipping": {
+          "original": "тіні 0% · світла 0%",
+          "enhanced": "тіні 0% · світла 0%",
+          "change": "тіні: без змін · світла: без змін"
+        },
+        "resolution": {
+          "original": "1024 × 1024 px · 1 048 576 пкс",
+          "enhanced": "1024 × 1024 px · 1 048 576 пкс",
+          "change": "без змін"
+        }
+      }
+    },
+    "vs_degraded": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a1_t2.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 41.34985612919596,
+      "psnr_db_text": "41.349856",
+      "ssim": 0.987899494405148,
+      "mse": 4.765349388122559,
+      "rms_contrast": 0.1851506700891014,
+      "immerkaer_sigma": 0.704424493276345,
+      "tenengrad": 4403.7340621936355,
+      "p5": 36,
+      "p95": 190,
+      "p5_p95_span": 154,
+      "near_black_pct": 0,
+      "near_white_pct": 0,
+      "near_black_count": 0,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    },
+    "psnrSsim": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a1_t2.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 27.39754127988972,
+      "psnr_db_text": "27.397541",
+      "ssim": 0.7851010883858233,
+      "mse": 118.3930565516154,
+      "rms_contrast": 0.1851506700891014,
+      "immerkaer_sigma": 0.704424493276345,
+      "tenengrad": 4403.7340621936355,
+      "p5": 36,
+      "p95": 190,
+      "p5_p95_span": 154,
+      "near_black_pct": 0,
+      "near_white_pct": 0,
+      "near_black_count": 0,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    },
+    "finished_at": "2026-12-16T20:40:07.513Z",
+    "scored_against": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "not_scored_against": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a1_t2.png",
+    "recorded_params": {
+      "radius": 5,
+      "amount": 1,
+      "threshold": 2
+    },
+    "identical_to_degraded": false,
+    "pageErrors": []
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "config_id": "usm_a2_t2",
+    "ui_method": "unsharp-mask",
+    "expected_params": {
+      "radius": 5,
+      "amount": 2,
+      "threshold": 2
+    },
+    "started_at": "2026-12-16T20:40:07.538Z",
+    "upload": {
+      "imageName": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5",
+      "width": 1024,
+      "height": 1024,
+      "fileTag": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png"
+    },
+    "beforeApply": {
+      "selectedMethodAttr": "unsharp-mask",
+      "selectedMethod": "unsharp-mask",
+      "params": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 2
+      },
+      "planned": [
+        {
+          "methodId": "unsharp-mask",
+          "params": {
+            "radius": 5,
+            "amount": 2,
+            "threshold": 2
+          },
+          "uiMethod": "unsharp-mask"
+        }
+      ],
+      "unsharpControlsVisible": true,
+      "basicControlsVisible": false,
+      "unsharpParams": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 2
+      },
+      "registeredMethods": [
+        "basic-adjust",
+        "brightness",
+        "contrast",
+        "saturation",
+        "sharp",
+        "balanced",
+        "auto",
+        "clahe",
+        "median-blur",
+        "gaussian-blur",
+        "bilateral-filter",
+        "unsharp-mask",
+        "ai-upscale-x4",
+        "ai-deblur-nafnet-gopro-w32"
+      ],
+      "laplacianButtonPresent": false,
+      "unsharpButtonPresent": true,
+      "sliders": {
+        "radius": {
+          "min": "3",
+          "max": "9",
+          "step": "2",
+          "value": "5"
+        },
+        "amount": {
+          "min": "0.1",
+          "max": "3",
+          "step": "0.1",
+          "value": "2"
+        },
+        "threshold": {
+          "min": "0",
+          "max": "32",
+          "step": "1",
+          "value": "2"
+        }
+      }
+    },
+    "afterApply": {
+      "selectedMethod": "unsharp-mask",
+      "lastResultOk": true,
+      "hasProcessed": true,
+      "processedWidth": 1024,
+      "processedHeight": 1024,
+      "lastDurationMs": null,
+      "toastText": "Застосовано: Unsharp Mask",
+      "exportStatus": "Готово · 1024 × 1024 px",
+      "statusMode": "idle",
+      "wallMs": 164,
+      "planned": [
+        {
+          "methodId": "unsharp-mask",
+          "params": {
+            "radius": 5,
+            "amount": 2,
+            "threshold": 2
+          },
+          "uiMethod": "unsharp-mask"
+        }
+      ],
+      "params": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 2
+      }
+    },
+    "methodConfirmation": {
+      "selectedMethod": "unsharp-mask",
+      "plannedMethodId": "unsharp-mask",
+      "plannedParams": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 2
+      },
+      "uiParams": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 2
+      },
+      "toastText": "Застосовано: Unsharp Mask",
+      "lastResultOk": true
+    },
+    "compare": {
+      "qualityMetricsStatus": "ready",
+      "qualityStatusText": "Показники розраховано локально, без еталонного зображення.",
+      "qualityRows": {
+        "sharpness": {
+          "original": "3 343",
+          "enhanced": "5 701",
+          "change": "+2 359 (+70,6%)"
+        },
+        "noise": {
+          "original": "0,22 σ",
+          "enhanced": "1,1 σ",
+          "change": "+0,88 (+402,4%)"
+        },
+        "contrast": {
+          "original": "0,183 RMS",
+          "enhanced": "0,187 RMS",
+          "change": "+0,005 (+2,5%)"
+        },
+        "dynamicRange": {
+          "original": "p5–p95: 37–189 (діапазон 152)",
+          "enhanced": "p5–p95: 36–191 (діапазон 155)",
+          "change": "+3 (+2%)"
+        },
+        "clipping": {
+          "original": "тіні 0% · світла 0%",
+          "enhanced": "тіні 0% · світла 0%",
+          "change": "тіні: +0 · світла: без змін"
+        },
+        "resolution": {
+          "original": "1024 × 1024 px · 1 048 576 пкс",
+          "enhanced": "1024 × 1024 px · 1 048 576 пкс",
+          "change": "без змін"
+        }
+      }
+    },
+    "vs_degraded": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a2_t2.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 35.728582138005386,
+      "psnr_db_text": "35.728582",
+      "ssim": 0.9658834489851987,
+      "mse": 17.38689963022868,
+      "rms_contrast": 0.18745997079884508,
+      "immerkaer_sigma": 1.0952855367187664,
+      "tenengrad": 5701.4353905662265,
+      "p5": 36,
+      "p95": 191,
+      "p5_p95_span": 155,
+      "near_black_pct": 0.00152587890625,
+      "near_white_pct": 0,
+      "near_black_count": 16,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    },
+    "psnrSsim": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a2_t2.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 28.288458430924614,
+      "psnr_db_text": "28.288458",
+      "ssim": 0.8147020652205031,
+      "mse": 96.43496290842693,
+      "rms_contrast": 0.18745997079884508,
+      "immerkaer_sigma": 1.0952855367187664,
+      "tenengrad": 5701.4353905662265,
+      "p5": 36,
+      "p95": 191,
+      "p5_p95_span": 155,
+      "near_black_pct": 0.00152587890625,
+      "near_white_pct": 0,
+      "near_black_count": 16,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    },
+    "finished_at": "2026-12-16T20:40:16.614Z",
+    "scored_against": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "not_scored_against": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a2_t2.png",
+    "recorded_params": {
+      "radius": 5,
+      "amount": 2,
+      "threshold": 2
+    },
+    "identical_to_degraded": false,
+    "pageErrors": []
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "config_id": "usm_a2_t0",
+    "ui_method": "unsharp-mask",
+    "expected_params": {
+      "radius": 5,
+      "amount": 2,
+      "threshold": 0
+    },
+    "started_at": "2026-12-16T20:40:16.630Z",
+    "upload": {
+      "imageName": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5",
+      "width": 1024,
+      "height": 1024,
+      "fileTag": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png"
+    },
+    "beforeApply": {
+      "selectedMethodAttr": "unsharp-mask",
+      "selectedMethod": "unsharp-mask",
+      "params": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 0
+      },
+      "planned": [
+        {
+          "methodId": "unsharp-mask",
+          "params": {
+            "radius": 5,
+            "amount": 2,
+            "threshold": 0
+          },
+          "uiMethod": "unsharp-mask"
+        }
+      ],
+      "unsharpControlsVisible": true,
+      "basicControlsVisible": false,
+      "unsharpParams": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 0
+      },
+      "registeredMethods": [
+        "basic-adjust",
+        "brightness",
+        "contrast",
+        "saturation",
+        "sharp",
+        "balanced",
+        "auto",
+        "clahe",
+        "median-blur",
+        "gaussian-blur",
+        "bilateral-filter",
+        "unsharp-mask",
+        "ai-upscale-x4",
+        "ai-deblur-nafnet-gopro-w32"
+      ],
+      "laplacianButtonPresent": false,
+      "unsharpButtonPresent": true,
+      "sliders": {
+        "radius": {
+          "min": "3",
+          "max": "9",
+          "step": "2",
+          "value": "5"
+        },
+        "amount": {
+          "min": "0.1",
+          "max": "3",
+          "step": "0.1",
+          "value": "2"
+        },
+        "threshold": {
+          "min": "0",
+          "max": "32",
+          "step": "1",
+          "value": "0"
+        }
+      }
+    },
+    "afterApply": {
+      "selectedMethod": "unsharp-mask",
+      "lastResultOk": true,
+      "hasProcessed": true,
+      "processedWidth": 1024,
+      "processedHeight": 1024,
+      "lastDurationMs": null,
+      "toastText": "Застосовано: Unsharp Mask",
+      "exportStatus": "Готово · 1024 × 1024 px",
+      "statusMode": "idle",
+      "wallMs": 178,
+      "planned": [
+        {
+          "methodId": "unsharp-mask",
+          "params": {
+            "radius": 5,
+            "amount": 2,
+            "threshold": 0
+          },
+          "uiMethod": "unsharp-mask"
+        }
+      ],
+      "params": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 0
+      }
+    },
+    "methodConfirmation": {
+      "selectedMethod": "unsharp-mask",
+      "plannedMethodId": "unsharp-mask",
+      "plannedParams": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 0
+      },
+      "uiParams": {
+        "radius": 5,
+        "amount": 2,
+        "threshold": 0
+      },
+      "toastText": "Застосовано: Unsharp Mask",
+      "lastResultOk": true
+    },
+    "compare": {
+      "qualityMetricsStatus": "ready",
+      "qualityStatusText": "Показники розраховано локально, без еталонного зображення.",
+      "qualityRows": {
+        "sharpness": {
+          "original": "3 343",
+          "enhanced": "6 042",
+          "change": "+2 700 (+80,8%)"
+        },
+        "noise": {
+          "original": "0,22 σ",
+          "enhanced": "1,07 σ",
+          "change": "+0,85 (+392,1%)"
+        },
+        "contrast": {
+          "original": "0,183 RMS",
+          "enhanced": "0,188 RMS",
+          "change": "+0,006 (+3%)"
+        },
+        "dynamicRange": {
+          "original": "p5–p95: 37–189 (діапазон 152)",
+          "enhanced": "p5–p95: 35–192 (діапазон 157)",
+          "change": "+5 (+3,3%)"
+        },
+        "clipping": {
+          "original": "тіні 0% · світла 0%",
+          "enhanced": "тіні 0% · світла 0%",
+          "change": "тіні: +0 · світла: без змін"
+        },
+        "resolution": {
+          "original": "1024 × 1024 px · 1 048 576 пкс",
+          "enhanced": "1024 × 1024 px · 1 048 576 пкс",
+          "change": "без змін"
+        }
+      }
+    },
+    "vs_degraded": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a2_t0.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 35.09912155066671,
+      "psnr_db_text": "35.099122",
+      "ssim": 0.9563414086841906,
+      "mse": 20.098711013793945,
+      "rms_contrast": 0.18847169096447894,
+      "immerkaer_sigma": 1.0729062154553215,
+      "tenengrad": 6042.316247632565,
+      "p5": 35,
+      "p95": 192,
+      "p5_p95_span": 157,
+      "near_black_pct": 0.00152587890625,
+      "near_white_pct": 0,
+      "near_black_count": 16,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    },
+    "psnrSsim": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a2_t0.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 28.588293501762987,
+      "psnr_db_text": "28.588294",
+      "ssim": 0.838625623764628,
+      "mse": 90.00176175435384,
+      "rms_contrast": 0.18847169096447894,
+      "immerkaer_sigma": 1.0729062154553215,
+      "tenengrad": 6042.316247632565,
+      "p5": 35,
+      "p95": 192,
+      "p5_p95_span": 157,
+      "near_black_pct": 0.00152587890625,
+      "near_white_pct": 0,
+      "near_black_count": 16,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    },
+    "finished_at": "2026-12-16T20:40:25.407Z",
+    "scored_against": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "not_scored_against": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5__cfg-usm_a2_t0.png",
+    "recorded_params": {
+      "radius": 5,
+      "amount": 2,
+      "threshold": 0
+    },
+    "identical_to_degraded": false,
+    "pageErrors": []
+  }
+]

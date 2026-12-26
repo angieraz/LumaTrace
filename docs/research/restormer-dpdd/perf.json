@@ -1,0 +1,148 @@
+{
+  "stage": "6.1A",
+  "env": {
+    "cpus": 8,
+    "model": "AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx  ",
+    "totalMemGB": 13.92,
+    "freeMemGBStart": 8.25,
+    "platform": "win32",
+    "arch": "x64",
+    "node": "v20.19.0",
+    "ort": "1.31.1"
+  },
+  "init": {
+    "wallMs": 12561.5,
+    "memAfter": {
+      "label": "after-init",
+      "rssMB": 442.7,
+      "heapUsedMB": 5.4,
+      "arrayBuffersMB": 115.5,
+      "freeMemGB": 7.85
+    }
+  },
+  "runs": [
+    {
+      "hw": [
+        128,
+        128
+      ],
+      "padH": 0,
+      "padW": 0,
+      "inferMs": 7458.6,
+      "totalWallMs": 7458.6,
+      "outMin": 0.1652,
+      "outMax": 0.8386,
+      "nan": 0,
+      "inf": 0,
+      "memBefore": {
+        "label": "before-128x128",
+        "rssMB": 445,
+        "heapUsedMB": 5.5,
+        "arrayBuffersMB": 115.7,
+        "freeMemGB": 7.85
+      },
+      "memAfter": {
+        "label": "after-128x128",
+        "rssMB": 442.4,
+        "heapUsedMB": 5.5,
+        "arrayBuffersMB": 116.1,
+        "freeMemGB": 7.87
+      },
+      "deltaRssMB": -2.6
+    },
+    {
+      "hw": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "inferMs": 30331.7,
+      "totalWallMs": 30331.7,
+      "outMin": 0.1636,
+      "outMax": 0.8677,
+      "nan": 0,
+      "inf": 0,
+      "memBefore": {
+        "label": "before-256x256",
+        "rssMB": 443.7,
+        "heapUsedMB": 6.3,
+        "arrayBuffersMB": 116.8,
+        "freeMemGB": 7.87
+      },
+      "memAfter": {
+        "label": "after-256x256",
+        "rssMB": 787.2,
+        "heapUsedMB": 5.5,
+        "arrayBuffersMB": 118.3,
+        "freeMemGB": 7.47
+      },
+      "deltaRssMB": 343.5
+    },
+    {
+      "hw": [
+        384,
+        384
+      ],
+      "padH": 0,
+      "padW": 0,
+      "inferMs": 65224.3,
+      "totalWallMs": 65224.3,
+      "outMin": 0.1412,
+      "outMax": 0.8949,
+      "nan": 0,
+      "inf": 0,
+      "memBefore": {
+        "label": "before-384x384",
+        "rssMB": 789.3,
+        "heapUsedMB": 5.9,
+        "arrayBuffersMB": 120,
+        "freeMemGB": 7.46
+      },
+      "memAfter": {
+        "label": "after-384x384",
+        "rssMB": 1275.5,
+        "heapUsedMB": 6,
+        "arrayBuffersMB": 123.4,
+        "freeMemGB": 7.05
+      },
+      "deltaRssMB": 486.2
+    },
+    {
+      "hw": [
+        512,
+        512
+      ],
+      "padH": 0,
+      "padW": 0,
+      "inferMs": 118870.4,
+      "totalWallMs": 118870.4,
+      "outMin": 0.1099,
+      "outMax": 0.8676,
+      "nan": 0,
+      "inf": 0,
+      "memBefore": {
+        "label": "before-512x512",
+        "rssMB": 1278.6,
+        "heapUsedMB": 6.1,
+        "arrayBuffersMB": 126.4,
+        "freeMemGB": 7.04
+      },
+      "memAfter": {
+        "label": "after-512x512",
+        "rssMB": 2118.5,
+        "heapUsedMB": 6.1,
+        "arrayBuffersMB": 132.4,
+        "freeMemGB": 6.23
+      },
+      "deltaRssMB": 839.9
+    }
+  ],
+  "memBeforeInit": {
+    "label": "before-init",
+    "rssMB": 26.9,
+    "heapUsedMB": 4.7,
+    "arrayBuffersMB": 0.1,
+    "freeMemGB": 8.25
+  }
+}

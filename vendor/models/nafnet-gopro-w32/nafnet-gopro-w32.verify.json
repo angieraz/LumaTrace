@@ -1,0 +1,205 @@
+{
+  "pth_sha256": "19394e6155d12ef6371d1d57496f87f0ec88f92bdffa27c0792690722d5d1a5c",
+  "pth_bytes": 68671121,
+  "onnx_inspect": {
+    "ir_version": 8,
+    "opset": 17,
+    "producer": "pytorch",
+    "inputs": [
+      {
+        "name": "input",
+        "shape": [
+          1,
+          3,
+          "height",
+          "width"
+        ],
+        "dtype": "float32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "output",
+        "shape": [
+          1,
+          3,
+          "height",
+          "width"
+        ],
+        "dtype": "float32"
+      }
+    ],
+    "operators": {
+      "Add": 293,
+      "Constant": 576,
+      "Conv": 226,
+      "DepthToSpace": 4,
+      "Div": 144,
+      "Gather": 72,
+      "GlobalAveragePool": 36,
+      "Mul": 396,
+      "Pow": 72,
+      "ReduceMean": 144,
+      "Shape": 72,
+      "Slice": 144,
+      "Sqrt": 72,
+      "Sub": 72
+    },
+    "num_nodes": 2323,
+    "sha256": "4edd6e10a26559920be49f9ff6830ef4a519bc452bf89dec0cda58aa3b497936",
+    "bytes": 68893222
+  },
+  "parity_pytorch_vs_onnx": [
+    {
+      "shape": [
+        1,
+        3,
+        64,
+        64
+      ],
+      "max_abs": 1.049041748046875e-05,
+      "mean_abs": 9.773733609108604e-07,
+      "pt_mean": 0.6506541967391968,
+      "onnx_mean": 0.6506536602973938
+    },
+    {
+      "shape": [
+        1,
+        3,
+        128,
+        128
+      ],
+      "max_abs": 0.000125885009765625,
+      "mean_abs": 1.4192613889463246e-05,
+      "pt_mean": 1.6285001039505005,
+      "onnx_mean": 1.6284942626953125
+    },
+    {
+      "shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "max_abs": 4.553794860839844e-05,
+      "mean_abs": 6.498672519228421e-06,
+      "pt_mean": 0.9809617400169373,
+      "onnx_mean": 0.9809632301330566
+    },
+    {
+      "shape": [
+        1,
+        3,
+        100,
+        80
+      ],
+      "max_abs": 8.0108642578125e-05,
+      "mean_abs": 5.799673999717925e-06,
+      "pt_mean": 0.6761190295219421,
+      "onnx_mean": 0.6761175990104675
+    },
+    {
+      "shape": [
+        1,
+        3,
+        255,
+        255
+      ],
+      "max_abs": 0.000102996826171875,
+      "mean_abs": 1.4839341929473449e-05,
+      "pt_mean": 0.4604724943637848,
+      "onnx_mean": 0.4604746103286743
+    }
+  ],
+  "opencv_onnx_sha256": "07263f416febecce10193dd648e950b22e397cf521eedab1a114ef77b2bc9587",
+  "opencv_onnx_bytes": 91736251,
+  "opencv_inspect": {
+    "ir_version": 7,
+    "opset": 21,
+    "producer": "pytorch",
+    "inputs": [
+      {
+        "name": "lq",
+        "shape": [
+          "batch_size",
+          3,
+          "height",
+          "width"
+        ],
+        "dtype": "float32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "output",
+        "shape": [
+          "batch_size",
+          "Sliceoutput_dim_1",
+          "height",
+          "width"
+        ],
+        "dtype": "float32"
+      }
+    ],
+    "operators": {
+      "Add": 401,
+      "Cast": 398,
+      "Concat": 291,
+      "Constant": 3596,
+      "ConstantOfShape": 73,
+      "Conv": 226,
+      "CumSum": 72,
+      "DepthToSpace": 4,
+      "DequantizeLinear": 447,
+      "Div": 324,
+      "Gather": 327,
+      "Mod": 4,
+      "Mul": 396,
+      "Pad": 73,
+      "Pow": 72,
+      "ReduceMean": 144,
+      "Reshape": 516,
+      "Shape": 327,
+      "Slice": 435,
+      "Sqrt": 72,
+      "Sub": 327,
+      "Transpose": 73,
+      "Unsqueeze": 438
+    },
+    "num_nodes": 9036,
+    "sha256": "07263f416febecce10193dd648e950b22e397cf521eedab1a114ef77b2bc9587",
+    "bytes": 91736251
+  },
+  "cross_our_vs_opencv": [
+    {
+      "shape": [
+        1,
+        3,
+        64,
+        64
+      ],
+      "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running Pad node. Name:'/encoders.0/encoders.0.0/sca/sca.0/Pad_1' Status Message: Cannot use 'edge' mode to pad dimension with a value of 0. Input shape:{1,64,0,0}"
+    },
+    {
+      "shape": [
+        1,
+        3,
+        128,
+        128
+      ],
+      "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running Pad node. Name:'/encoders.0/encoders.0.0/sca/sca.0/Pad_1' Status Message: Cannot use 'edge' mode to pad dimension with a value of 0. Input shape:{1,64,0,0}"
+    },
+    {
+      "shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "error": "[ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running Pad node. Name:'/encoders.0/encoders.0.0/sca/sca.0/Pad_1' Status Message: Cannot use 'edge' mode to pad dimension with a value of 0. Input shape:{1,64,0,0}"
+    }
+  ],
+  "parity_ok": true,
+  "parity_max_abs": 0.000125885009765625,
+  "parity_threshold": 0.0005
+}

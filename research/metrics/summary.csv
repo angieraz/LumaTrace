@@ -1,0 +1,2 @@
+degradation,n,psnr_db_report,psnr_db_mean,psnr_db_std,psnr_db_n,ssim_report,ssim_mean,ssim_std,ssim_n,mse_report,mse_mean,mse_std,mse_n
+lr4,2,35.4383 ± 22.4686 (n=2),35.438254,22.468579,2,0.7746 ± 0.3138 (n=2),0.774598,0.313791,2,360.8128 ± 509.5887 (n=2),360.812785,509.588690,2

@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-12-19T17:47:06.007Z",
+  "hostname": "DESKTOP-1D6A0BN",
+  "platform": "win32",
+  "release": "10.0.19045",
+  "cpus": "AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx  ",
+  "logical_cpus": 8,
+  "total_mem_bytes": 14942347264,
+  "free_mem_bytes": 3455746048,
+  "node": "v24.21.0",
+  "warm_runs": 3,
+  "peak_memory": "unavailable",
+  "peak_memory_reason": "Readiness found performance.memory quantized, CDP limited to JS heap, and unfiltered Chrome process totals unreliable. Peak memory left empty."
+}

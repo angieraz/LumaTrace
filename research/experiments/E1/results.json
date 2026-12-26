@@ -1,0 +1,3702 @@
+[
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark30.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 732",
+      "noise": "2,55 σ",
+      "contrast": "0,137 RMS",
+      "dynamicRange": "p5–p95: 23–137 (діапазон 114)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "9 691",
+      "noise": "3,06 σ",
+      "contrast": "0,165 RMS",
+      "dynamicRange": "p5–p95: 27–164 (діапазон 137)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "22.741268",
+    "ssim": "0.972048",
+    "processing_time_ms": 115,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark30.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 732",
+      "noise": "2,55 σ",
+      "contrast": "0,137 RMS",
+      "dynamicRange": "p5–p95: 23–137 (діапазон 114)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "11 183",
+      "noise": "3,16 σ",
+      "contrast": "0,18 RMS",
+      "dynamicRange": "p5–p95: 0–140 (діапазон 140)",
+      "clipping": "тіні 18,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.968191",
+    "ssim": "0.590665",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark30.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 732",
+      "noise": "2,55 σ",
+      "contrast": "0,137 RMS",
+      "dynamicRange": "p5–p95: 23–137 (діапазон 114)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "6 646",
+      "noise": "2,54 σ",
+      "contrast": "0,137 RMS",
+      "dynamicRange": "p5–p95: 23–137 (діапазон 114)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "17.460825",
+    "ssim": "0.869895",
+    "processing_time_ms": 100,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark30.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 732",
+      "noise": "2,55 σ",
+      "contrast": "0,137 RMS",
+      "dynamicRange": "p5–p95: 23–137 (діапазон 114)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "9 183",
+      "noise": "2,99 σ",
+      "contrast": "0,162 RMS",
+      "dynamicRange": "p5–p95: 11–145 (діапазон 134)",
+      "clipping": "тіні 1,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "17.229891",
+    "ssim": "0.849137",
+    "processing_time_ms": 102,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark30.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 732",
+      "noise": "2,55 σ",
+      "contrast": "0,137 RMS",
+      "dynamicRange": "p5–p95: 23–137 (діапазон 114)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "9 155",
+      "noise": "2,98 σ",
+      "contrast": "0,16 RMS",
+      "dynamicRange": "p5–p95: 27–159 (діапазон 132)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "21.570437",
+    "ssim": "0.963014",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark50.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 441",
+      "noise": "1,84 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 17–98 (діапазон 81)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 953",
+      "noise": "2,21 σ",
+      "contrast": "0,118 RMS",
+      "dynamicRange": "p5–p95: 20–117 (діапазон 97)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.909338",
+    "ssim": "0.805388",
+    "processing_time_ms": 101,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark50.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 441",
+      "noise": "1,84 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 17–98 (діапазон 81)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 703",
+      "noise": "2,01 σ",
+      "contrast": "0,115 RMS",
+      "dynamicRange": "p5–p95: 0–86 (діапазон 86)",
+      "clipping": "тіні 33% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "10.177856",
+    "ssim": "0.285654",
+    "processing_time_ms": 107,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark50.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 441",
+      "noise": "1,84 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 17–98 (діапазон 81)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "3 396",
+      "noise": "1,83 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 17–98 (діапазон 81)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.081260",
+    "ssim": "0.666137",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark50.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 441",
+      "noise": "1,84 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 17–98 (діапазон 81)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 594",
+      "noise": "2,13 σ",
+      "contrast": "0,115 RMS",
+      "dynamicRange": "p5–p95: 3–99 (діапазон 96)",
+      "clipping": "тіні 6,7% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "12.367761",
+    "ssim": "0.577039",
+    "processing_time_ms": 104,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__dark50.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 441",
+      "noise": "1,84 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 17–98 (діапазон 81)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 680",
+      "noise": "2,15 σ",
+      "contrast": "0,114 RMS",
+      "dynamicRange": "p5–p95: 19–114 (діапазон 95)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.557608",
+    "ssim": "0.787364",
+    "processing_time_ms": 114,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 684",
+      "noise": "0,84 σ",
+      "contrast": "0,08 RMS",
+      "dynamicRange": "p5–p95: 40–104 (діапазон 64)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "5 294",
+      "noise": "1,02 σ",
+      "contrast": "0,096 RMS",
+      "dynamicRange": "p5–p95: 48–124 (діапазон 76)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "25.269576",
+    "ssim": "0.971285",
+    "processing_time_ms": 108,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 684",
+      "noise": "0,84 σ",
+      "contrast": "0,08 RMS",
+      "dynamicRange": "p5–p95: 40–104 (діапазон 64)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 457",
+      "noise": "0,88 σ",
+      "contrast": "0,091 RMS",
+      "dynamicRange": "p5–p95: 24–94 (діапазон 70)",
+      "clipping": "тіні 0,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "15.897208",
+    "ssim": "0.366747",
+    "processing_time_ms": 118,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 684",
+      "noise": "0,84 σ",
+      "contrast": "0,08 RMS",
+      "dynamicRange": "p5–p95: 40–104 (діапазон 64)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "3 143",
+      "noise": "0,75 σ",
+      "contrast": "0,076 RMS",
+      "dynamicRange": "p5–p95: 42–101 (діапазон 59)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "19.216649",
+    "ssim": "0.577683",
+    "processing_time_ms": 102,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 684",
+      "noise": "0,84 σ",
+      "contrast": "0,08 RMS",
+      "dynamicRange": "p5–p95: 40–104 (діапазон 64)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 187",
+      "noise": "0,89 σ",
+      "contrast": "0,088 RMS",
+      "dynamicRange": "p5–p95: 36–105 (діапазон 69)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "18.833254",
+    "ssim": "0.550582",
+    "processing_time_ms": 100,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 684",
+      "noise": "0,84 σ",
+      "contrast": "0,08 RMS",
+      "dynamicRange": "p5–p95: 40–104 (діапазон 64)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 999",
+      "noise": "0,99 σ",
+      "contrast": "0,093 RMS",
+      "dynamicRange": "p5–p95: 46–121 (діапазон 75)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "24.100641",
+    "ssim": "0.962443",
+    "processing_time_ms": 97,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 883",
+      "noise": "0,64 σ",
+      "contrast": "0,057 RMS",
+      "dynamicRange": "p5–p95: 29–74 (діапазон 45)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 706",
+      "noise": "0,79 σ",
+      "contrast": "0,069 RMS",
+      "dynamicRange": "p5–p95: 34–88 (діапазон 54)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "17.437165",
+    "ssim": "0.809945",
+    "processing_time_ms": 100,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 883",
+      "noise": "0,64 σ",
+      "contrast": "0,057 RMS",
+      "dynamicRange": "p5–p95: 29–74 (діапазон 45)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 944",
+      "noise": "0,66 σ",
+      "contrast": "0,058 RMS",
+      "dynamicRange": "p5–p95: 8–52 (діапазон 44)",
+      "clipping": "тіні 3,4% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "12.408060",
+    "ssim": "0.209875",
+    "processing_time_ms": 111,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 883",
+      "noise": "0,64 σ",
+      "contrast": "0,057 RMS",
+      "dynamicRange": "p5–p95: 29–74 (діапазон 45)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 607",
+      "noise": "0,59 σ",
+      "contrast": "0,054 RMS",
+      "dynamicRange": "p5–p95: 31–72 (діапазон 41)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "15.386942",
+    "ssim": "0.434905",
+    "processing_time_ms": 97,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 883",
+      "noise": "0,64 σ",
+      "contrast": "0,057 RMS",
+      "dynamicRange": "p5–p95: 29–74 (діапазон 45)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 963",
+      "noise": "0,68 σ",
+      "contrast": "0,06 RMS",
+      "dynamicRange": "p5–p95: 23–70 (діапазон 47)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.523271",
+    "ssim": "0.348914",
+    "processing_time_ms": 89,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 883",
+      "noise": "0,64 σ",
+      "contrast": "0,057 RMS",
+      "dynamicRange": "p5–p95: 29–74 (діапазон 45)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 565",
+      "noise": "0,77 σ",
+      "contrast": "0,067 RMS",
+      "dynamicRange": "p5–p95: 33–86 (діапазон 53)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "17.084428",
+    "ssim": "0.793834",
+    "processing_time_ms": 108,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 328",
+      "noise": "0,82 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 72–147 (діапазон 75)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 914",
+      "noise": "1 σ",
+      "contrast": "0,117 RMS",
+      "dynamicRange": "p5–p95: 86–176 (діапазон 90)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "19.768416",
+    "ssim": "0.977497",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 328",
+      "noise": "0,82 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 72–147 (діапазон 75)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 603",
+      "noise": "1,17 σ",
+      "contrast": "0,137 RMS",
+      "dynamicRange": "p5–p95: 50–154 (діапазон 104)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.396827",
+    "ssim": "0.877223",
+    "processing_time_ms": 105,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 328",
+      "noise": "0,82 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 72–147 (діапазон 75)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 326",
+      "noise": "0,83 σ",
+      "contrast": "0,097 RMS",
+      "dynamicRange": "p5–p95: 73–147 (діапазон 74)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.485581",
+    "ssim": "0.915821",
+    "processing_time_ms": 101,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 328",
+      "noise": "0,82 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 72–147 (діапазон 75)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 851",
+      "noise": "0,99 σ",
+      "contrast": "0,115 RMS",
+      "dynamicRange": "p5–p95: 69–157 (діапазон 88)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "15.259313",
+    "ssim": "0.933727",
+    "processing_time_ms": 88,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "contrast",
+    "auto_recommended_method": "contrast",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 25,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 328",
+      "noise": "0,82 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 72–147 (діапазон 75)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 076",
+      "noise": "1,05 σ",
+      "contrast": "0,122 RMS",
+      "dynamicRange": "p5–p95: 58–151 (діапазон 93)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.791754",
+    "ssim": "0.902268",
+    "processing_time_ms": 92,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "679",
+      "noise": "0,62 σ",
+      "contrast": "0,07 RMS",
+      "dynamicRange": "p5–p95: 52–105 (діапазон 53)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "979",
+      "noise": "0,77 σ",
+      "contrast": "0,084 RMS",
+      "dynamicRange": "p5–p95: 62–126 (діапазон 64)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.893515",
+    "ssim": "0.846276",
+    "processing_time_ms": 89,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "679",
+      "noise": "0,62 σ",
+      "contrast": "0,07 RMS",
+      "dynamicRange": "p5–p95: 52–105 (діапазон 53)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 303",
+      "noise": "0,88 σ",
+      "contrast": "0,097 RMS",
+      "dynamicRange": "p5–p95: 21–96 (діапазон 75)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "8.233106",
+    "ssim": "0.586156",
+    "processing_time_ms": 92,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "679",
+      "noise": "0,62 σ",
+      "contrast": "0,07 RMS",
+      "dynamicRange": "p5–p95: 52–105 (діапазон 53)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "678",
+      "noise": "0,63 σ",
+      "contrast": "0,069 RMS",
+      "dynamicRange": "p5–p95: 52–105 (діапазон 53)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "10.031493",
+    "ssim": "0.747369",
+    "processing_time_ms": 90,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "679",
+      "noise": "0,62 σ",
+      "contrast": "0,07 RMS",
+      "dynamicRange": "p5–p95: 52–105 (діапазон 53)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "947",
+      "noise": "0,76 σ",
+      "contrast": "0,082 RMS",
+      "dynamicRange": "p5–p95: 45–108 (діапазон 63)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "9.865600",
+    "ssim": "0.740977",
+    "processing_time_ms": 101,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "679",
+      "noise": "0,62 σ",
+      "contrast": "0,07 RMS",
+      "dynamicRange": "p5–p95: 52–105 (діапазон 53)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "924",
+      "noise": "0,74 σ",
+      "contrast": "0,081 RMS",
+      "dynamicRange": "p5–p95: 60–122 (діапазон 62)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.533299",
+    "ssim": "0.831705",
+    "processing_time_ms": 94,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark30.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "5 810",
+      "noise": "3,73 σ",
+      "contrast": "0,099 RMS",
+      "dynamicRange": "p5–p95: 16–103 (діапазон 87)",
+      "clipping": "тіні 1,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "8 363",
+      "noise": "4,48 σ",
+      "contrast": "0,119 RMS",
+      "dynamicRange": "p5–p95: 19–123 (діапазон 104)",
+      "clipping": "тіні 1,5% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "24.709966",
+    "ssim": "0.971787",
+    "processing_time_ms": 104,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark30.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "5 810",
+      "noise": "3,73 σ",
+      "contrast": "0,099 RMS",
+      "dynamicRange": "p5–p95: 16–103 (діапазон 87)",
+      "clipping": "тіні 1,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "8 328",
+      "noise": "4,51 σ",
+      "contrast": "0,115 RMS",
+      "dynamicRange": "p5–p95: 0–92 (діапазон 92)",
+      "clipping": "тіні 19,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.248649",
+    "ssim": "0.524355",
+    "processing_time_ms": 104,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark30.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "5 810",
+      "noise": "3,73 σ",
+      "contrast": "0,099 RMS",
+      "dynamicRange": "p5–p95: 16–103 (діапазон 87)",
+      "clipping": "тіні 1,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "5 814",
+      "noise": "3,73 σ",
+      "contrast": "0,099 RMS",
+      "dynamicRange": "p5–p95: 16–103 (діапазон 87)",
+      "clipping": "тіні 1,5% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "19.351540",
+    "ssim": "0.877092",
+    "processing_time_ms": 90,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark30.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "5 810",
+      "noise": "3,73 σ",
+      "contrast": "0,099 RMS",
+      "dynamicRange": "p5–p95: 16–103 (діапазон 87)",
+      "clipping": "тіні 1,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "7 720",
+      "noise": "4,32 σ",
+      "contrast": "0,114 RMS",
+      "dynamicRange": "p5–p95: 3–105 (діапазон 102)",
+      "clipping": "тіні 5,7% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "18.219454",
+    "ssim": "0.817225",
+    "processing_time_ms": 104,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark30.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "5 810",
+      "noise": "3,73 σ",
+      "contrast": "0,099 RMS",
+      "dynamicRange": "p5–p95: 16–103 (діапазон 87)",
+      "clipping": "тіні 1,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "7 899",
+      "noise": "4,35 σ",
+      "contrast": "0,116 RMS",
+      "dynamicRange": "p5–p95: 18–119 (діапазон 101)",
+      "clipping": "тіні 1,5% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "23.542548",
+    "ssim": "0.962711",
+    "processing_time_ms": 101,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark50.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "2 966",
+      "noise": "2,67 σ",
+      "contrast": "0,071 RMS",
+      "dynamicRange": "p5–p95: 11–73 (діапазон 62)",
+      "clipping": "тіні 2,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 268",
+      "noise": "3,21 σ",
+      "contrast": "0,085 RMS",
+      "dynamicRange": "p5–p95: 13–88 (діапазон 75)",
+      "clipping": "тіні 2% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.899413",
+    "ssim": "0.804177",
+    "processing_time_ms": 85,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark50.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "2 966",
+      "noise": "2,67 σ",
+      "contrast": "0,071 RMS",
+      "dynamicRange": "p5–p95: 11–73 (діапазон 62)",
+      "clipping": "тіні 2,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "3 038",
+      "noise": "2,72 σ",
+      "contrast": "0,068 RMS",
+      "dynamicRange": "p5–p95: 0–51 (діапазон 51)",
+      "clipping": "тіні 37,7% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.064825",
+    "ssim": "0.215229",
+    "processing_time_ms": 85,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark50.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "2 966",
+      "noise": "2,67 σ",
+      "contrast": "0,071 RMS",
+      "dynamicRange": "p5–p95: 11–73 (діапазон 62)",
+      "clipping": "тіні 2,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 968",
+      "noise": "2,67 σ",
+      "contrast": "0,071 RMS",
+      "dynamicRange": "p5–p95: 11–73 (діапазон 62)",
+      "clipping": "тіні 2,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "15.020937",
+    "ssim": "0.668753",
+    "processing_time_ms": 100,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark50.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "2 966",
+      "noise": "2,67 σ",
+      "contrast": "0,071 RMS",
+      "dynamicRange": "p5–p95: 11–73 (діапазон 62)",
+      "clipping": "тіні 2,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "3 786",
+      "noise": "3,05 σ",
+      "contrast": "0,079 RMS",
+      "dynamicRange": "p5–p95: 0–70 (діапазон 70)",
+      "clipping": "тіні 9,5% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.791610",
+    "ssim": "0.540099",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "CSIRO_ScienceImage_11631_Farmland__dark50.png",
+    "reference_image": "CSIRO_ScienceImage_11631_Farmland.png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "2 966",
+      "noise": "2,67 σ",
+      "contrast": "0,071 RMS",
+      "dynamicRange": "p5–p95: 11–73 (діапазон 62)",
+      "clipping": "тіні 2,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 028",
+      "noise": "3,12 σ",
+      "contrast": "0,083 RMS",
+      "dynamicRange": "p5–p95: 13–85 (діапазон 72)",
+      "clipping": "тіні 2% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.546870",
+    "ssim": "0.785948",
+    "processing_time_ms": 105,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "CSIRO_ScienceImage_11631_Farmland__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark30.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 265",
+      "noise": "1,15 σ",
+      "contrast": "0,108 RMS",
+      "dynamicRange": "p5–p95: 4–89 (діапазон 85)",
+      "clipping": "тіні 16% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "9 016",
+      "noise": "1,39 σ",
+      "contrast": "0,13 RMS",
+      "dynamicRange": "p5–p95: 4–106 (діапазон 102)",
+      "clipping": "тіні 9% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "29.693500",
+    "ssim": "0.969452",
+    "processing_time_ms": 91,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark30.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 265",
+      "noise": "1,15 σ",
+      "contrast": "0,108 RMS",
+      "dynamicRange": "p5–p95: 4–89 (діапазон 85)",
+      "clipping": "тіні 16% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "7 439",
+      "noise": "1,18 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 0–73 (діапазон 73)",
+      "clipping": "тіні 76,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "18.692622",
+    "ssim": "0.199054",
+    "processing_time_ms": 101,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark30.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 265",
+      "noise": "1,15 σ",
+      "contrast": "0,108 RMS",
+      "dynamicRange": "p5–p95: 4–89 (діапазон 85)",
+      "clipping": "тіні 16% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "6 180",
+      "noise": "1,15 σ",
+      "contrast": "0,107 RMS",
+      "dynamicRange": "p5–p95: 4–88 (діапазон 84)",
+      "clipping": "тіні 16% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "24.131913",
+    "ssim": "0.889731",
+    "processing_time_ms": 88,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark30.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 265",
+      "noise": "1,15 σ",
+      "contrast": "0,108 RMS",
+      "dynamicRange": "p5–p95: 4–89 (діапазон 85)",
+      "clipping": "тіні 16% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "7 860",
+      "noise": "1,23 σ",
+      "contrast": "0,116 RMS",
+      "dynamicRange": "p5–p95: 0–88 (діапазон 88)",
+      "clipping": "тіні 58,5% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "22.026617",
+    "ssim": "0.373411",
+    "processing_time_ms": 106,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark30.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "6 265",
+      "noise": "1,15 σ",
+      "contrast": "0,108 RMS",
+      "dynamicRange": "p5–p95: 4–89 (діапазон 85)",
+      "clipping": "тіні 16% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "8 512",
+      "noise": "1,36 σ",
+      "contrast": "0,126 RMS",
+      "dynamicRange": "p5–p95: 4–103 (діапазон 99)",
+      "clipping": "тіні 15,7% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "28.530736",
+    "ssim": "0.959563",
+    "processing_time_ms": 113,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark50.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 198",
+      "noise": "0,84 σ",
+      "contrast": "0,077 RMS",
+      "dynamicRange": "p5–p95: 3–63 (діапазон 60)",
+      "clipping": "тіні 32,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 603",
+      "noise": "1,02 σ",
+      "contrast": "0,093 RMS",
+      "dynamicRange": "p5–p95: 3–76 (діапазон 73)",
+      "clipping": "тіні 28,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "21.921166",
+    "ssim": "0.813263",
+    "processing_time_ms": 105,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark50.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 198",
+      "noise": "0,84 σ",
+      "contrast": "0,077 RMS",
+      "dynamicRange": "p5–p95: 3–63 (діапазон 60)",
+      "clipping": "тіні 32,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 594",
+      "noise": "0,7 σ",
+      "contrast": "0,054 RMS",
+      "dynamicRange": "p5–p95: 0–37 (діапазон 37)",
+      "clipping": "тіні 84,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.135894",
+    "ssim": "0.103431",
+    "processing_time_ms": 106,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark50.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 198",
+      "noise": "0,84 σ",
+      "contrast": "0,077 RMS",
+      "dynamicRange": "p5–p95: 3–63 (діапазон 60)",
+      "clipping": "тіні 32,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "3 155",
+      "noise": "0,84 σ",
+      "contrast": "0,077 RMS",
+      "dynamicRange": "p5–p95: 3–63 (діапазон 60)",
+      "clipping": "тіні 32,9% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "19.954358",
+    "ssim": "0.713210",
+    "processing_time_ms": 89,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark50.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 198",
+      "noise": "0,84 σ",
+      "contrast": "0,077 RMS",
+      "dynamicRange": "p5–p95: 3–63 (діапазон 60)",
+      "clipping": "тіні 32,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "3 723",
+      "noise": "0,85 σ",
+      "contrast": "0,077 RMS",
+      "dynamicRange": "p5–p95: 0–58 (діапазон 58)",
+      "clipping": "тіні 66,9% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "18.365747",
+    "ssim": "0.224144",
+    "processing_time_ms": 95,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Drone_Forest_(Unsplash)__dark50.png",
+    "reference_image": "Drone_Forest_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 198",
+      "noise": "0,84 σ",
+      "contrast": "0,077 RMS",
+      "dynamicRange": "p5–p95: 3–63 (діапазон 60)",
+      "clipping": "тіні 32,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "4 346",
+      "noise": "0,99 σ",
+      "contrast": "0,09 RMS",
+      "dynamicRange": "p5–p95: 3–73 (діапазон 70)",
+      "clipping": "тіні 31,7% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "21.574536",
+    "ssim": "0.800165",
+    "processing_time_ms": 106,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_Forest_(Unsplash)__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "18 444",
+      "noise": "5,56 σ",
+      "contrast": "0,142 RMS",
+      "dynamicRange": "p5–p95: 37–150 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "26 565",
+      "noise": "6,68 σ",
+      "contrast": "0,171 RMS",
+      "dynamicRange": "p5–p95: 44–179 (діапазон 135)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "20.671609",
+    "ssim": "0.970842",
+    "processing_time_ms": 98,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "18 444",
+      "noise": "5,56 σ",
+      "contrast": "0,142 RMS",
+      "dynamicRange": "p5–p95: 37–150 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "35 687",
+      "noise": "7,7 σ",
+      "contrast": "0,197 RMS",
+      "dynamicRange": "p5–p95: 2–158 (діапазон 156)",
+      "clipping": "тіні 8,3% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.505807",
+    "ssim": "0.815132",
+    "processing_time_ms": 89,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "18 444",
+      "noise": "5,56 σ",
+      "contrast": "0,142 RMS",
+      "dynamicRange": "p5–p95: 37–150 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "18 489",
+      "noise": "5,57 σ",
+      "contrast": "0,142 RMS",
+      "dynamicRange": "p5–p95: 38–150 (діапазон 112)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "15.574127",
+    "ssim": "0.894168",
+    "processing_time_ms": 90,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "18 444",
+      "noise": "5,56 σ",
+      "contrast": "0,142 RMS",
+      "dynamicRange": "p5–p95: 37–150 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "25 726",
+      "noise": "6,57 σ",
+      "contrast": "0,168 RMS",
+      "dynamicRange": "p5–p95: 28–161 (діапазон 133)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "15.970357",
+    "ssim": "0.916596",
+    "processing_time_ms": 86,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "contrast",
+    "auto_recommended_method": "contrast",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 25,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "18 444",
+      "noise": "5,56 σ",
+      "contrast": "0,142 RMS",
+      "dynamicRange": "p5–p95: 37–150 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "28 817",
+      "noise": "6,95 σ",
+      "contrast": "0,178 RMS",
+      "dynamicRange": "p5–p95: 14–155 (діапазон 141)",
+      "clipping": "тіні 1,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.201070",
+    "ssim": "0.862122",
+    "processing_time_ms": 95,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "9 406",
+      "noise": "3,98 σ",
+      "contrast": "0,102 RMS",
+      "dynamicRange": "p5–p95: 27–107 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "13 546",
+      "noise": "4,78 σ",
+      "contrast": "0,122 RMS",
+      "dynamicRange": "p5–p95: 32–128 (діапазон 96)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "12.801900",
+    "ssim": "0.789795",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "9 406",
+      "noise": "3,98 σ",
+      "contrast": "0,102 RMS",
+      "dynamicRange": "p5–p95: 27–107 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "15 772",
+      "noise": "5,2 σ",
+      "contrast": "0,132 RMS",
+      "dynamicRange": "p5–p95: 0–99 (діапазон 99)",
+      "clipping": "тіні 19,9% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "8.828391",
+    "ssim": "0.487160",
+    "processing_time_ms": 100,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "9 406",
+      "noise": "3,98 σ",
+      "contrast": "0,102 RMS",
+      "dynamicRange": "p5–p95: 27–107 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "9 434",
+      "noise": "3,99 σ",
+      "contrast": "0,102 RMS",
+      "dynamicRange": "p5–p95: 27–107 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.020798",
+    "ssim": "0.668861",
+    "processing_time_ms": 102,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "9 406",
+      "noise": "3,98 σ",
+      "contrast": "0,102 RMS",
+      "dynamicRange": "p5–p95: 27–107 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "13 122",
+      "noise": "4,71 σ",
+      "contrast": "0,12 RMS",
+      "dynamicRange": "p5–p95: 15–110 (діапазон 95)",
+      "clipping": "тіні 0,3% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "10.665464",
+    "ssim": "0.667911",
+    "processing_time_ms": 102,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Drone_view_of_a_city_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_a_city_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "9 406",
+      "noise": "3,98 σ",
+      "contrast": "0,102 RMS",
+      "dynamicRange": "p5–p95: 27–107 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "12 784",
+      "noise": "4,64 σ",
+      "contrast": "0,119 RMS",
+      "dynamicRange": "p5–p95: 31–124 (діапазон 93)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "12.445743",
+    "ssim": "0.769867",
+    "processing_time_ms": 108,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_a_city_(Unsplash)__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "7 614",
+      "noise": "1,76 σ",
+      "contrast": "0,152 RMS",
+      "dynamicRange": "p5–p95: 30–143 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "10 965",
+      "noise": "2,12 σ",
+      "contrast": "0,183 RMS",
+      "dynamicRange": "p5–p95: 36–172 (діапазон 136)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "21.573821",
+    "ssim": "0.973369",
+    "processing_time_ms": 104,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "7 614",
+      "noise": "1,76 σ",
+      "contrast": "0,152 RMS",
+      "dynamicRange": "p5–p95: 30–143 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "14 020",
+      "noise": "2,33 σ",
+      "contrast": "0,207 RMS",
+      "dynamicRange": "p5–p95: 0–149 (діапазон 149)",
+      "clipping": "тіні 15,6% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.672203",
+    "ssim": "0.683253",
+    "processing_time_ms": 88,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "7 614",
+      "noise": "1,76 σ",
+      "contrast": "0,152 RMS",
+      "dynamicRange": "p5–p95: 30–143 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "7 599",
+      "noise": "1,77 σ",
+      "contrast": "0,153 RMS",
+      "dynamicRange": "p5–p95: 30–144 (діапазон 114)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.222844",
+    "ssim": "0.902473",
+    "processing_time_ms": 125,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "7 614",
+      "noise": "1,76 σ",
+      "contrast": "0,152 RMS",
+      "dynamicRange": "p5–p95: 30–143 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "10 576",
+      "noise": "2,09 σ",
+      "contrast": "0,18 RMS",
+      "dynamicRange": "p5–p95: 19–153 (діапазон 134)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.472157",
+    "ssim": "0.890341",
+    "processing_time_ms": 91,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark30.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "7 614",
+      "noise": "1,76 σ",
+      "contrast": "0,152 RMS",
+      "dynamicRange": "p5–p95: 30–143 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "10 364",
+      "noise": "2,06 σ",
+      "contrast": "0,178 RMS",
+      "dynamicRange": "p5–p95: 35–167 (діапазон 132)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "20.398710",
+    "ssim": "0.964863",
+    "processing_time_ms": 95,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 886",
+      "noise": "1,28 σ",
+      "contrast": "0,109 RMS",
+      "dynamicRange": "p5–p95: 21–102 (діапазон 81)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "5 597",
+      "noise": "1,54 σ",
+      "contrast": "0,131 RMS",
+      "dynamicRange": "p5–p95: 25–123 (діапазон 98)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.712604",
+    "ssim": "0.814496",
+    "processing_time_ms": 101,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 886",
+      "noise": "1,28 σ",
+      "contrast": "0,109 RMS",
+      "dynamicRange": "p5–p95: 21–102 (діапазон 81)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "6 329",
+      "noise": "1,52 σ",
+      "contrast": "0,135 RMS",
+      "dynamicRange": "p5–p95: 0–92 (діапазон 92)",
+      "clipping": "тіні 30,5% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "9.427609",
+    "ssim": "0.381089",
+    "processing_time_ms": 108,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 886",
+      "noise": "1,28 σ",
+      "contrast": "0,109 RMS",
+      "dynamicRange": "p5–p95: 21–102 (діапазон 81)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "3 880",
+      "noise": "1,29 σ",
+      "contrast": "0,109 RMS",
+      "dynamicRange": "p5–p95: 21–103 (діапазон 82)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.823353",
+    "ssim": "0.704246",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 886",
+      "noise": "1,28 σ",
+      "contrast": "0,109 RMS",
+      "dynamicRange": "p5–p95: 21–102 (діапазон 81)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "5 375",
+      "noise": "1,52 σ",
+      "contrast": "0,129 RMS",
+      "dynamicRange": "p5–p95: 9–105 (діапазон 96)",
+      "clipping": "тіні 1,3% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.388223",
+    "ssim": "0.641039",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Drone_view_of_highway_(Unsplash)__dark50.png",
+    "reference_image": "Drone_view_of_highway_(Unsplash).png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "3 886",
+      "noise": "1,28 σ",
+      "contrast": "0,109 RMS",
+      "dynamicRange": "p5–p95: 21–102 (діапазон 81)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "5 283",
+      "noise": "1,5 σ",
+      "contrast": "0,127 RMS",
+      "dynamicRange": "p5–p95: 25–119 (діапазон 94)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.357258",
+    "ssim": "0.797106",
+    "processing_time_ms": 92,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Drone_view_of_highway_(Unsplash)__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark30.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 738",
+      "noise": "0,78 σ",
+      "contrast": "0,124 RMS",
+      "dynamicRange": "p5–p95: 42–153 (діапазон 111)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 504",
+      "noise": "0,96 σ",
+      "contrast": "0,148 RMS",
+      "dynamicRange": "p5–p95: 50–184 (діапазон 134)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "21.531968",
+    "ssim": "0.973860",
+    "processing_time_ms": 88,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark30.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 738",
+      "noise": "0,78 σ",
+      "contrast": "0,124 RMS",
+      "dynamicRange": "p5–p95: 42–153 (діапазон 111)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "3 199",
+      "noise": "1,07 σ",
+      "contrast": "0,167 RMS",
+      "dynamicRange": "p5–p95: 14–163 (діапазон 149)",
+      "clipping": "тіні 1,4% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.641894",
+    "ssim": "0.740700",
+    "processing_time_ms": 92,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark30.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 738",
+      "noise": "0,78 σ",
+      "contrast": "0,124 RMS",
+      "dynamicRange": "p5–p95: 42–153 (діапазон 111)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 743",
+      "noise": "0,79 σ",
+      "contrast": "0,124 RMS",
+      "dynamicRange": "p5–p95: 41–154 (діапазон 113)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.310279",
+    "ssim": "0.889353",
+    "processing_time_ms": 89,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark30.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 738",
+      "noise": "0,78 σ",
+      "contrast": "0,124 RMS",
+      "dynamicRange": "p5–p95: 42–153 (діапазон 111)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 416",
+      "noise": "0,96 σ",
+      "contrast": "0,146 RMS",
+      "dynamicRange": "p5–p95: 32–165 (діапазон 133)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.437523",
+    "ssim": "0.887605",
+    "processing_time_ms": 104,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark30.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "1 738",
+      "noise": "0,78 σ",
+      "contrast": "0,124 RMS",
+      "dynamicRange": "p5–p95: 42–153 (діапазон 111)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "2 364",
+      "noise": "0,94 σ",
+      "contrast": "0,144 RMS",
+      "dynamicRange": "p5–p95: 48–179 (діапазон 131)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "20.357630",
+    "ssim": "0.965457",
+    "processing_time_ms": 107,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark50.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "887",
+      "noise": "0,6 σ",
+      "contrast": "0,088 RMS",
+      "dynamicRange": "p5–p95: 30–110 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 278",
+      "noise": "0,75 σ",
+      "contrast": "0,106 RMS",
+      "dynamicRange": "p5–p95: 35–131 (діапазон 96)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.671897",
+    "ssim": "0.819704",
+    "processing_time_ms": 102,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark50.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "887",
+      "noise": "0,6 σ",
+      "contrast": "0,088 RMS",
+      "dynamicRange": "p5–p95: 30–110 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 464",
+      "noise": "0,77 σ",
+      "contrast": "0,113 RMS",
+      "dynamicRange": "p5–p95: 2–102 (діапазон 100)",
+      "clipping": "тіні 9,4% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "9.266988",
+    "ssim": "0.422085",
+    "processing_time_ms": 88,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark50.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "887",
+      "noise": "0,6 σ",
+      "contrast": "0,088 RMS",
+      "dynamicRange": "p5–p95: 30–110 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "889",
+      "noise": "0,61 σ",
+      "contrast": "0,089 RMS",
+      "dynamicRange": "p5–p95: 29–110 (діапазон 81)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.845178",
+    "ssim": "0.697253",
+    "processing_time_ms": 87,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark50.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "887",
+      "noise": "0,6 σ",
+      "contrast": "0,088 RMS",
+      "dynamicRange": "p5–p95: 30–110 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 222",
+      "noise": "0,75 σ",
+      "contrast": "0,104 RMS",
+      "dynamicRange": "p5–p95: 19–113 (діапазон 94)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.327241",
+    "ssim": "0.653164",
+    "processing_time_ms": 90,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Highways_roadways_aerial_photography__dark50.png",
+    "reference_image": "Highways_roadways_aerial_photography.png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "887",
+      "noise": "0,6 σ",
+      "contrast": "0,088 RMS",
+      "dynamicRange": "p5–p95: 30–110 (діапазон 80)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "1 207",
+      "noise": "0,73 σ",
+      "contrast": "0,103 RMS",
+      "dynamicRange": "p5–p95: 34–127 (діапазон 93)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.315941",
+    "ssim": "0.802999",
+    "processing_time_ms": 96,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Highways_roadways_aerial_photography__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "106",
+      "noise": "0,46 σ",
+      "contrast": "0,118 RMS",
+      "dynamicRange": "p5–p95: 29–111 (діапазон 82)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "154",
+      "noise": "0,57 σ",
+      "contrast": "0,141 RMS",
+      "dynamicRange": "p5–p95: 35–133 (діапазон 98)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "22.249805",
+    "ssim": "0.979470",
+    "processing_time_ms": 100,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "106",
+      "noise": "0,46 σ",
+      "contrast": "0,118 RMS",
+      "dynamicRange": "p5–p95: 29–111 (діапазон 82)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "168",
+      "noise": "0,59 σ",
+      "contrast": "0,157 RMS",
+      "dynamicRange": "p5–p95: 0–104 (діапазон 104)",
+      "clipping": "тіні 11% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.700522",
+    "ssim": "0.661820",
+    "processing_time_ms": 105,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "106",
+      "noise": "0,46 σ",
+      "contrast": "0,118 RMS",
+      "dynamicRange": "p5–p95: 29–111 (діапазон 82)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "107",
+      "noise": "0,48 σ",
+      "contrast": "0,118 RMS",
+      "dynamicRange": "p5–p95: 29–111 (діапазон 82)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "17.007746",
+    "ssim": "0.931627",
+    "processing_time_ms": 101,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "106",
+      "noise": "0,46 σ",
+      "contrast": "0,118 RMS",
+      "dynamicRange": "p5–p95: 29–111 (діапазон 82)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "149",
+      "noise": "0,55 σ",
+      "contrast": "0,139 RMS",
+      "dynamicRange": "p5–p95: 18–114 (діапазон 96)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.855129",
+    "ssim": "0.890016",
+    "processing_time_ms": 100,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "106",
+      "noise": "0,46 σ",
+      "contrast": "0,118 RMS",
+      "dynamicRange": "p5–p95: 29–111 (діапазон 82)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "145",
+      "noise": "0,55 σ",
+      "contrast": "0,137 RMS",
+      "dynamicRange": "p5–p95: 34–129 (діапазон 95)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "21.054838",
+    "ssim": "0.973587",
+    "processing_time_ms": 93,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "55,2",
+      "noise": "0,36 σ",
+      "contrast": "0,084 RMS",
+      "dynamicRange": "p5–p95: 21–79 (діапазон 58)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "80,2",
+      "noise": "0,45 σ",
+      "contrast": "0,101 RMS",
+      "dynamicRange": "p5–p95: 25–95 (діапазон 70)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.406805",
+    "ssim": "0.865454",
+    "processing_time_ms": 108,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "55,2",
+      "noise": "0,36 σ",
+      "contrast": "0,084 RMS",
+      "dynamicRange": "p5–p95: 21–79 (діапазон 58)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "57,5",
+      "noise": "0,37 σ",
+      "contrast": "0,1 RMS",
+      "dynamicRange": "p5–p95: 0–60 (діапазон 60)",
+      "clipping": "тіні 37,5% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "9.670886",
+    "ssim": "0.367614",
+    "processing_time_ms": 89,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "55,2",
+      "noise": "0,36 σ",
+      "contrast": "0,084 RMS",
+      "dynamicRange": "p5–p95: 21–79 (діапазон 58)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "56,1",
+      "noise": "0,38 σ",
+      "contrast": "0,084 RMS",
+      "dynamicRange": "p5–p95: 21–79 (діапазон 58)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "12.558570",
+    "ssim": "0.783006",
+    "processing_time_ms": 100,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "55,2",
+      "noise": "0,36 σ",
+      "contrast": "0,084 RMS",
+      "dynamicRange": "p5–p95: 21–79 (діапазон 58)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "78,5",
+      "noise": "0,45 σ",
+      "contrast": "0,099 RMS",
+      "dynamicRange": "p5–p95: 8–77 (діапазон 69)",
+      "clipping": "тіні 1,8% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.907844",
+    "ssim": "0.674586",
+    "processing_time_ms": 89,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50.png",
+    "reference_image": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k).png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "55,2",
+      "noise": "0,36 σ",
+      "contrast": "0,084 RMS",
+      "dynamicRange": "p5–p95: 21–79 (діапазон 58)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "75,9",
+      "noise": "0,44 σ",
+      "contrast": "0,098 RMS",
+      "dynamicRange": "p5–p95: 24–92 (діапазон 68)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.057290",
+    "ssim": "0.852920",
+    "processing_time_ms": 107,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Rural_Roads_From_Above_(Unsplash_8XVhIdy9y7k)__dark50__cfg-auto.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark30.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark30",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "16 964",
+      "noise": "2,42 σ",
+      "contrast": "0,153 RMS",
+      "dynamicRange": "p5–p95: 13–143 (діапазон 130)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "24 430",
+      "noise": "2,91 σ",
+      "contrast": "0,184 RMS",
+      "dynamicRange": "p5–p95: 15–171 (діапазон 156)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "23.960656",
+    "ssim": "0.970970",
+    "processing_time_ms": 90,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark30__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark30.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark30",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "16 964",
+      "noise": "2,42 σ",
+      "contrast": "0,153 RMS",
+      "dynamicRange": "p5–p95: 13–143 (діапазон 130)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "28 606",
+      "noise": "2,82 σ",
+      "contrast": "0,189 RMS",
+      "dynamicRange": "p5–p95: 0–149 (діапазон 149)",
+      "clipping": "тіні 41,3% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.583541",
+    "ssim": "0.476536",
+    "processing_time_ms": 101,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark30__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark30.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark30",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "16 964",
+      "noise": "2,42 σ",
+      "contrast": "0,153 RMS",
+      "dynamicRange": "p5–p95: 13–143 (діапазон 130)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "16 824",
+      "noise": "2,41 σ",
+      "contrast": "0,154 RMS",
+      "dynamicRange": "p5–p95: 13–143 (діапазон 130)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "18.793840",
+    "ssim": "0.882218",
+    "processing_time_ms": 109,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark30__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark30.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark30",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "16 964",
+      "noise": "2,42 σ",
+      "contrast": "0,153 RMS",
+      "dynamicRange": "p5–p95: 13–143 (діапазон 130)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "23 362",
+      "noise": "2,81 σ",
+      "contrast": "0,179 RMS",
+      "dynamicRange": "p5–p95: 2–153 (діапазон 151)",
+      "clipping": "тіні 10% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "18.108612",
+    "ssim": "0.787827",
+    "processing_time_ms": 97,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark30__cfg-balanced.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark30.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark30",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "16 964",
+      "noise": "2,42 σ",
+      "contrast": "0,153 RMS",
+      "dynamicRange": "p5–p95: 13–143 (діапазон 130)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "23 082",
+      "noise": "2,83 σ",
+      "contrast": "0,179 RMS",
+      "dynamicRange": "p5–p95: 15–167 (діапазон 152)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "22.792550",
+    "ssim": "0.961597",
+    "processing_time_ms": 117,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark30__cfg-auto.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark50.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark50",
+    "config_id": "brightness30",
+    "ui_method": "brightness",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 30,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "8 654",
+      "noise": "1,75 σ",
+      "contrast": "0,11 RMS",
+      "dynamicRange": "p5–p95: 9–102 (діапазон 93)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "12 462",
+      "noise": "2,1 σ",
+      "contrast": "0,132 RMS",
+      "dynamicRange": "p5–p95: 11–122 (діапазон 111)",
+      "clipping": "тіні 0% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "16.123942",
+    "ssim": "0.797873",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark50__cfg-brightness30.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark50.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark50",
+    "config_id": "contrast40",
+    "ui_method": "contrast",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 40,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "8 654",
+      "noise": "1,75 σ",
+      "contrast": "0,11 RMS",
+      "dynamicRange": "p5–p95: 9–102 (діапазон 93)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "11 740",
+      "noise": "1,7 σ",
+      "contrast": "0,118 RMS",
+      "dynamicRange": "p5–p95: 0–92 (діапазон 92)",
+      "clipping": "тіні 60,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "11.232860",
+    "ssim": "0.222301",
+    "processing_time_ms": 103,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark50__cfg-contrast40.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark50.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark50",
+    "config_id": "saturation30",
+    "ui_method": "saturation",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 0,
+      "contrast": 0,
+      "saturation": 30,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "8 654",
+      "noise": "1,75 σ",
+      "contrast": "0,11 RMS",
+      "dynamicRange": "p5–p95: 9–102 (діапазон 93)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "8 587",
+      "noise": "1,75 σ",
+      "contrast": "0,11 RMS",
+      "dynamicRange": "p5–p95: 9–102 (діапазон 93)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "14.313287",
+    "ssim": "0.670122",
+    "processing_time_ms": 104,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark50__cfg-saturation30.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark50.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark50",
+    "config_id": "balanced",
+    "ui_method": "balanced",
+    "auto_recommended_method": "",
+    "resolved_params": {
+      "brightness": 8,
+      "contrast": 12,
+      "saturation": 8,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "8 654",
+      "noise": "1,75 σ",
+      "contrast": "0,11 RMS",
+      "dynamicRange": "p5–p95: 9–102 (діапазон 93)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "11 759",
+      "noise": "1,99 σ",
+      "contrast": "0,126 RMS",
+      "dynamicRange": "p5–p95: 0–105 (діапазон 105)",
+      "clipping": "тіні 21,7% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "13.416947",
+    "ssim": "0.505794",
+    "processing_time_ms": 91,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark50__cfg-balanced.png"
+  },
+  {
+    "source_image": "Seattle_Downtown_Aerial,_May_2024__dark50.png",
+    "reference_image": "Seattle_Downtown_Aerial,_May_2024.png",
+    "degradation": "dark50",
+    "config_id": "auto",
+    "ui_method": "brightness",
+    "auto_recommended_method": "brightness",
+    "resolved_params": {
+      "brightness": 25,
+      "contrast": 0,
+      "saturation": 0,
+      "sharpness": 0
+    },
+    "original_metrics": {
+      "sharpness": "8 654",
+      "noise": "1,75 σ",
+      "contrast": "0,11 RMS",
+      "dynamicRange": "p5–p95: 9–102 (діапазон 93)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "processed_metrics": {
+      "sharpness": "11 766",
+      "noise": "2,04 σ",
+      "contrast": "0,128 RMS",
+      "dynamicRange": "p5–p95: 10–119 (діапазон 109)",
+      "clipping": "тіні 0,1% · світла 0%",
+      "resolution": "1024 × 1024 px · 1 048 576 пкс"
+    },
+    "psnr_db": "15.771209",
+    "ssim": "0.779334",
+    "processing_time_ms": 97,
+    "engine_duration_ms": null,
+    "status": "ok",
+    "error": "",
+    "export_file": "Seattle_Downtown_Aerial,_May_2024__dark50__cfg-auto.png"
+  }
+]

@@ -1,0 +1,4 @@
+method,psnr_mean,psnr_std,psnr_n,ssim_mean,ssim_std,ssim_n,delta_psnr_mean,delta_psnr_std,delta_psnr_n,delta_ssim_mean,delta_ssim_std,delta_ssim_n
+ai-upscale-x4,25.689246,5.554271,10,0.649637,0.153520,10,,,,,,
+bicubic-x4,27.134334,6.364855,10,0.660905,0.174829,10,,,,,,
+ai_minus_bicubic,,,,,,,-1.445088,1.288293,10,-0.011267,0.040807,10

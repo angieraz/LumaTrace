@@ -1,0 +1,968 @@
+{
+  "env": {
+    "cpus": 8,
+    "model": "AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx",
+    "totalMemGB": 14.94,
+    "freeMemGBStart": 3.14,
+    "platform": "win32",
+    "arch": "x64",
+    "node": "v20.19.0",
+    "date": "2026-12-08T15:17:39.365Z",
+    "ort": "1.31.1",
+    "modelId": "nafnet-gopro-w32",
+    "modelSha256": "4edd6e10a26559920be49f9ff6830ef4a519bc452bf89dec0cda58aa3b497936",
+    "productionHardMaxPixels": 147456,
+    "researchMaxPixels": 1048576
+  },
+  "init": {
+    "wallMs": 3802.4,
+    "sessionCreateMs": 3572.8562,
+    "sha256": "4edd6e10a26559920be49f9ff6830ef4a519bc452bf89dec0cda58aa3b497936",
+    "memBefore": {
+      "label": "before-init",
+      "rssMB": 33.6,
+      "heapUsedMB": 4.6,
+      "externalMB": 1.9,
+      "arrayBuffersMB": 0,
+      "freeMemGB": 3.14
+    },
+    "memAfter": {
+      "label": "after-init",
+      "rssMB": 313.9,
+      "heapUsedMB": 4.9,
+      "externalMB": 1.9,
+      "arrayBuffersMB": 0,
+      "freeMemGB": 2.84
+    },
+    "deltaRssMB": 280.3
+  },
+  "square": [
+    {
+      "name": "synth_motion_256",
+      "category": "square",
+      "width": 256,
+      "height": 256,
+      "pixels": 65536,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "warning",
+      "clipPct": 0.15818277994791669,
+      "maxAbs": 1.255561351776123,
+      "preprocessMs": 7.8781999999996515,
+      "inferenceMs": 4987.179900000001,
+      "postprocessMs": 55.24750000000131,
+      "durationMsMeta": 5041.4983999999995,
+      "totalWallMs": 5055.2,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 17.5,
+      "memBefore": {
+        "label": "before:synth_motion_256",
+        "rssMB": 336.1,
+        "heapUsedMB": 5.6,
+        "externalMB": 2.4,
+        "arrayBuffersMB": 0.5,
+        "freeMemGB": 2.83
+      },
+      "memAfter": {
+        "label": "after:synth_motion_256",
+        "rssMB": 326.2,
+        "heapUsedMB": 4,
+        "externalMB": 2.6,
+        "arrayBuffersMB": 0.8,
+        "freeMemGB": 2.82
+      },
+      "deltaRssMB": -9.9,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=warning"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "synth_motion_384",
+      "category": "square",
+      "width": 384,
+      "height": 384,
+      "pixels": 147456,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "warning",
+      "clipPct": 1.305474175347222,
+      "maxAbs": 1.8905256986618042,
+      "preprocessMs": 9.101300000000265,
+      "inferenceMs": 7488.369199999999,
+      "postprocessMs": 74.36100000000079,
+      "durationMsMeta": 7553.2647,
+      "totalWallMs": 7573.7,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 39.4,
+      "memBefore": {
+        "label": "before:synth_motion_384",
+        "rssMB": 328.8,
+        "heapUsedMB": 4.8,
+        "externalMB": 3.7,
+        "arrayBuffersMB": 1.9,
+        "freeMemGB": 2.8
+      },
+      "memAfter": {
+        "label": "after:synth_motion_384",
+        "rssMB": 425,
+        "heapUsedMB": 4.8,
+        "externalMB": 4.9,
+        "arrayBuffersMB": 3,
+        "freeMemGB": 2.71
+      },
+      "deltaRssMB": 96.2,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=warning"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "synth_motion_512",
+      "category": "square",
+      "width": 512,
+      "height": 512,
+      "pixels": 262144,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "warning",
+      "clipPct": 0.34929911295572913,
+      "maxAbs": 1.5027658939361572,
+      "preprocessMs": 2.346799999999348,
+      "inferenceMs": 21220.9287,
+      "postprocessMs": 27.78740000000107,
+      "durationMsMeta": 21239.867900000005,
+      "totalWallMs": 21253.8,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 70,
+      "memBefore": {
+        "label": "before:synth_motion_512",
+        "rssMB": 425.9,
+        "heapUsedMB": 5,
+        "externalMB": 5.7,
+        "arrayBuffersMB": 4.4,
+        "freeMemGB": 2.7
+      },
+      "memAfter": {
+        "label": "after:synth_motion_512",
+        "rssMB": 538.1,
+        "heapUsedMB": 4.2,
+        "externalMB": 7.7,
+        "arrayBuffersMB": 6.4,
+        "freeMemGB": 2.64
+      },
+      "deltaRssMB": 112.2,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=warning"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "synth_motion_640",
+      "category": "square",
+      "width": 640,
+      "height": 640,
+      "pixels": 409600,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "accepted",
+      "clipPct": 0.00008138020833333334,
+      "maxAbs": 0.9751185178756714,
+      "preprocessMs": 4.674400000003516,
+      "inferenceMs": 18690.460699999996,
+      "postprocessMs": 46.76140000000305,
+      "durationMsMeta": 18721.729099999997,
+      "totalWallMs": 18744.2,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 109.4,
+      "memBefore": {
+        "label": "before:synth_motion_640",
+        "rssMB": 539.9,
+        "heapUsedMB": 4.8,
+        "externalMB": 8.9,
+        "arrayBuffersMB": 8.6,
+        "freeMemGB": 2.62
+      },
+      "memAfter": {
+        "label": "after:synth_motion_640",
+        "rssMB": 665.1,
+        "heapUsedMB": 4.8,
+        "externalMB": 12,
+        "arrayBuffersMB": 11.7,
+        "freeMemGB": 2.47
+      },
+      "deltaRssMB": 125.2,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=accepted"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "synth_motion_768",
+      "category": "square",
+      "width": 768,
+      "height": 768,
+      "pixels": 589824,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "accepted",
+      "clipPct": 0.00016954210069444444,
+      "maxAbs": 1.0236645936965942,
+      "preprocessMs": 8.430099999997765,
+      "inferenceMs": 45633.9884,
+      "postprocessMs": 88.08529999999155,
+      "durationMsMeta": 45701.494999999995,
+      "totalWallMs": 45736.3,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 157.5,
+      "memBefore": {
+        "label": "before:synth_motion_768",
+        "rssMB": 667.9,
+        "heapUsedMB": 4.6,
+        "externalMB": 13.4,
+        "arrayBuffersMB": 14.6,
+        "freeMemGB": 2.47
+      },
+      "memAfter": {
+        "label": "after:synth_motion_768",
+        "rssMB": 880.3,
+        "heapUsedMB": 4.6,
+        "externalMB": 17.9,
+        "arrayBuffersMB": 16.6,
+        "freeMemGB": 2.36
+      },
+      "deltaRssMB": 212.4,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=accepted"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "synth_motion_1024",
+      "category": "square",
+      "width": 1024,
+      "height": 1024,
+      "pixels": 1048576,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "accepted",
+      "clipPct": 0,
+      "maxAbs": 0.830700695514679,
+      "preprocessMs": 16.71950000000652,
+      "inferenceMs": 109355.78399999999,
+      "postprocessMs": 136.94519999998738,
+      "durationMsMeta": 109458.78730000001,
+      "totalWallMs": 109518.2,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 280,
+      "memBefore": {
+        "label": "before:synth_motion_1024",
+        "rssMB": 801.1,
+        "heapUsedMB": 5,
+        "externalMB": 21.4,
+        "arrayBuffersMB": 19.3,
+        "freeMemGB": 2.43
+      },
+      "memAfter": {
+        "label": "after:synth_motion_1024",
+        "rssMB": 965.2,
+        "heapUsedMB": 4.2,
+        "externalMB": 29.4,
+        "arrayBuffersMB": 27.3,
+        "freeMemGB": 2.5
+      },
+      "deltaRssMB": 164.1,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=accepted"
+        ]
+      },
+      "workerStable": true
+    }
+  ],
+  "aspect": [
+    {
+      "name": "synth_640x480",
+      "category": "aspect",
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "warning",
+      "clipPct": 0.40256076388888884,
+      "maxAbs": 1.5745491981506348,
+      "preprocessMs": 3.4887000000162516,
+      "inferenceMs": 13218.918800000014,
+      "postprocessMs": 36.515400000003865,
+      "durationMsMeta": 13245.02800000002,
+      "totalWallMs": 13261.2,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 82,
+      "memBefore": {
+        "label": "before:synth_640x480",
+        "rssMB": 949.8,
+        "heapUsedMB": 4.4,
+        "externalMB": 23.7,
+        "arrayBuffersMB": 21.6,
+        "freeMemGB": 2.52
+      },
+      "memAfter": {
+        "label": "after:synth_640x480",
+        "rssMB": 962.8,
+        "heapUsedMB": 4.4,
+        "externalMB": 26.1,
+        "arrayBuffersMB": 23.9,
+        "freeMemGB": 2.53
+      },
+      "deltaRssMB": 13,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=warning"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "synth_800x600",
+      "category": "aspect",
+      "width": 800,
+      "height": 600,
+      "pixels": 480000,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "accepted",
+      "clipPct": 0.0004166666666666667,
+      "maxAbs": 1.0752345323562622,
+      "preprocessMs": 10.916100000002189,
+      "inferenceMs": 19905.430399999983,
+      "postprocessMs": 90.99109999998473,
+      "durationMsMeta": 19975.28289999999,
+      "totalWallMs": 20010.5,
+      "padding": {
+        "padH": 8,
+        "padW": 0
+      },
+      "estimateMB": 129.9,
+      "memBefore": {
+        "label": "before:synth_800x600",
+        "rssMB": 964.3,
+        "heapUsedMB": 4.6,
+        "externalMB": 27.4,
+        "arrayBuffersMB": 26.4,
+        "freeMemGB": 2.51
+      },
+      "memAfter": {
+        "label": "after:synth_800x600",
+        "rssMB": 988.6,
+        "heapUsedMB": 4.6,
+        "externalMB": 31,
+        "arrayBuffersMB": 28.9,
+        "freeMemGB": 2.36
+      },
+      "deltaRssMB": 24.3,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=accepted"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "synth_1024x768",
+      "category": "aspect",
+      "width": 1024,
+      "height": 768,
+      "pixels": 786432,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "accepted",
+      "clipPct": 0.00016954210069444444,
+      "maxAbs": 1.0597270727157593,
+      "preprocessMs": 12.743900000001304,
+      "inferenceMs": 78734.21870000003,
+      "postprocessMs": 137.79820000001928,
+      "durationMsMeta": 78844.15709999998,
+      "totalWallMs": 78890.3,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 210,
+      "memBefore": {
+        "label": "before:synth_1024x768",
+        "rssMB": 992.4,
+        "heapUsedMB": 5,
+        "externalMB": 33.4,
+        "arrayBuffersMB": 33.1,
+        "freeMemGB": 2.34
+      },
+      "memAfter": {
+        "label": "after:synth_1024x768",
+        "rssMB": 1131.4,
+        "heapUsedMB": 4.2,
+        "externalMB": 39.4,
+        "arrayBuffersMB": 37.3,
+        "freeMemGB": 1.75
+      },
+      "deltaRssMB": 139,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=accepted"
+        ]
+      },
+      "workerStable": true
+    }
+  ],
+  "qualityNative": [
+    {
+      "name": "realish_img104_shake",
+      "category": "quality-native",
+      "width": 256,
+      "height": 256,
+      "pixels": 65536,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "accepted",
+      "clipPct": 1.0615030924479165,
+      "maxAbs": 0.9826189875602722,
+      "preprocessMs": 0.717000000004191,
+      "inferenceMs": 5415.971099999966,
+      "postprocessMs": 9.261500000022352,
+      "durationMsMeta": 5423.564599999983,
+      "totalWallMs": 5427.3,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 17.5,
+      "memBefore": {
+        "label": "before:realish_img104_shake",
+        "rssMB": 1124.7,
+        "heapUsedMB": 4.9,
+        "externalMB": 40.4,
+        "arrayBuffersMB": 35.3,
+        "freeMemGB": 1.74
+      },
+      "memAfter": {
+        "label": "after:realish_img104_shake",
+        "rssMB": 1125.7,
+        "heapUsedMB": 4.9,
+        "externalMB": 34.9,
+        "arrayBuffersMB": 35.8,
+        "freeMemGB": 1.92
+      },
+      "deltaRssMB": 1,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=accepted"
+        ]
+      },
+      "workerStable": true,
+      "expect": "accept",
+      "expectMet": true
+    },
+    {
+      "name": "photo_img1_motion",
+      "category": "quality-native",
+      "width": 256,
+      "height": 256,
+      "pixels": 65536,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "accepted",
+      "clipPct": 0.049845377604166664,
+      "maxAbs": 0.999681830406189,
+      "preprocessMs": 1.175699999963399,
+      "inferenceMs": 6903.169600000023,
+      "postprocessMs": 8.462699999974575,
+      "durationMsMeta": 6910.303100000019,
+      "totalWallMs": 6913.8,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 17.5,
+      "memBefore": {
+        "label": "before:photo_img1_motion",
+        "rssMB": 1126.4,
+        "heapUsedMB": 4.9,
+        "externalMB": 35.9,
+        "arrayBuffersMB": 36.8,
+        "freeMemGB": 1.92
+      },
+      "memAfter": {
+        "label": "after:photo_img1_motion",
+        "rssMB": 1128.5,
+        "heapUsedMB": 5,
+        "externalMB": 36.4,
+        "arrayBuffersMB": 37.3,
+        "freeMemGB": 1.85
+      },
+      "deltaRssMB": 2.1,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=accepted"
+        ]
+      },
+      "workerStable": true,
+      "expect": "accept",
+      "expectMet": true
+    },
+    {
+      "name": "real_img0_as_is",
+      "category": "quality-native",
+      "width": 256,
+      "height": 256,
+      "pixels": 65536,
+      "ok": false,
+      "errorCode": "NAFNET_QUALITY_REJECTED",
+      "gateDecision": "rejected",
+      "clipPct": 97.92582194010416,
+      "maxAbs": 124.35824584960938,
+      "preprocessMs": 1.32929999998305,
+      "inferenceMs": 5422.674400000018,
+      "postprocessMs": 6.808699999994133,
+      "durationMsMeta": 5430.881700000027,
+      "totalWallMs": 5432.2,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 17.5,
+      "memBefore": {
+        "label": "before:real_img0_as_is",
+        "rssMB": 1129.2,
+        "heapUsedMB": 5,
+        "externalMB": 37.4,
+        "arrayBuffersMB": 38.3,
+        "freeMemGB": 1.85
+      },
+      "memAfter": {
+        "label": "after:real_img0_as_is",
+        "rssMB": 1111.6,
+        "heapUsedMB": 5,
+        "externalMB": 37.6,
+        "arrayBuffersMB": 35.3,
+        "freeMemGB": 1.87
+      },
+      "deltaRssMB": -17.6,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "ok=false code=NAFNET_QUALITY_REJECTED",
+          "image_null_ok",
+          "gate=rejected"
+        ]
+      },
+      "workerStable": true,
+      "expect": "reject",
+      "expectMet": true
+    },
+    {
+      "name": "real_img13_as_is",
+      "category": "quality-native",
+      "width": 256,
+      "height": 256,
+      "pixels": 65536,
+      "ok": false,
+      "errorCode": "NAFNET_QUALITY_REJECTED",
+      "gateDecision": "rejected",
+      "clipPct": 95.30181884765625,
+      "maxAbs": 46.8928108215332,
+      "preprocessMs": 0.8119000000297092,
+      "inferenceMs": 5947.030599999998,
+      "postprocessMs": 9.991899999964517,
+      "durationMsMeta": 5957.9452000000165,
+      "totalWallMs": 5958.8,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 17.5,
+      "memBefore": {
+        "label": "before:real_img13_as_is",
+        "rssMB": 1111.6,
+        "heapUsedMB": 5,
+        "externalMB": 38.6,
+        "arrayBuffersMB": 36.3,
+        "freeMemGB": 1.87
+      },
+      "memAfter": {
+        "label": "after:real_img13_as_is",
+        "rssMB": 1112.7,
+        "heapUsedMB": 5,
+        "externalMB": 38.9,
+        "arrayBuffersMB": 36.8,
+        "freeMemGB": 1.91
+      },
+      "deltaRssMB": 1.1,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "ok=false code=NAFNET_QUALITY_REJECTED",
+          "image_null_ok",
+          "gate=rejected"
+        ]
+      },
+      "workerStable": true,
+      "expect": "reject",
+      "expectMet": true
+    },
+    {
+      "name": "perf_512",
+      "category": "quality-native",
+      "width": 512,
+      "height": 512,
+      "pixels": 262144,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "accepted",
+      "clipPct": 0,
+      "maxAbs": 0.7554474472999573,
+      "preprocessMs": 3.650900000007823,
+      "inferenceMs": 23370.50020000001,
+      "postprocessMs": 38.10910000000149,
+      "durationMsMeta": 23399.70410000003,
+      "totalWallMs": 23415,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 70,
+      "memBefore": {
+        "label": "before:perf_512",
+        "rssMB": 1116.7,
+        "heapUsedMB": 5,
+        "externalMB": 42.9,
+        "arrayBuffersMB": 40.8,
+        "freeMemGB": 1.9
+      },
+      "memAfter": {
+        "label": "after:perf_512",
+        "rssMB": 1127,
+        "heapUsedMB": 5,
+        "externalMB": 44.9,
+        "arrayBuffersMB": 42.3,
+        "freeMemGB": 1.69
+      },
+      "deltaRssMB": 10.3,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=accepted"
+        ]
+      },
+      "workerStable": true,
+      "expect": "any",
+      "expectMet": true
+    }
+  ],
+  "oddAndRgba": [
+    {
+      "name": "odd_255x255",
+      "category": "odd-rgba",
+      "width": 255,
+      "height": 255,
+      "pixels": 65025,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "warning",
+      "clipPct": 1.831603229527105,
+      "maxAbs": 1.8775060176849365,
+      "preprocessMs": 1.3667000000132248,
+      "inferenceMs": 5718.38810000004,
+      "postprocessMs": 10.51699999999255,
+      "durationMsMeta": 5726.856800000009,
+      "totalWallMs": 5731.4,
+      "padding": {
+        "padH": 1,
+        "padW": 1
+      },
+      "estimateMB": 17.5,
+      "memBefore": {
+        "label": "before:odd_255x255",
+        "rssMB": 1121.5,
+        "heapUsedMB": 4.6,
+        "externalMB": 35.9,
+        "arrayBuffersMB": 33.8,
+        "freeMemGB": 1.69
+      },
+      "memAfter": {
+        "label": "after:odd_255x255",
+        "rssMB": 1121.7,
+        "heapUsedMB": 4.7,
+        "externalMB": 36.4,
+        "arrayBuffersMB": 34.3,
+        "freeMemGB": 2.32
+      },
+      "deltaRssMB": 0.2,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=warning"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "odd_320x241",
+      "category": "odd-rgba",
+      "width": 320,
+      "height": 241,
+      "pixels": 77120,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "warning",
+      "clipPct": 0.2580394190871369,
+      "maxAbs": 1.4858760833740234,
+      "preprocessMs": 2.065599999972619,
+      "inferenceMs": 4710.545600000012,
+      "postprocessMs": 10.587399999960326,
+      "durationMsMeta": 4720.243599999987,
+      "totalWallMs": 4724.1,
+      "padding": {
+        "padH": 15,
+        "padW": 0
+      },
+      "estimateMB": 21.9,
+      "memBefore": {
+        "label": "before:odd_320x241",
+        "rssMB": 1121.6,
+        "heapUsedMB": 4.5,
+        "externalMB": 36.7,
+        "arrayBuffersMB": 34.6,
+        "freeMemGB": 2.32
+      },
+      "memAfter": {
+        "label": "after:odd_320x241",
+        "rssMB": 1125.4,
+        "heapUsedMB": 4.5,
+        "externalMB": 37.3,
+        "arrayBuffersMB": 35.2,
+        "freeMemGB": 2.35
+      },
+      "deltaRssMB": 3.8,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=warning"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "odd_384x384_ref",
+      "category": "odd-rgba",
+      "width": 384,
+      "height": 384,
+      "pixels": 147456,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "warning",
+      "clipPct": 1.2543854890046295,
+      "maxAbs": 1.798035979270935,
+      "preprocessMs": 1.507099999987986,
+      "inferenceMs": 8153.572400000005,
+      "postprocessMs": 20.68739999999525,
+      "durationMsMeta": 8168.694699999993,
+      "totalWallMs": 8178,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 39.4,
+      "memBefore": {
+        "label": "before:odd_384x384_ref",
+        "rssMB": 1125.9,
+        "heapUsedMB": 5,
+        "externalMB": 38.1,
+        "arrayBuffersMB": 36,
+        "freeMemGB": 2.35
+      },
+      "memAfter": {
+        "label": "after:odd_384x384_ref",
+        "rssMB": 1131,
+        "heapUsedMB": 5,
+        "externalMB": 39.3,
+        "arrayBuffersMB": 37.1,
+        "freeMemGB": 2.35
+      },
+      "deltaRssMB": 5.1,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=warning"
+        ]
+      },
+      "workerStable": true
+    },
+    {
+      "name": "rgba_128x96_var_alpha",
+      "category": "odd-rgba",
+      "width": 128,
+      "height": 96,
+      "pixels": 12288,
+      "ok": true,
+      "errorCode": null,
+      "gateDecision": "warning",
+      "clipPct": 2.053493923611111,
+      "maxAbs": 1.803585410118103,
+      "preprocessMs": 0.21760000003268942,
+      "inferenceMs": 574.7547999999952,
+      "postprocessMs": 1.7020999999949709,
+      "durationMsMeta": 576.1208999999799,
+      "totalWallMs": 577.6,
+      "padding": {
+        "padH": 0,
+        "padW": 0
+      },
+      "estimateMB": 3.3,
+      "memBefore": {
+        "label": "before:rgba_128x96_var_alpha",
+        "rssMB": 1130.5,
+        "heapUsedMB": 4.4,
+        "externalMB": 38.8,
+        "arrayBuffersMB": 36.7,
+        "freeMemGB": 2.35
+      },
+      "memAfter": {
+        "label": "after:rgba_128x96_var_alpha",
+        "rssMB": 1130.5,
+        "heapUsedMB": 4.4,
+        "externalMB": 38.9,
+        "arrayBuffersMB": 36.8,
+        "freeMemGB": 2.34
+      },
+      "deltaRssMB": 0,
+      "sourceIntact": true,
+      "validation": {
+        "valid": true,
+        "notes": [
+          "dims_ok",
+          "alpha_ok",
+          "gate=warning"
+        ]
+      },
+      "workerStable": true
+    }
+  ],
+  "stoppedEarly": null,
+  "recommendation": {
+    "largestReliableSquare": {
+      "width": 1024,
+      "height": 1024,
+      "inferenceMs": 109355.78399999999,
+      "wallMs": 109518.2
+    },
+    "largestReliableAspect": {
+      "width": 1024,
+      "height": 768,
+      "inferenceMs": 78734.21870000003,
+      "wallMs": 78890.3
+    },
+    "productionLimitSuggestion": {
+      "maxSide": 512,
+      "maxPixels": 262144,
+      "rationale": "512² full-frame completed stably on this host within hard UX budget"
+    },
+    "notes": [
+      "Inference at 1024² took ~109356ms (>45000ms soft UX budget).",
+      "Do not enable tiling (SCA/GAP). Any limit raise must keep quality gates unchanged."
+    ],
+    "nativeQualitySummary": {
+      "cases": 5,
+      "total": 5,
+      "allExpectationsMet": true
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Isolated Chapter 4 research toolkit. Not used by the LumaTrace web app.
+numpy>=1.24
+Pillow>=10.0

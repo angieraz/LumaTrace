@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LumaTrace OpenCV runtime verify</title>
+</head>
+<body>
+  <pre id="out">starting…</pre>
+  <script src="../core/opencv/opencv-loader.js"></script>
+  <script>
+  (async function () {
+    const out = document.getElementById('out');
+    const result = { status: 'running', checks: {}, error: null };
+    window.__opencvVerify = result;
+
+    function log(msg) {
+      out.textContent += '\n' + msg;
+    }
+
+    try {
+      const t0 = performance.now();
+      log('ensureOpenCv…');
+      const first = await LumaTrace.ensureOpenCv({ timeoutMs: 30000 });
+      const second = await LumaTrace.ensureOpenCv({ timeoutMs: 30000 });
+      result.initMs = Math.round(performance.now() - t0);
+      result.reusedSameInstance = first === second;
+      result.state = LumaTrace.getOpenCvState();
+
+      const cv = first;
+      const required = [
+        'Mat',
+        'bilateralFilter',
+        'medianBlur',
+        'GaussianBlur',
+        'cvtColor',
+        'split',
+        'merge',
+        'addWeighted',
+        'LUT'
+      ];
+      for (const name of required) {
+        result.checks[name] = typeof cv[name];
+      }
+      // OpenCV.js 5.x TechStark build exposes CLAHE as a class, not createCLAHE().
+      result.checks.createCLAHE = typeof cv.createCLAHE;
+      result.checks.CLAHE = typeof cv.CLAHE;
+      result.checks.fastNlMeansDenoising = typeof cv.fastNlMeansDenoising;
+      result.checks.fastNlMeansDenoisingColored = typeof cv.fastNlMeansDenoisingColored;
+      result.nlMeans = {
+        fastNlMeansDenoising: typeof cv.fastNlMeansDenoising,
+        fastNlMeansDenoisingColored: typeof cv.fastNlMeansDenoisingColored,
+        available:
+          typeof cv.fastNlMeansDenoising === 'function' ||
+          typeof cv.fastNlMeansDenoisingColored === 'function',
+      };
+      result.wienerSupport = {
+        dft: typeof cv.dft,
+        idft: typeof cv.idft,
+        mulSpectrums: typeof cv.mulSpectrums,
+        frequencyDomainReady:
+          typeof cv.dft === 'function' &&
+          typeof cv.idft === 'function' &&
+          typeof cv.mulSpectrums === 'function',
+      };
+
+      // Create a small synthetic grayscale Mat and run CLAHE.
+      const rows = 32;
+      const cols = 32;
+      const src = cv.Mat.zeros(rows, cols, cv.CV_8UC1);
+      for (let y = 0; y < rows; y++) {
+        for (let x = 0; x < cols; x++) {
+          src.ucharPtr(y, x)[0] = (x + y) % 256;
+        }
+      }
+
+      const dst = new cv.Mat();
+      let clahe;
+      let claheApi = null;
+      if (typeof cv.createCLAHE === 'function') {
+        clahe = cv.createCLAHE(2.0, new cv.Size(8, 8));
+        claheApi = 'createCLAHE';
+      } else if (typeof cv.CLAHE === 'function') {
+        clahe = new cv.CLAHE(2.0, new cv.Size(8, 8));
+        claheApi = 'CLAHE';
+      } else {
+        throw new Error('Neither cv.createCLAHE nor cv.CLAHE is available.');
+      }
+      clahe.apply(src, dst);
+
+      // Simple GaussianBlur also exercises WASM imgproc path.
+      const blurred = new cv.Mat();
+      cv.GaussianBlur(src, blurred, new cv.Size(3, 3), 0, 0, cv.BORDER_DEFAULT);
+
+      result.clahe = {
+        api: claheApi,
+        created: typeof clahe.apply === 'function',
+        srcMean: cv.mean(src)[0],
+        dstMean: cv.mean(dst)[0],
+        dstRows: dst.rows,
+        dstCols: dst.cols,
+        sameSize: dst.rows === rows && dst.cols === cols
+      };
+      result.gaussianBlurOk = blurred.rows === rows && blurred.cols === cols;
+
+      src.delete();
+      dst.delete();
+      blurred.delete();
+      clahe.delete();
+
+      const missing = required.filter((n) => typeof cv[n] !== 'function');
+      if (missing.length) {
+        throw new Error('Missing required OpenCV functions: ' + missing.join(', '));
+      }
+      if (!result.clahe.sameSize || !result.clahe.created) {
+        throw new Error('CLAHE did not process the synthetic Mat correctly.');
+      }
+
+      result.status = 'ok';
+      log(JSON.stringify(result, null, 2));
+    } catch (err) {
+      result.status = 'error';
+      result.error = String(err && err.stack || err);
+      result.state = LumaTrace.getOpenCvState ? LumaTrace.getOpenCvState() : null;
+      log('ERROR\n' + result.error);
+    }
+  })();
+  </script>
+</body>
+</html>

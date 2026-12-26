@@ -1,0 +1,193 @@
+{
+  "summary": {
+    "all": {
+      "n": 81,
+      "mean_psnr_delta": -1.8711,
+      "mean_ssim_delta": -0.035995,
+      "mean_psnr_out": 22.9721,
+      "mean_ssim_out": 0.666688,
+      "improved_psnr": 55,
+      "improved_ssim": 62,
+      "worsened_psnr": 22,
+      "worsened_ssim": 13
+    },
+    "by_degradation": {
+      "motion": {
+        "n": 38,
+        "mean_psnr_delta": -0.6688,
+        "mean_ssim_delta": 0.009355,
+        "mean_psnr_out": 24.5083,
+        "mean_ssim_out": 0.727192,
+        "improved_psnr": 27,
+        "improved_ssim": 28,
+        "worsened_psnr": 9,
+        "worsened_ssim": 5
+      },
+      "gaussian": {
+        "n": 19,
+        "mean_psnr_delta": -5.4422,
+        "mean_ssim_delta": -0.168317,
+        "mean_psnr_out": 18.6936,
+        "mean_ssim_out": 0.529069,
+        "improved_psnr": 8,
+        "improved_ssim": 11,
+        "worsened_psnr": 10,
+        "worsened_ssim": 7
+      },
+      "defocus": {
+        "n": 24,
+        "mean_psnr_delta": -0.9478,
+        "mean_ssim_delta": -0.003044,
+        "mean_psnr_out": 23.9271,
+        "mean_ssim_out": 0.679837,
+        "improved_psnr": 20,
+        "improved_ssim": 23,
+        "worsened_psnr": 3,
+        "worsened_ssim": 1
+      }
+    },
+    "by_category": {
+      "landscape": {
+        "n": 10,
+        "mean_psnr_delta": 0.6165,
+        "mean_ssim_delta": 0.00849,
+        "mean_psnr_out": 34.2624,
+        "mean_ssim_out": 0.974864,
+        "improved_psnr": 6,
+        "improved_ssim": 8,
+        "worsened_psnr": 4,
+        "worsened_ssim": 0
+      },
+      "building": {
+        "n": 10,
+        "mean_psnr_delta": -2.5597,
+        "mean_ssim_delta": 0.002695,
+        "mean_psnr_out": 14.6796,
+        "mean_ssim_out": 0.417189,
+        "improved_psnr": 7,
+        "improved_ssim": 7,
+        "worsened_psnr": 3,
+        "worsened_ssim": 3
+      },
+      "text": {
+        "n": 10,
+        "mean_psnr_delta": -0.114,
+        "mean_ssim_delta": 0.001815,
+        "mean_psnr_out": 14.693,
+        "mean_ssim_out": 0.696716,
+        "improved_psnr": 3,
+        "improved_ssim": 5,
+        "worsened_psnr": 4,
+        "worsened_ssim": 2
+      },
+      "texture": {
+        "n": 10,
+        "mean_psnr_delta": -3.7887,
+        "mean_ssim_delta": -0.080565,
+        "mean_psnr_out": 20.9444,
+        "mean_ssim_out": 0.449966,
+        "improved_psnr": 4,
+        "improved_ssim": 7,
+        "worsened_psnr": 5,
+        "worsened_ssim": 3
+      },
+      "vegetation": {
+        "n": 10,
+        "mean_psnr_delta": -1.471,
+        "mean_ssim_delta": -0.010698,
+        "mean_psnr_out": 22.683,
+        "mean_ssim_out": 0.657456,
+        "improved_psnr": 9,
+        "improved_ssim": 9,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      },
+      "natural": {
+        "n": 10,
+        "mean_psnr_delta": -1.005,
+        "mean_ssim_delta": -0.01776,
+        "mean_psnr_out": 24.3324,
+        "mean_ssim_out": 0.651935,
+        "improved_psnr": 9,
+        "improved_ssim": 9,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      },
+      "natural_photograph": {
+        "n": 6,
+        "mean_psnr_delta": 2.0285,
+        "mean_ssim_delta": 0.068688,
+        "mean_psnr_out": 29.183,
+        "mean_ssim_out": 0.812804,
+        "improved_psnr": 5,
+        "improved_ssim": 6,
+        "worsened_psnr": 1,
+        "worsened_ssim": 0
+      },
+      "camera_shake_proxy": {
+        "n": 5,
+        "mean_psnr_delta": -3.8623,
+        "mean_ssim_delta": -0.130496,
+        "mean_psnr_out": 25.6591,
+        "mean_ssim_out": 0.727436,
+        "improved_psnr": 4,
+        "improved_ssim": 4,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      },
+      "moving_object_proxy": {
+        "n": 5,
+        "mean_psnr_delta": -5.6458,
+        "mean_ssim_delta": -0.170787,
+        "mean_psnr_out": 24.14,
+        "mean_ssim_out": 0.707492,
+        "improved_psnr": 4,
+        "improved_ssim": 3,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      },
+      "out_of_focus_proxy": {
+        "n": 5,
+        "mean_psnr_delta": -6.5948,
+        "mean_ssim_delta": -0.172207,
+        "mean_psnr_out": 24.1402,
+        "mean_ssim_out": 0.693794,
+        "improved_psnr": 4,
+        "improved_ssim": 4,
+        "worsened_psnr": 1,
+        "worsened_ssim": 1
+      }
+    }
+  },
+  "performance": [
+    {
+      "size": 128,
+      "inferenceMs": [
+        1176.8,
+        1201.2
+      ],
+      "inferenceMeanMs": 1189,
+      "preprocessSampleMs": 0.1,
+      "note": "mean of 2 runs after warmup where applicable"
+    },
+    {
+      "size": 256,
+      "inferenceMs": [
+        6011.7,
+        6264.3
+      ],
+      "inferenceMeanMs": 6138,
+      "preprocessSampleMs": 0.28,
+      "note": "mean of 2 runs after warmup where applicable"
+    },
+    {
+      "size": 512,
+      "inferenceMs": [
+        30268.3
+      ],
+      "inferenceMeanMs": 30268.3,
+      "preprocessSampleMs": 2.61,
+      "note": "single run (memory/time budget)"
+    }
+  ]
+}

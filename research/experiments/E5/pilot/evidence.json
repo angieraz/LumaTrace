@@ -1,0 +1,162 @@
+[
+  {
+    "record_id": "Aerial_view_of_a_forest_road_(Unsplash)__lr4::bicubic-x4",
+    "method": "bicubic-x4",
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__lr4.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "kernel": "Pillow BICUBIC",
+    "scale": 4,
+    "skipped_existing": false,
+    "scored_against": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "not_scored_against": "Aerial_view_of_a_forest_road_(Unsplash)__lr4.png",
+    "psnrSsim": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__lr4__bicubic.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 24.90164497350143,
+      "psnr_db_text": "24.901645",
+      "ssim": 0.6444457888049269,
+      "mse": 210.3370911280314,
+      "rms_contrast": 0.18381794344695496,
+      "immerkaer_sigma": 0.1942568878457716,
+      "tenengrad": 3094.051126068588,
+      "p5": 36,
+      "p95": 190,
+      "p5_p95_span": 154,
+      "near_black_pct": 0.000286102294921875,
+      "near_white_pct": 0,
+      "near_black_count": 3,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    }
+  },
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__lr4.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "method": "ai-upscale-x4",
+    "cold_start": true,
+    "started_at": "2026-12-18T17:44:30.145Z",
+    "beforeApply": {
+      "selectedMethodAttr": "ai-upscale-x4",
+      "selectedMethod": "ai-upscale-x4",
+      "aiUpscaleControlsVisible": true,
+      "basicControlsVisible": false,
+      "aiSizeText": "Очікуваний результат: 256 × 256 → 1024 × 1024 px (рівно ×4).",
+      "aiWarningVisible": false,
+      "registeredMethods": [
+        "basic-adjust",
+        "brightness",
+        "contrast",
+        "saturation",
+        "sharp",
+        "balanced",
+        "auto",
+        "clahe",
+        "median-blur",
+        "gaussian-blur",
+        "bilateral-filter",
+        "unsharp-mask",
+        "ai-upscale-x4",
+        "ai-deblur-nafnet-gopro-w32"
+      ],
+      "planned": [
+        {
+          "methodId": "ai-upscale-x4",
+          "params": {},
+          "uiMethod": "ai-upscale-x4"
+        }
+      ]
+    },
+    "progress": {
+      "init_stage_ms": 1034,
+      "inference_stage_ms": null,
+      "saw_initialize": true,
+      "saw_inference": true,
+      "saw_complete": false,
+      "progress_log": [
+        {
+          "t": 751.2999999523163,
+          "text": "AI Upscale: ініціалізація моделі…"
+        },
+        {
+          "t": 1784.7999999523163,
+          "text": "AI Upscale: оброблено 0 із 1 фрагментів (0%)"
+        },
+        {
+          "t": 11448.699999928474,
+          "text": "AI Upscale…"
+        }
+      ]
+    },
+    "afterApply": {
+      "selectedMethod": "ai-upscale-x4",
+      "lastResultOk": true,
+      "hasProcessed": true,
+      "processedWidth": 1024,
+      "processedHeight": 1024,
+      "lastDurationMs": 10210,
+      "toastText": "AI Upscale ×4 готово: 1024 × 1024 px",
+      "exportStatus": "Готово · 1024 × 1024 px · 10 с",
+      "statusMode": "idle",
+      "statusText": "Локальна обробка",
+      "aiProgressText": "AI Upscale…",
+      "qualityLooksLikeX4": true,
+      "qualityResolutionChanged": true,
+      "qualitySharpnessComparable": "no",
+      "qualityNoiseComparable": "no",
+      "wallMs": 10774
+    },
+    "psnrSsim": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__lr4__ai-upscale-x4.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 23.939292788225668,
+      "psnr_db_text": "23.939293",
+      "ssim": 0.6222742031481668,
+      "mse": 262.5131613413493,
+      "rms_contrast": 0.1949421299697316,
+      "immerkaer_sigma": 0.7178045340036636,
+      "tenengrad": 6939.630107810608,
+      "p5": 34,
+      "p95": 194,
+      "p5_p95_span": 160,
+      "near_black_pct": 0.00133514404296875,
+      "near_white_pct": 0,
+      "near_black_count": 14,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    },
+    "finished_at": "2026-12-18T17:44:45.897Z",
+    "scored_against": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "not_scored_against": "Aerial_view_of_a_forest_road_(Unsplash)__lr4.png",
+    "export_file": "Aerial_view_of_a_forest_road_(Unsplash)__lr4__ai-upscale-x4.png",
+    "ui_method_confirmed": true,
+    "versus_bicubic": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash)__lr4__bicubic.png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__lr4__ai-upscale-x4.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 27.45955671969902,
+      "psnr_db_text": "27.459557",
+      "ssim": 0.8526165925228533,
+      "mse": 116.71446641286214,
+      "rms_contrast": 0.1949421299697316,
+      "immerkaer_sigma": 0.7178045340036636,
+      "tenengrad": 6939.630107810608,
+      "p5": 34,
+      "p95": 194,
+      "p5_p95_span": 160,
+      "near_black_pct": 0.00133514404296875,
+      "near_white_pct": 0,
+      "near_black_count": 14,
+      "near_white_count": 0,
+      "opaque_count": 1048576
+    },
+    "pageErrors": []
+  }
+]

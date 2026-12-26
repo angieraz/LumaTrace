@@ -1,0 +1,254 @@
+{
+  "stage": "6.1A",
+  "initMs": 12891.8,
+  "note": "DPDD official paired test not vendored. Vehicle fixture not in repo. LPIPS not available (no deps).",
+  "vehicleFixture": null,
+  "cases": [
+    {
+      "id": "synth_landscape_defocus_r5",
+      "kind": "defocus",
+      "size": [
+        256,
+        256
+      ],
+      "blur": {
+        "psnr": 32.776,
+        "ssim": 0.9629
+      },
+      "restormer": {
+        "psnr": 29.563,
+        "ssim": 0.957,
+        "edge": 0.2987,
+        "inferMs": 29277.3,
+        "deltaPsnr": -3.213
+      },
+      "unsharp": {
+        "psnr": 32.839,
+        "ssim": 0.9628,
+        "edge": 0.4207,
+        "deltaPsnr": 0.063
+      },
+      "nafnet": {
+        "psnr": 34.756,
+        "ssim": 0.9781,
+        "edge": 0.6665,
+        "inferMs": 4786.2,
+        "deltaPsnr": 1.98
+      }
+    },
+    {
+      "id": "synth_landscape_defocus_r8",
+      "kind": "defocus",
+      "size": [
+        256,
+        256
+      ],
+      "blur": {
+        "psnr": 30.875,
+        "ssim": 0.9512
+      },
+      "restormer": {
+        "psnr": 28.688,
+        "ssim": 0.9508,
+        "edge": 0.1982,
+        "inferMs": 29378.2,
+        "deltaPsnr": -2.188
+      },
+      "unsharp": {
+        "psnr": 30.913,
+        "ssim": 0.951,
+        "edge": 0.3805,
+        "deltaPsnr": 0.038
+      },
+      "nafnet": {
+        "psnr": 32.178,
+        "ssim": 0.9636,
+        "edge": 0.4991,
+        "inferMs": 4680.3,
+        "deltaPsnr": 1.302
+      }
+    },
+    {
+      "id": "synth_building_defocus_r5",
+      "kind": "defocus",
+      "size": [
+        256,
+        256
+      ],
+      "blur": {
+        "psnr": 16.25,
+        "ssim": 0.2895
+      },
+      "restormer": {
+        "psnr": 18.07,
+        "ssim": 0.5509,
+        "edge": 0.5793,
+        "inferMs": 29766,
+        "deltaPsnr": 1.819
+      },
+      "unsharp": {
+        "psnr": 16.254,
+        "ssim": 0.2936,
+        "edge": 0.4035,
+        "deltaPsnr": 0.004
+      },
+      "nafnet": {
+        "psnr": 18.067,
+        "ssim": 0.531,
+        "edge": 0.6015,
+        "inferMs": 4785.7,
+        "deltaPsnr": 1.817
+      }
+    },
+    {
+      "id": "synth_text_defocus_r5",
+      "kind": "defocus",
+      "size": [
+        256,
+        256
+      ],
+      "blur": {
+        "psnr": 13.957,
+        "ssim": 0.6478
+      },
+      "restormer": {
+        "psnr": 13.735,
+        "ssim": 0.6338,
+        "edge": 0.3351,
+        "inferMs": 28775.9,
+        "deltaPsnr": -0.222
+      },
+      "unsharp": {
+        "psnr": 14.121,
+        "ssim": 0.6561,
+        "edge": 0.5705,
+        "deltaPsnr": 0.164
+      },
+      "nafnet": {
+        "psnr": 14.165,
+        "ssim": 0.6677,
+        "edge": 0.381,
+        "inferMs": 4891.4,
+        "deltaPsnr": 0.208
+      }
+    },
+    {
+      "id": "synth_texture_defocus_r8",
+      "kind": "defocus",
+      "size": [
+        256,
+        256
+      ],
+      "blur": {
+        "psnr": 23.403,
+        "ssim": 0.3569
+      },
+      "restormer": {
+        "psnr": 23.137,
+        "ssim": 0.4752,
+        "edge": 0.4508,
+        "inferMs": 29754.6,
+        "deltaPsnr": -0.266
+      },
+      "unsharp": {
+        "psnr": 23.413,
+        "ssim": 0.3563,
+        "edge": 0.4536,
+        "deltaPsnr": 0.01
+      },
+      "nafnet": {
+        "psnr": 23.502,
+        "ssim": 0.3668,
+        "edge": 0.4675,
+        "inferMs": 4771.8,
+        "deltaPsnr": 0.1
+      }
+    },
+    {
+      "id": "realish_img104_soft",
+      "kind": "soft",
+      "size": [
+        256,
+        256
+      ],
+      "blur": {
+        "psnr": 25.895,
+        "ssim": 0.8029
+      },
+      "restormer": {
+        "psnr": 27.167,
+        "ssim": 0.8703,
+        "edge": 0.6891,
+        "inferMs": 28850.3,
+        "deltaPsnr": 1.272
+      },
+      "unsharp": {
+        "psnr": 25.931,
+        "ssim": 0.8024,
+        "edge": 0.528,
+        "deltaPsnr": 0.035
+      },
+      "nafnet": {
+        "psnr": 29.661,
+        "ssim": 0.8405,
+        "edge": 0.7337,
+        "inferMs": 4770.3,
+        "deltaPsnr": 3.766
+      }
+    },
+    {
+      "id": "photo_img1_motion",
+      "kind": "motion",
+      "size": [
+        256,
+        256
+      ],
+      "blur": {
+        "psnr": 25.466,
+        "ssim": 0.8116
+      },
+      "restormer": {
+        "psnr": 25.188,
+        "ssim": 0.7991,
+        "edge": 0.6779,
+        "inferMs": 31358.7,
+        "deltaPsnr": -0.278
+      },
+      "unsharp": {
+        "psnr": 25.531,
+        "ssim": 0.8187,
+        "edge": 0.7098,
+        "deltaPsnr": 0.065
+      },
+      "nafnet": {
+        "psnr": 29.33,
+        "ssim": 0.919,
+        "edge": 0.8576,
+        "inferMs": 4750.4,
+        "deltaPsnr": 3.864
+      }
+    },
+    {
+      "id": "near_sharp_landscape",
+      "kind": "near_sharp",
+      "size": [
+        256,
+        256
+      ],
+      "blur": {
+        "psnr": 99,
+        "ssim": 1
+      },
+      "restormer": {
+        "psnr": 29.83,
+        "ssim": 0.9601,
+        "edge": 0.6655,
+        "inferMs": 30249.9,
+        "deltaPsnr": -69.17,
+        "meanAbsVsInput": 0.02366
+      },
+      "unsharp": null,
+      "nafnet": null
+    }
+  ]
+}

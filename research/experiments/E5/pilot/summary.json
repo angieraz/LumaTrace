@@ -1,0 +1,36 @@
+[
+  {
+    "method": "ai-upscale-x4",
+    "n_ok": 1,
+    "n_failed": 0,
+    "psnr_report": "23.9393 (n=1; sample std undefined)",
+    "psnr_mean": 23.939293,
+    "psnr_std": "",
+    "psnr_n": 1,
+    "ssim_report": "0.6223 (n=1; sample std undefined)",
+    "ssim_mean": 0.622274,
+    "ssim_std": "",
+    "ssim_n": 1,
+    "wall_ms_report": "10774.0 (n=1; sample std undefined)",
+    "wall_ms_mean": 10774,
+    "wall_ms_std": "",
+    "wall_ms_n": 1
+  },
+  {
+    "method": "bicubic-x4",
+    "n_ok": 1,
+    "n_failed": 0,
+    "psnr_report": "24.9016 (n=1; sample std undefined)",
+    "psnr_mean": 24.901645,
+    "psnr_std": "",
+    "psnr_n": 1,
+    "ssim_report": "0.6444 (n=1; sample std undefined)",
+    "ssim_mean": 0.644446,
+    "ssim_std": "",
+    "ssim_n": 1,
+    "wall_ms_report": "n/a (n=0)",
+    "wall_ms_mean": null,
+    "wall_ms_std": "",
+    "wall_ms_n": 0
+  }
+]

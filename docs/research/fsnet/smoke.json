@@ -1,0 +1,200 @@
+{
+  "stage": "7.3A",
+  "checkpoint": "E:/LumaTrace_photo/vendor/models/fsnet/gopro.pkl",
+  "pad": "reflect to multiple of 8 (official eval.py)",
+  "output_index": 2,
+  "clamp": "[0,1] for PNG only; raw stats recorded unclamped",
+  "cases": [
+    {
+      "id": "square_64",
+      "in_hw": [
+        64,
+        64
+      ],
+      "padded_hw": [
+        64,
+        64
+      ],
+      "out_hw": [
+        64,
+        64
+      ],
+      "n_outputs": 3,
+      "out_min": 0.16323986649513245,
+      "out_max": 1.0162885189056396,
+      "clip_min": 0.16323986649513245,
+      "clip_max": 1.0,
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "finite": true,
+      "shape_ok": true,
+      "infer_s": 3.0205,
+      "ok": true
+    },
+    {
+      "id": "square_128",
+      "in_hw": [
+        128,
+        128
+      ],
+      "padded_hw": [
+        128,
+        128
+      ],
+      "out_hw": [
+        128,
+        128
+      ],
+      "n_outputs": 3,
+      "out_min": 0.14642129838466644,
+      "out_max": 1.0854308605194092,
+      "clip_min": 0.14642129838466644,
+      "clip_max": 1.0,
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "finite": true,
+      "shape_ok": true,
+      "infer_s": 1.3024,
+      "ok": true
+    },
+    {
+      "id": "nonsquare_96x80",
+      "in_hw": [
+        96,
+        80
+      ],
+      "padded_hw": [
+        96,
+        80
+      ],
+      "out_hw": [
+        96,
+        80
+      ],
+      "n_outputs": 3,
+      "out_min": 0.1404341161251068,
+      "out_max": 1.0213806629180908,
+      "clip_min": 0.1404341161251068,
+      "clip_max": 1.0,
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "finite": true,
+      "shape_ok": true,
+      "infer_s": 0.9465,
+      "ok": true
+    },
+    {
+      "id": "odd_63",
+      "in_hw": [
+        63,
+        63
+      ],
+      "padded_hw": [
+        64,
+        64
+      ],
+      "out_hw": [
+        63,
+        63
+      ],
+      "n_outputs": 3,
+      "out_min": 0.1548803746700287,
+      "out_max": 0.9811728000640869,
+      "clip_min": 0.1548803746700287,
+      "clip_max": 0.9811728000640869,
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "finite": true,
+      "shape_ok": true,
+      "infer_s": 0.5243,
+      "ok": true
+    },
+    {
+      "id": "odd_nonsquare_100x81",
+      "in_hw": [
+        100,
+        81
+      ],
+      "padded_hw": [
+        104,
+        88
+      ],
+      "out_hw": [
+        100,
+        81
+      ],
+      "n_outputs": 3,
+      "out_min": 0.1588980257511139,
+      "out_max": 0.9738237261772156,
+      "clip_min": 0.1588980257511139,
+      "clip_max": 0.9738237261772156,
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "finite": true,
+      "shape_ok": true,
+      "infer_s": 0.8255,
+      "ok": true
+    },
+    {
+      "id": "square_256",
+      "in_hw": [
+        256,
+        256
+      ],
+      "padded_hw": [
+        256,
+        256
+      ],
+      "out_hw": [
+        256,
+        256
+      ],
+      "n_outputs": 3,
+      "out_min": 0.14594383537769318,
+      "out_max": 1.0144301652908325,
+      "clip_min": 0.14594383537769318,
+      "clip_max": 1.0,
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "finite": true,
+      "shape_ok": true,
+      "infer_s": 5.5167,
+      "ok": true
+    },
+    {
+      "id": "real_img0_as_is",
+      "in_hw": [
+        256,
+        256
+      ],
+      "padded_hw": [
+        256,
+        256
+      ],
+      "out_hw": [
+        256,
+        256
+      ],
+      "n_outputs": 3,
+      "out_min": -0.023207448422908783,
+      "out_max": 1.0233525037765503,
+      "clip_min": 0.0,
+      "clip_max": 1.0,
+      "nan": 0,
+      "posInf": 0,
+      "negInf": 0,
+      "finite": true,
+      "shape_ok": true,
+      "infer_s": 5.5829,
+      "ok": true
+    }
+  ],
+  "ok": true,
+  "failures": []
+}

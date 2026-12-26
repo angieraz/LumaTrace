@@ -1,0 +1,56 @@
+{
+  "source_pristine": "research/data/Aerial_view_of_a_forest_road_(Unsplash).png",
+  "note": "Performance inputs only. Not a quality dataset. research/data was not modified.",
+  "inputs": [
+    {
+      "file": "forest_road_256.png",
+      "width": 256,
+      "height": 256,
+      "mode": "RGB",
+      "bytes": 152202,
+      "sha256": "20ee8e0b0a737fb3e1ac3f34a1b05c4ac32e72b0c6d55b6a4c93741601d90221",
+      "source": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "resize": "Pillow LANCZOS downscale"
+    },
+    {
+      "file": "forest_road_512.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "bytes": 572554,
+      "sha256": "4caaade1ad512a99dab9fa15beb964c4643b95c5b1ba2f3d4dcd0f3b88ff6c64",
+      "source": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "resize": "Pillow LANCZOS downscale"
+    },
+    {
+      "file": "forest_road_748.png",
+      "width": 748,
+      "height": 748,
+      "mode": "RGB",
+      "bytes": 1145652,
+      "sha256": "c391e59b8f575557bcfe050822bf7ec52d901798e1d3ebc8408c64f2d57bb39e",
+      "source": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "resize": "Pillow LANCZOS downscale"
+    },
+    {
+      "file": "forest_road_1024.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 2059770,
+      "sha256": "326eaa6a930b601d52714cfac2f2b0510e9c5ec3ebdcb151dd1868237e518c6b",
+      "source": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "resize": "copy"
+    },
+    {
+      "file": "forest_road_2048.png",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB",
+      "bytes": 6226965,
+      "sha256": "a389ea3ef93abe57e98cbf5634865fbc10601e527c511f281f61d36087417dab",
+      "source": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "resize": "Pillow LANCZOS upscale"
+    }
+  ]
+}

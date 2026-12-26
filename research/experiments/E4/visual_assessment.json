@@ -1,0 +1,60 @@
+{
+  "status": "inspected (three representative 256×256 crops; grades are qualitative, not a numeric threshold)",
+  "notes": "Crops at origin (384, 384), 256×256, compared pristine / soft1_5 baseline / three Unsharp configs. None of the Unsharp outputs restored the original grain or leaf microstructure. Stronger amount and threshold=0 raise apparent edge contrast and also raise Immerkaer σ. Grades: None / Moderate / Strong.",
+  "images": [
+    {
+      "source": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+      "config_id": "usm_a1_t2",
+      "grade": "None",
+      "notes": "Modest edge lift on foliage and the curb. Still soft versus the pristine crop. No obvious bright/dark halo or ringing at this window."
+    },
+    {
+      "source": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+      "config_id": "usm_a2_t2",
+      "grade": "Moderate",
+      "notes": "Stronger leaf-edge contrast and some overshoot on the orange/green boundary. Road surface slightly crunchier. Does not recover original leaf texture."
+    },
+    {
+      "source": "Aerial_view_of_a_forest_road_(Unsplash)__soft1_5.png",
+      "config_id": "usm_a2_t0",
+      "grade": "Moderate",
+      "notes": "Similar overshoot to amount=2/threshold=2 plus more grain in the shadowed road. Curb/foliage edge is harsher. Not strong ringing."
+    },
+    {
+      "source": "Drone_view_of_a_city_(Unsplash)__soft1_5.png",
+      "config_id": "usm_a1_t2",
+      "grade": "None",
+      "notes": "Slight recovery of building and window edges. Window grid remains mushy versus the pristine crop. No clear halo."
+    },
+    {
+      "source": "Drone_view_of_a_city_(Unsplash)__soft1_5.png",
+      "config_id": "usm_a2_t2",
+      "grade": "Moderate",
+      "notes": "Window bars and roof edges overshoot. Local contrast is higher but the original grain pattern is not restored. Flattened roof areas stay comparatively smooth."
+    },
+    {
+      "source": "Drone_view_of_a_city_(Unsplash)__soft1_5.png",
+      "config_id": "usm_a2_t0",
+      "grade": "Moderate",
+      "notes": "Threshold 0 adds weak texture on roof flats (noise amplification) on top of the amount=2 edge overshoot. Still far from the pristine grain. Not classified Strong: no large ringing fringes."
+    },
+    {
+      "source": "Aerial_view_of_agricultural_fields_in_Punjab,_India__soft1_5.png",
+      "config_id": "usm_a1_t2",
+      "grade": "None",
+      "notes": "Mild recovery of field-row and tree silhouette contrast. Uniform green stays smooth. No obvious halo."
+    },
+    {
+      "source": "Aerial_view_of_agricultural_fields_in_Punjab,_India__soft1_5.png",
+      "config_id": "usm_a2_t2",
+      "grade": "Moderate",
+      "notes": "Field texture and tree edges look crunchier. Early halo tendency around trees against the field."
+    },
+    {
+      "source": "Aerial_view_of_agricultural_fields_in_Punjab,_India__soft1_5.png",
+      "config_id": "usm_a2_t0",
+      "grade": "Moderate",
+      "notes": "Strongest crunch on field rows and tree edges, with halo around the canopy and grain in formerly smooth green. Oversharpened relative to a natural appearance; still not Strong ringing."
+    }
+  ]
+}

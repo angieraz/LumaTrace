@@ -1,0 +1,701 @@
+[
+  {
+    "source_image": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g15.png",
+    "reference_image": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "started_at": "2026-12-16T13:43:34.896Z",
+    "upload": {
+      "imageName": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g15",
+      "width": 1024,
+      "height": 1024,
+      "fileTag": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g15.png"
+    },
+    "beforeApply": {
+      "state": {
+        "hasOriginal": true,
+        "hasProcessed": false,
+        "selectedMethod": "median-blur",
+        "imageName": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g15",
+        "lastMetrics": {
+          "mean": 103.30576388399815,
+          "sd": 47.63846757604182,
+          "satMean": 0.36090717028410263,
+          "brightness": 41,
+          "contrast": 37,
+          "saturation": 36
+        },
+        "width": 1024,
+        "height": 1024,
+        "processedWidth": 0,
+        "processedHeight": 0,
+        "lastResultOk": null,
+        "processing": false,
+        "statusMode": "idle",
+        "processGeneration": 1,
+        "aiAbortActive": false,
+        "aiDeblurAbortActive": false,
+        "registeredMethods": [
+          "basic-adjust",
+          "brightness",
+          "contrast",
+          "saturation",
+          "sharp",
+          "balanced",
+          "auto",
+          "clahe",
+          "median-blur",
+          "gaussian-blur",
+          "bilateral-filter",
+          "unsharp-mask",
+          "ai-upscale-x4",
+          "ai-deblur-nafnet-gopro-w32"
+        ],
+        "claheParams": {
+          "clipLimit": 2,
+          "tileGridSize": 8
+        },
+        "medianParams": {
+          "kernelSize": 3
+        },
+        "gaussianParams": {
+          "kernelSize": 3,
+          "sigma": 0.8
+        },
+        "bilateralParams": {
+          "diameter": 5,
+          "sigmaColor": 50,
+          "sigmaSpace": 50
+        },
+        "unsharpParams": {
+          "radius": 5,
+          "amount": 1,
+          "threshold": 2
+        },
+        "basicControlsVisible": false,
+        "claheControlsVisible": false,
+        "medianControlsVisible": true,
+        "gaussianControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "unsharpControlsVisible": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": false,
+        "aiProgressVisible": false,
+        "aiProgressText": "AI Upscale…",
+        "aiSizeText": "Очікуваний результат: 1024 × 1024 → 4096 × 4096 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "cancelAiEnabled": false,
+        "aiDeblurProgressVisible": false,
+        "aiDeblurProgressText": "AI Deblurring…",
+        "aiDeblurSizeText": "Оригінал: 1024 × 1024 px. Очікувана обробка: 1024 × 1024 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "cancelAiDeblurEnabled": false,
+        "toastText": "Зображення завантажено",
+        "statusText": "Локальна обробка",
+        "exportStatus": "Очікує обробки",
+        "lastDurationMs": null,
+        "qualityMetricsStatus": "idle",
+        "qualityMetricsJob": 2,
+        "qualityMetricsReady": false,
+        "qualityLooksLikeX4": false,
+        "qualityResolutionChanged": false,
+        "qualitySharpnessComparable": null,
+        "qualityNoiseComparable": null,
+        "qualityClippingComparable": null,
+        "qualityBanner": "",
+        "qualityBannerVisible": false,
+        "qualityStatusText": "Завантажено нове зображення. Застосуйте метод, щоб оновити показники.",
+        "qualityAnalysisOk": false,
+        "qualityAnalysisSummary": "",
+        "qualityAnalysisText": "",
+        "qualityAnalysisEmptyVisible": true,
+        "qualityAnalysisHasWarning": false,
+        "qualityAnalysisIds": [],
+        "qualityRows": {
+          "sharpness": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "noise": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "contrast": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "dynamicRange": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "clipping": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "resolution": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          }
+        }
+      },
+      "selectedMethodAttr": "median-blur",
+      "kernelLabel": "3",
+      "planned": [
+        {
+          "methodId": "median-blur",
+          "params": {
+            "kernelSize": 3
+          },
+          "uiMethod": "median-blur"
+        }
+      ]
+    },
+    "afterApply": {
+      "selectedMethod": "median-blur",
+      "medianParams": {
+        "kernelSize": 3
+      },
+      "lastResultOk": true,
+      "hasProcessed": true,
+      "processedWidth": 1024,
+      "processedHeight": 1024,
+      "lastDurationMs": null,
+      "toastText": "Застосовано: Median Filter",
+      "exportStatus": "Готово · 1024 × 1024 px",
+      "statusMode": "idle",
+      "statusText": "Локальна обробка",
+      "wallMs": 993
+    },
+    "methodConfirmation": {
+      "selectedMethod": "median-blur",
+      "kernelSize": 3,
+      "plannedMethodId": "median-blur",
+      "plannedKernel": 3,
+      "toastText": "Застосовано: Median Filter",
+      "lastResultOk": true
+    },
+    "compare": {
+      "qualityMetricsStatus": "ready",
+      "qualityStatusText": "Показники розраховано локально, без еталонного зображення.",
+      "qualityRows": {
+        "sharpness": {
+          "original": "15 881",
+          "enhanced": "8 395",
+          "change": "-7 486 (-47,1%)"
+        },
+        "noise": {
+          "original": "10,81 σ",
+          "enhanced": "2,44 σ",
+          "change": "-8,37 (-77,5%)"
+        },
+        "contrast": {
+          "original": "0,199 RMS",
+          "enhanced": "0,191 RMS",
+          "change": "-0,008 (-4,1%)"
+        },
+        "dynamicRange": {
+          "original": "p5–p95: 31–196 (діапазон 165)",
+          "enhanced": "p5–p95: 35–193 (діапазон 158)",
+          "change": "-7 (-4,2%)"
+        },
+        "clipping": {
+          "original": "тіні 0,1% · світла 0%",
+          "enhanced": "тіні 0% · світла 0%",
+          "change": "тіні: -0,1 (-98,2%) · світла: -0 (-100%)"
+        },
+        "resolution": {
+          "original": "1024 × 1024 px · 1 048 576 пкс",
+          "enhanced": "1024 × 1024 px · 1 048 576 пкс",
+          "change": "без змін"
+        }
+      }
+    },
+    "psnrSsim": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_a_forest_road_(Unsplash).png",
+      "restored_file": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g15.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 28.114807191523422,
+      "psnr_db_text": "28.114807",
+      "ssim": 0.7793366452622124,
+      "mse": 100.36901028951009
+    },
+    "finished_at": "2026-12-16T13:43:42.969Z",
+    "verified_method": "median-blur",
+    "verified_kernel_size": 3,
+    "scored_against": "Aerial_view_of_a_forest_road_(Unsplash).png",
+    "not_scored_against": "Aerial_view_of_a_forest_road_(Unsplash)__noise_g15.png",
+    "pageErrors": []
+  },
+  {
+    "source_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g15.png",
+    "reference_image": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "started_at": "2026-12-16T13:43:42.991Z",
+    "upload": {
+      "imageName": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g15",
+      "width": 1024,
+      "height": 1024,
+      "fileTag": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g15.png"
+    },
+    "beforeApply": {
+      "state": {
+        "hasOriginal": true,
+        "hasProcessed": false,
+        "selectedMethod": "median-blur",
+        "imageName": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g15",
+        "lastMetrics": {
+          "mean": 88.35632349600559,
+          "sd": 27.123084733092217,
+          "satMean": 0.8156123356765593,
+          "brightness": 35,
+          "contrast": 21,
+          "saturation": 82
+        },
+        "width": 1024,
+        "height": 1024,
+        "processedWidth": 0,
+        "processedHeight": 0,
+        "lastResultOk": null,
+        "processing": false,
+        "statusMode": "idle",
+        "processGeneration": 1,
+        "aiAbortActive": false,
+        "aiDeblurAbortActive": false,
+        "registeredMethods": [
+          "basic-adjust",
+          "brightness",
+          "contrast",
+          "saturation",
+          "sharp",
+          "balanced",
+          "auto",
+          "clahe",
+          "median-blur",
+          "gaussian-blur",
+          "bilateral-filter",
+          "unsharp-mask",
+          "ai-upscale-x4",
+          "ai-deblur-nafnet-gopro-w32"
+        ],
+        "claheParams": {
+          "clipLimit": 2,
+          "tileGridSize": 8
+        },
+        "medianParams": {
+          "kernelSize": 3
+        },
+        "gaussianParams": {
+          "kernelSize": 3,
+          "sigma": 0.8
+        },
+        "bilateralParams": {
+          "diameter": 5,
+          "sigmaColor": 50,
+          "sigmaSpace": 50
+        },
+        "unsharpParams": {
+          "radius": 5,
+          "amount": 1,
+          "threshold": 2
+        },
+        "basicControlsVisible": false,
+        "claheControlsVisible": false,
+        "medianControlsVisible": true,
+        "gaussianControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "unsharpControlsVisible": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": false,
+        "aiProgressVisible": false,
+        "aiProgressText": "AI Upscale…",
+        "aiSizeText": "Очікуваний результат: 1024 × 1024 → 4096 × 4096 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "cancelAiEnabled": false,
+        "aiDeblurProgressVisible": false,
+        "aiDeblurProgressText": "AI Deblurring…",
+        "aiDeblurSizeText": "Оригінал: 1024 × 1024 px. Очікувана обробка: 1024 × 1024 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "cancelAiDeblurEnabled": false,
+        "toastText": "Зображення завантажено",
+        "statusText": "Локальна обробка",
+        "exportStatus": "Очікує обробки",
+        "lastDurationMs": null,
+        "qualityMetricsStatus": "idle",
+        "qualityMetricsJob": 2,
+        "qualityMetricsReady": false,
+        "qualityLooksLikeX4": false,
+        "qualityResolutionChanged": false,
+        "qualitySharpnessComparable": null,
+        "qualityNoiseComparable": null,
+        "qualityClippingComparable": null,
+        "qualityBanner": "",
+        "qualityBannerVisible": false,
+        "qualityStatusText": "Завантажено нове зображення. Застосуйте метод, щоб оновити показники.",
+        "qualityAnalysisOk": false,
+        "qualityAnalysisSummary": "",
+        "qualityAnalysisText": "",
+        "qualityAnalysisEmptyVisible": true,
+        "qualityAnalysisHasWarning": false,
+        "qualityAnalysisIds": [],
+        "qualityRows": {
+          "sharpness": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "noise": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "contrast": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "dynamicRange": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "clipping": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "resolution": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          }
+        }
+      },
+      "selectedMethodAttr": "median-blur",
+      "kernelLabel": "3",
+      "planned": [
+        {
+          "methodId": "median-blur",
+          "params": {
+            "kernelSize": 3
+          },
+          "uiMethod": "median-blur"
+        }
+      ]
+    },
+    "afterApply": {
+      "selectedMethod": "median-blur",
+      "medianParams": {
+        "kernelSize": 3
+      },
+      "lastResultOk": true,
+      "hasProcessed": true,
+      "processedWidth": 1024,
+      "processedHeight": 1024,
+      "lastDurationMs": null,
+      "toastText": "Застосовано: Median Filter",
+      "exportStatus": "Готово · 1024 × 1024 px",
+      "statusMode": "idle",
+      "statusText": "Локальна обробка",
+      "wallMs": 566
+    },
+    "methodConfirmation": {
+      "selectedMethod": "median-blur",
+      "kernelSize": 3,
+      "plannedMethodId": "median-blur",
+      "plannedKernel": 3,
+      "toastText": "Застосовано: Median Filter",
+      "lastResultOk": true
+    },
+    "compare": {
+      "qualityMetricsStatus": "ready",
+      "qualityStatusText": "Показники розраховано локально, без еталонного зображення.",
+      "qualityRows": {
+        "sharpness": {
+          "original": "9 448",
+          "enhanced": "4 692",
+          "change": "-4 756 (-50,3%)"
+        },
+        "noise": {
+          "original": "9,88 σ",
+          "enhanced": "2 σ",
+          "change": "-7,88 (-79,8%)"
+        },
+        "contrast": {
+          "original": "0,119 RMS",
+          "enhanced": "0,11 RMS",
+          "change": "-0,009 (-7,6%)"
+        },
+        "dynamicRange": {
+          "original": "p5–p95: 53–150 (діапазон 97)",
+          "enhanced": "p5–p95: 59–147 (діапазон 88)",
+          "change": "-9 (-9,3%)"
+        },
+        "clipping": {
+          "original": "тіні 0% · світла 0%",
+          "enhanced": "тіні 0% · світла 0%",
+          "change": "тіні: -0 (-100%) · світла: -0 (-35,7%)"
+        },
+        "resolution": {
+          "original": "1024 × 1024 px · 1 048 576 пкс",
+          "enhanced": "1024 × 1024 px · 1 048 576 пкс",
+          "change": "без змін"
+        }
+      }
+    },
+    "psnrSsim": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+      "restored_file": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g15.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 30.064596172740213,
+      "psnr_db_text": "30.064596",
+      "ssim": 0.777983599837223,
+      "mse": 64.06498718261719
+    },
+    "finished_at": "2026-12-16T13:43:49.515Z",
+    "verified_method": "median-blur",
+    "verified_kernel_size": 3,
+    "scored_against": "Aerial_view_of_agricultural_fields_in_Punjab,_India.png",
+    "not_scored_against": "Aerial_view_of_agricultural_fields_in_Punjab,_India__noise_g15.png",
+    "pageErrors": []
+  },
+  {
+    "source_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g15.png",
+    "reference_image": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "started_at": "2026-12-16T13:43:49.538Z",
+    "upload": {
+      "imageName": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g15",
+      "width": 1024,
+      "height": 1024,
+      "fileTag": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g15.png"
+    },
+    "beforeApply": {
+      "state": {
+        "hasOriginal": true,
+        "hasProcessed": false,
+        "selectedMethod": "median-blur",
+        "imageName": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g15",
+        "lastMetrics": {
+          "mean": 155.34144943199612,
+          "sd": 35.13812536304227,
+          "satMean": 0.19415999176379622,
+          "brightness": 61,
+          "contrast": 27,
+          "saturation": 19
+        },
+        "width": 1024,
+        "height": 1024,
+        "processedWidth": 0,
+        "processedHeight": 0,
+        "lastResultOk": null,
+        "processing": false,
+        "statusMode": "idle",
+        "processGeneration": 1,
+        "aiAbortActive": false,
+        "aiDeblurAbortActive": false,
+        "registeredMethods": [
+          "basic-adjust",
+          "brightness",
+          "contrast",
+          "saturation",
+          "sharp",
+          "balanced",
+          "auto",
+          "clahe",
+          "median-blur",
+          "gaussian-blur",
+          "bilateral-filter",
+          "unsharp-mask",
+          "ai-upscale-x4",
+          "ai-deblur-nafnet-gopro-w32"
+        ],
+        "claheParams": {
+          "clipLimit": 2,
+          "tileGridSize": 8
+        },
+        "medianParams": {
+          "kernelSize": 3
+        },
+        "gaussianParams": {
+          "kernelSize": 3,
+          "sigma": 0.8
+        },
+        "bilateralParams": {
+          "diameter": 5,
+          "sigmaColor": 50,
+          "sigmaSpace": 50
+        },
+        "unsharpParams": {
+          "radius": 5,
+          "amount": 1,
+          "threshold": 2
+        },
+        "basicControlsVisible": false,
+        "claheControlsVisible": false,
+        "medianControlsVisible": true,
+        "gaussianControlsVisible": false,
+        "bilateralControlsVisible": false,
+        "unsharpControlsVisible": false,
+        "aiUpscaleControlsVisible": false,
+        "aiDeblurControlsVisible": false,
+        "aiProgressVisible": false,
+        "aiProgressText": "AI Upscale…",
+        "aiSizeText": "Очікуваний результат: 1024 × 1024 → 4096 × 4096 px (рівно ×4).",
+        "aiWarningVisible": true,
+        "cancelAiEnabled": false,
+        "aiDeblurProgressVisible": false,
+        "aiDeblurProgressText": "AI Deblurring…",
+        "aiDeblurSizeText": "Оригінал: 1024 × 1024 px. Очікувана обробка: 1024 × 1024 px (без зміни розміру). Модель: NAFNet-GoPro-width32. Максимум 1024 × 1024 px / 1 Мп.",
+        "aiDeblurWarningVisible": true,
+        "cancelAiDeblurEnabled": false,
+        "toastText": "Зображення завантажено",
+        "statusText": "Локальна обробка",
+        "exportStatus": "Очікує обробки",
+        "lastDurationMs": null,
+        "qualityMetricsStatus": "idle",
+        "qualityMetricsJob": 2,
+        "qualityMetricsReady": false,
+        "qualityLooksLikeX4": false,
+        "qualityResolutionChanged": false,
+        "qualitySharpnessComparable": null,
+        "qualityNoiseComparable": null,
+        "qualityClippingComparable": null,
+        "qualityBanner": "",
+        "qualityBannerVisible": false,
+        "qualityStatusText": "Завантажено нове зображення. Застосуйте метод, щоб оновити показники.",
+        "qualityAnalysisOk": false,
+        "qualityAnalysisSummary": "",
+        "qualityAnalysisText": "",
+        "qualityAnalysisEmptyVisible": true,
+        "qualityAnalysisHasWarning": false,
+        "qualityAnalysisIds": [],
+        "qualityRows": {
+          "sharpness": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "noise": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "contrast": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "dynamicRange": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "clipping": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          },
+          "resolution": {
+            "original": "—",
+            "enhanced": "—",
+            "change": "—"
+          }
+        }
+      },
+      "selectedMethodAttr": "median-blur",
+      "kernelLabel": "3",
+      "planned": [
+        {
+          "methodId": "median-blur",
+          "params": {
+            "kernelSize": 3
+          },
+          "uiMethod": "median-blur"
+        }
+      ]
+    },
+    "afterApply": {
+      "selectedMethod": "median-blur",
+      "medianParams": {
+        "kernelSize": 3
+      },
+      "lastResultOk": true,
+      "hasProcessed": true,
+      "processedWidth": 1024,
+      "processedHeight": 1024,
+      "lastDurationMs": null,
+      "toastText": "Застосовано: Median Filter",
+      "exportStatus": "Готово · 1024 × 1024 px",
+      "statusMode": "idle",
+      "statusText": "Локальна обробка",
+      "wallMs": 433
+    },
+    "methodConfirmation": {
+      "selectedMethod": "median-blur",
+      "kernelSize": 3,
+      "plannedMethodId": "median-blur",
+      "plannedKernel": 3,
+      "toastText": "Застосовано: Median Filter",
+      "lastResultOk": true
+    },
+    "compare": {
+      "qualityMetricsStatus": "ready",
+      "qualityStatusText": "Показники розраховано локально, без еталонного зображення.",
+      "qualityRows": {
+        "sharpness": {
+          "original": "5 111",
+          "enhanced": "1 736",
+          "change": "-3 374 (-66%)"
+        },
+        "noise": {
+          "original": "10,16 σ",
+          "enhanced": "1,77 σ",
+          "change": "-8,39 (-82,6%)"
+        },
+        "contrast": {
+          "original": "0,145 RMS",
+          "enhanced": "0,139 RMS",
+          "change": "-0,006 (-4,4%)"
+        },
+        "dynamicRange": {
+          "original": "p5–p95: 100–214 (діапазон 114)",
+          "enhanced": "p5–p95: 104–210 (діапазон 106)",
+          "change": "-8 (-7%)"
+        },
+        "clipping": {
+          "original": "тіні 0% · світла 0%",
+          "enhanced": "тіні 0% · світла 0%",
+          "change": "тіні: без змін · світла: -0 (-100%)"
+        },
+        "resolution": {
+          "original": "1024 × 1024 px · 1 048 576 пкс",
+          "enhanced": "1024 × 1024 px · 1 048 576 пкс",
+          "change": "без змін"
+        }
+      }
+    },
+    "psnrSsim": {
+      "ok": true,
+      "reference_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+      "restored_file": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g15.png",
+      "width": 1024,
+      "height": 1024,
+      "psnr_db": 30.771476787500074,
+      "psnr_db_text": "30.771477",
+      "ssim": 0.6986804237534633,
+      "mse": 54.44182586669922
+    },
+    "finished_at": "2026-12-16T13:43:55.931Z",
+    "verified_method": "median-blur",
+    "verified_kernel_size": 3,
+    "scored_against": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020).png",
+    "not_scored_against": "Aerial_view_of_autumn_forest_and_lake_near_Hillerød,_Denmark_(2020)__noise_g15.png",
+    "pageErrors": []
+  }
+]

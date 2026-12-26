@@ -1,0 +1,261 @@
+{
+  "stage": "6.1A",
+  "environment": "node-wasm",
+  "node": "v20.19.0",
+  "platform": "win32 x64",
+  "ortVersion": "1.31.1",
+  "sessionCreateMs": 12456.3,
+  "metadata": {
+    "inputNames": [
+      "input"
+    ],
+    "outputNames": [
+      "output"
+    ],
+    "inputMetadata": null,
+    "outputMetadata": null
+  },
+  "inference": [
+    {
+      "hw": [
+        128,
+        128
+      ],
+      "padH": 0,
+      "padW": 0,
+      "inferMs": 7499.9,
+      "outMin": 0.1613,
+      "outMax": 0.8447,
+      "outMean": 0.4658
+    },
+    {
+      "hw": [
+        256,
+        256
+      ],
+      "padH": 0,
+      "padW": 0,
+      "inferMs": 33141.7,
+      "outMin": 0.1357,
+      "outMax": 0.9057,
+      "outMean": 0.4675
+    },
+    {
+      "hw": [
+        384,
+        384
+      ],
+      "padH": 0,
+      "padW": 0,
+      "inferMs": 65514.6,
+      "outMin": 0.1349,
+      "outMax": 0.9097,
+      "outMean": 0.467
+    },
+    {
+      "hw": [
+        100,
+        80
+      ],
+      "padH": 4,
+      "padW": 0,
+      "inferMs": 3601.9,
+      "outMin": 0.1567,
+      "outMax": 0.8281,
+      "outMean": 0.4667
+    },
+    {
+      "hw": [
+        63,
+        63
+      ],
+      "padH": 1,
+      "padW": 1,
+      "inferMs": 1721.5,
+      "outMin": 0.1827,
+      "outMax": 0.8067,
+      "outMean": 0.4626
+    }
+  ],
+  "memory": {
+    "start": {
+      "rssMB": 28,
+      "heapUsedMB": 4.6,
+      "externalMB": 1.9,
+      "arrayBuffersMB": 0
+    },
+    "afterSession": {
+      "rssMB": 434.2,
+      "heapUsedMB": 5.7,
+      "externalMB": 117.5,
+      "arrayBuffersMB": 115.5
+    },
+    "after_128x128": {
+      "rssMB": 442.1,
+      "heapUsedMB": 6,
+      "externalMB": 118.1,
+      "arrayBuffersMB": 116.1
+    },
+    "after_256x256": {
+      "rssMB": 762.6,
+      "heapUsedMB": 5.8,
+      "externalMB": 120.3,
+      "arrayBuffersMB": 118.3
+    },
+    "after_384x384": {
+      "rssMB": 1274.8,
+      "heapUsedMB": 6.3,
+      "externalMB": 125.4,
+      "arrayBuffersMB": 123.4
+    },
+    "after_100x80": {
+      "rssMB": 1272.8,
+      "heapUsedMB": 5.9,
+      "externalMB": 124.2,
+      "arrayBuffersMB": 122.2
+    },
+    "after_63x63": {
+      "rssMB": 1273.5,
+      "heapUsedMB": 6.1,
+      "externalMB": 124.4,
+      "arrayBuffersMB": 122.4
+    }
+  },
+  "checks": [
+    {
+      "name": "vendored ONNX SHA-256",
+      "ok": true,
+      "ms": 156,
+      "detail": {
+        "bytes": 106257660,
+        "sha256": "0edc3680ae2b4c8efe0c32ce1e7f60716301a29c20b98298e11e112066d5fb66"
+      }
+    },
+    {
+      "name": "vendored ORT Web assets",
+      "ok": true,
+      "ms": 547,
+      "detail": {
+        "ort": "1.31.1"
+      }
+    },
+    {
+      "name": "ONNX Runtime Web 1.31.1 loads from vendor/onnxruntime",
+      "ok": true,
+      "ms": 0,
+      "detail": {
+        "ortVersion": "1.31.1",
+        "numThreads": 1
+      }
+    },
+    {
+      "name": "Restormer session creates with wasm EP",
+      "ok": true,
+      "ms": 12457,
+      "detail": {
+        "sessionCreateMs": 12456.3
+      }
+    },
+    {
+      "name": "session I/O names and metadata",
+      "ok": true,
+      "ms": 0,
+      "detail": {
+        "inputNames": [
+          "input"
+        ],
+        "outputNames": [
+          "output"
+        ],
+        "inputMetadata": null,
+        "outputMetadata": null
+      }
+    },
+    {
+      "name": "infer 128×128",
+      "ok": true,
+      "ms": 7515,
+      "detail": {
+        "hw": [
+          128,
+          128
+        ],
+        "padH": 0,
+        "padW": 0,
+        "inferMs": 7499.9,
+        "outMin": 0.1613,
+        "outMax": 0.8447,
+        "outMean": 0.4658
+      }
+    },
+    {
+      "name": "infer 256×256",
+      "ok": true,
+      "ms": 33161,
+      "detail": {
+        "hw": [
+          256,
+          256
+        ],
+        "padH": 0,
+        "padW": 0,
+        "inferMs": 33141.7,
+        "outMin": 0.1357,
+        "outMax": 0.9057,
+        "outMean": 0.4675
+      }
+    },
+    {
+      "name": "infer 384×384",
+      "ok": true,
+      "ms": 65530,
+      "detail": {
+        "hw": [
+          384,
+          384
+        ],
+        "padH": 0,
+        "padW": 0,
+        "inferMs": 65514.6,
+        "outMin": 0.1349,
+        "outMax": 0.9097,
+        "outMean": 0.467
+      }
+    },
+    {
+      "name": "infer 100×80",
+      "ok": true,
+      "ms": 3608,
+      "detail": {
+        "hw": [
+          100,
+          80
+        ],
+        "padH": 4,
+        "padW": 0,
+        "inferMs": 3601.9,
+        "outMin": 0.1567,
+        "outMax": 0.8281,
+        "outMean": 0.4667
+      }
+    },
+    {
+      "name": "infer 63×63",
+      "ok": true,
+      "ms": 1722,
+      "detail": {
+        "hw": [
+          63,
+          63
+        ],
+        "padH": 1,
+        "padW": 1,
+        "inferMs": 1721.5,
+        "outMin": 0.1827,
+        "outMax": 0.8067,
+        "outMean": 0.4626
+      }
+    }
+  ],
+  "verdict": "PASS"
+}

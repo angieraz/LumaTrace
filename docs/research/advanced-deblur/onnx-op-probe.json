@@ -1,0 +1,43 @@
+{
+  "stage": "7.2",
+  "date": "2026-12-08",
+  "torch": "2.9.0+cpu",
+  "purpose": "MEASURED ONNX export feasibility of operators used by Stage 7.2 candidates. Dummy 1x3x32x32 float32. Not a full-model export.",
+  "probes": [
+    {
+      "name": "rfft2_irfft2",
+      "used_by": ["FFTformer FSAS/DFFN"],
+      "opset": 17,
+      "ok": false,
+      "error": "UnsupportedOperatorError: Exporting the operator 'aten::fft_rfft2' to ONNX opset version 17 is not supported"
+    },
+    {
+      "name": "fft2_ifft2_abs",
+      "used_by": ["AdaIR FreModule.fft"],
+      "opset": 17,
+      "ok": false,
+      "error": "UnsupportedOperatorError: Exporting the operator 'aten::fft_fft2' to ONNX opset version 17 is not supported"
+    },
+    {
+      "name": "AdaptiveAvgPool2d_1",
+      "used_by": ["FSNet dynamic_filter.ap", "AdaIR ChannelGate", "NAFNet SCA / DeMoE NAFBlock"],
+      "opset": 17,
+      "ok": true,
+      "ops": ["Conv", "GlobalAveragePool", "Mul"]
+    },
+    {
+      "name": "unfold_softmax_fold",
+      "used_by": ["FSNet dynamic_filter unfold"],
+      "opset": 17,
+      "ok": false,
+      "error": "UnsupportedOperatorError: Exporting the operator 'aten::col2im' to ONNX opset version 17 is not supported. Support for this operator was added in version 18"
+    },
+    {
+      "name": "unfold_fold",
+      "used_by": ["FSNet dynamic_filter"],
+      "opset": 18,
+      "ok": false,
+      "error": "TypeError: 'NoneType' object is not subscriptable (Occurred when translating col2im)"
+    }
+  ]
+}
