@@ -73,26 +73,22 @@ npm run test:browser
 The following screenshots demonstrate the LumaTrace workflow using a sample image.
 
 ### 1. Original image and quality analysis
-<img width="1874" height="819" alt="image" src="https://github.com/user-attachments/assets/6184e7e6-bae8-4e06-8502-9dbc95dcdea8" />
-
-<img width="780" height="419" alt="image" src="https://github.com/user-attachments/assets/564ccb7c-10c6-4011-9461-14dd145f3017" />
+<img width="1471" height="814" alt="image" src="https://github.com/user-attachments/assets/8cdce65b-a416-4919-b81e-6fdff2fd8a51" />
+<img width="1486" height="818" alt="image" src="https://github.com/user-attachments/assets/b739446c-d9d1-4ffa-a568-1704a368b916" />
 
 ### 2. Image enhancement
-
-<img width="779" height="431" alt="image" src="https://github.com/user-attachments/assets/24df9c07-469f-4cb6-8f12-bb99ba24d7d8" />
-<img width="779" height="452" alt="image" src="https://github.com/user-attachments/assets/58534f86-a28b-4e57-bfc2-574df0eb7796" />
-<img width="779" height="377" alt="image" src="https://github.com/user-attachments/assets/67882683-f017-4e19-8cf5-51ba3c55d286" />
-<img width="780" height="530" alt="image" src="https://github.com/user-attachments/assets/fb818369-218b-46c8-b4ad-f8905d489855" />
+<img width="1477" height="796" alt="image" src="https://github.com/user-attachments/assets/5b9964cd-5971-4910-b260-b0b624f1ab49" />
+<img width="1480" height="795" alt="image" src="https://github.com/user-attachments/assets/6e61411e-5550-47aa-bd7f-7c1150ce8efb" />
+<img width="1483" height="667" alt="image" src="https://github.com/user-attachments/assets/68d97445-3ab5-47fa-b263-f3cce4e87e8e" />
 
 ### 3. Before and After comparison
-
-<img width="779" height="441" alt="image" src="https://github.com/user-attachments/assets/ab50fbe1-c141-4f52-8fad-16d317e13d9c" />
-<img width="779" height="361" alt="image" src="https://github.com/user-attachments/assets/964ffa49-ce72-4e38-aa47-d33d95149f61" />
+<img width="1473" height="818" alt="image" src="https://github.com/user-attachments/assets/9af95aba-6101-48e3-8e90-14b8ebacab1c" />
+<img width="1478" height="688" alt="image" src="https://github.com/user-attachments/assets/c1a5e9dd-dbd0-44ad-8c8b-e9318870b538" />
+<img width="1477" height="707" alt="image" src="https://github.com/user-attachments/assets/3a72c08c-4937-4676-9cfa-39572db31a35" />
+<img width="1479" height="422" alt="image" src="https://github.com/user-attachments/assets/a0cf2b4a-5a2b-47b1-a4ae-888f530e1c3f" />
 
 ### 4. Enhanced image result
-
-<img width="779" height="484" alt="image" src="https://github.com/user-attachments/assets/4e2619c3-ed6d-460b-89dc-abc02e73c94f" />
-<img width="779" height="395" alt="image" src="https://github.com/user-attachments/assets/34a64d71-81c5-42cd-911c-3e34700a5c55" />
+<img width="1490" height="856" alt="image" src="https://github.com/user-attachments/assets/42c53804-3ed0-44df-933a-1df65dd3402e" />
 
 ## Technical limitations
 
