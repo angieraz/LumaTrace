@@ -73,20 +73,26 @@ npm run test:browser
 The following screenshots demonstrate the LumaTrace workflow using a sample image.
 
 ### 1. Original image and quality analysis
+<img width="1874" height="819" alt="image" src="https://github.com/user-attachments/assets/6184e7e6-bae8-4e06-8502-9dbc95dcdea8" />
 
-![Image analysis](docs/screenshots/01-analysis.png)
+<img width="780" height="419" alt="image" src="https://github.com/user-attachments/assets/564ccb7c-10c6-4011-9461-14dd145f3017" />
 
 ### 2. Image enhancement
 
-![Image enhancement](docs/screenshots/02-enhancement.png)
+<img width="779" height="431" alt="image" src="https://github.com/user-attachments/assets/24df9c07-469f-4cb6-8f12-bb99ba24d7d8" />
+<img width="779" height="452" alt="image" src="https://github.com/user-attachments/assets/58534f86-a28b-4e57-bfc2-574df0eb7796" />
+<img width="779" height="377" alt="image" src="https://github.com/user-attachments/assets/67882683-f017-4e19-8cf5-51ba3c55d286" />
+<img width="780" height="530" alt="image" src="https://github.com/user-attachments/assets/fb818369-218b-46c8-b4ad-f8905d489855" />
 
 ### 3. Before and After comparison
 
-![Before and After comparison](docs/screenshots/03-comparison.png)
+<img width="779" height="441" alt="image" src="https://github.com/user-attachments/assets/ab50fbe1-c141-4f52-8fad-16d317e13d9c" />
+<img width="779" height="361" alt="image" src="https://github.com/user-attachments/assets/964ffa49-ce72-4e38-aa47-d33d95149f61" />
 
 ### 4. Enhanced image result
 
-![Enhanced image result](docs/screenshots/04-result.png)
+<img width="779" height="484" alt="image" src="https://github.com/user-attachments/assets/4e2619c3-ed6d-460b-89dc-abc02e73c94f" />
+<img width="779" height="395" alt="image" src="https://github.com/user-attachments/assets/34a64d71-81c5-42cd-911c-3e34700a5c55" />
 
 ## Technical limitations
 
