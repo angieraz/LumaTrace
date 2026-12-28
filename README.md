@@ -68,6 +68,26 @@ npm run test:browser
 - Responsive layout
 - Local dependency-free development server
 
+## Screenshots
+
+The following screenshots demonstrate the LumaTrace workflow using a sample image.
+
+### 1. Original image and quality analysis
+
+![Image analysis](docs/screenshots/01-analysis.png)
+
+### 2. Image enhancement
+
+![Image enhancement](docs/screenshots/02-enhancement.png)
+
+### 3. Before and After comparison
+
+![Before and After comparison](docs/screenshots/03-comparison.png)
+
+### 4. Enhanced image result
+
+![Enhanced image result](docs/screenshots/04-result.png)
+
 ## Technical limitations
 
 - Analysis uses basic pixel statistics, not advanced computer vision or AI.
